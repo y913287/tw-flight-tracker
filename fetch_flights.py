@@ -4,8 +4,8 @@ import time
 from datetime import datetime, timedelta, timezone
 import requests
 
-CLIENT_ID = os.environ["TDX_CLIENT_ID"]
-CLIENT_SECRET = os.environ["TDX_CLIENT_SECRET"]
+CLIENT_ID = os.environ["TDX_CLIENT_ID"].strip()
+CLIENT_SECRET = os.environ["TDX_CLIENT_SECRET"].strip()
 AIRPORTS = ["KHH", "RMQ", "TPE", "TSA"]
 
 # 1. 取得 TDX Access Token
@@ -20,7 +20,10 @@ auth_res = requests.post(
     headers={"User-Agent": "Mozilla/5.0"},
     timeout=15,
 )
-auth_res.raise_for_status()
+if not auth_res.ok:
+    print("TDX 驗證失敗原因：", auth_res.status_code, auth_res.text)
+    auth_res.raise_for_status()
+
 token = auth_res.json()["access_token"]
 
 headers = {
@@ -38,9 +41,11 @@ all_data = {
 for code in AIRPORTS:
     url = f"https://tdx.transportdata.tw/api/basic/v2/Air/FIDS/Airport/Departure/{code}?$format=JSON"
     res = requests.get(url, headers=headers, timeout=15)
-    res.raise_for_status()
-    flights = res.json()
+    if not res.ok:
+        print(f"抓取 {code} 失敗：", res.status_code, res.text)
+        res.raise_for_status()
 
+    flights = res.json()
     cleaned = []
     for f in flights:
         cleaned.append({
@@ -55,10 +60,9 @@ for code in AIRPORTS:
             "gate": f.get("Gate", ""),
         })
 
-    # 依表定起飛時間排序
     cleaned.sort(key=lambda x: x["schedule_time"] or "")
     all_data["airports"][code] = cleaned
-    time.sleep(1)  # 間隔 1 秒，避免觸發 TDX 頻率限制
+    time.sleep(1)
 
 # 3. 輸出成 JSON 檔案
 os.makedirs("public", exist_ok=True)
