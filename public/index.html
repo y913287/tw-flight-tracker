@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台灣四大機場即時離站看板</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans antialiased">
+  <div class="max-w-5xl mx-auto px-4 py-6 sm:py-8">
+    <!-- 頁首 -->
+    <header class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-6 border-b border-slate-800">
+      <div>
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">台灣四大機場離站時刻表</h1>
+        <p class="text-sm text-slate-400 mt-1">資料來源：交通部 TDX 平台（每小時自動更新）</p>
+      </div>
+      <div class="flex items-center gap-3 text-xs text-slate-400">
+        <span id="updated-at">更新時間：載入中...</span>
+        <button id="refresh-btn" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 transition cursor-pointer">
+          重新整理
+        </button>
+      </div>
+    </header>
+
+    <!-- 機場切換分頁 -->
+    <nav id="airport-tabs" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 my-6">
+      <button data-code="KHH" class="airport-tab active px-4 py-3 rounded-xl font-semibold text-left border transition cursor-pointer">
+        <div class="text-xs opacity-75">KHH</div>
+        <div class="text-base">高雄小港機場</div>
+      </button>
+      <button data-code="RMQ" class="airport-tab px-4 py-3 rounded-xl font-semibold text-left border transition cursor-pointer">
+        <div class="text-xs opacity-75">RMQ</div>
+        <div class="text-base">台中清泉崗機場</div>
+      </button>
+      <button data-code="TPE" class="airport-tab px-4 py-3 rounded-xl font-semibold text-left border transition cursor-pointer">
+        <div class="text-xs opacity-75">TPE</div>
+        <div class="text-base">桃園國際機場</div>
+      </button>
+      <button data-code="TSA" class="airport-tab px-4 py-3 rounded-xl font-semibold text-left border transition cursor-pointer">
+        <div class="text-xs opacity-75">TSA</div>
+        <div class="text-base">台北松山機場</div>
+      </button>
+    </nav>
+
+    <!-- 篩選與搜尋列 -->
+    <section class="flex flex-col md:flex-row gap-3 mb-5">
+      <div id="region-filters" class="flex flex-wrap gap-1.5">
+        <button data-region="ALL" class="region-btn active px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">全部地區</button>
+        <button data-region="JP" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">日本</button>
+        <button data-region="KR" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">韓國</button>
+        <button data-region="CN" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">港澳大陸</button>
+        <button data-region="SEA" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">東南亞</button>
+        <button data-region="LONG" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">歐美紐澳</button>
+        <button data-region="TW" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">國內離島</button>
+      </div>
+      <div class="md:ml-auto w-full md:w-64">
+        <input
+          id="search-input"
+          type="text"
+          placeholder="搜尋城市、代碼或班次（如 東京、IT）"
+          class="w-full px-3.5 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-500"
+        />
+      </div>
+    </section>
+
+    <!-- 統計摘要 -->
+    <div id="summary-bar" class="text-xs text-slate-400 mb-3"></div>
+
+    <!-- 航班列表 -->
+    <main class="bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden shadow-xl">
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b border-slate-800 bg-slate-900 text-xs uppercase text-slate-400">
+              <th class="py-3.5 px-4">表定時間</th>
+              <th class="py-3.5 px-4">預計 / 實際</th>
+              <th class="py-3.5 px-4">目的地</th>
+              <th class="py-3.5 px-4">班次 / 航空</th>
+              <th class="py-3.5 px-4">航廈 / 登機門</th>
+              <th class="py-3.5 px-4">狀態</th>
+            </tr>
+          </thead>
+          <tbody id="flight-tbody" class="divide-y divide-slate-800/70 text-sm">
+            <tr>
+              <td colspan="6" class="py-12 text-center text-slate-400">資料更新中，請稍後再重新整理...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    // 常見目的地中英與地區對照
+    const DEST_MAP = {
+      // 日本
+      NRT: { name: "東京成田", region: "JP" }, HND: { name: "東京羽田", region: "JP" },
+      KIX: { name: "大阪關西", region: "JP" }, FUK: { name: "福岡", region: "JP" },
+      CTS: { name: "札幌新千歲", region: "JP" }, OKA: { name: "沖繩那霸", region: "JP" },
+      NGO: { name: "名古屋中部", region: "JP" }, SDJ: { name: "仙台", region: "JP" },
+      KMJ: { name: "熊本", region: "JP" }, KOJ: { name: "鹿兒島", region: "JP" },
+      TAK: { name: "高松", region: "JP" }, HIJ: { name: "廣島", region: "JP" },
+      KMQ: { name: "小松", region: "JP" }, AXT: { name: "秋田", region: "JP" },
+      HKD: { name: "函館", region: "JP" }, ISG: { name: "石垣", region: "JP" },
+      OKJ: { name: "岡山", region: "JP" }, KCZ: { name: "高知", region: "JP" },
+      MYJ: { name: "松山(日本)", region: "JP" }, OIT: { name: "大分", region: "JP" },
+      NGS: { name: "長崎", region: "JP" }, KMI: { name: "宮崎", region: "JP" },
+      HSG: { name: "佐賀", region: "JP" }, AOJ: { name: "青森", region: "JP" },
+      HNA: { name: "花卷", region: "JP" }, KIJ: { name: "新潟", region: "JP" },
+      FSZ: { name: "靜岡", region: "JP" }, IBR: { name: "茨城", region: "JP" },
+      // 韓國
+      ICN: { name: "首爾仁川", region: "KR" }, GMP: { name: "首爾金浦", region: "KR" },
+      PUS: { name: "釜山金海", region: "KR" }, CJU: { name: "濟州", region: "KR" },
+      TAE: { name: "大邱", region: "KR" }, CJJ: { name: "清州", region: "KR" },
+      MWX: { name: "務安", region: "KR" },
+      // 港澳大陸
+      HKG: { name: "香港", region: "CN" }, MFM: { name: "澳門", region: "CN" },
+      PVG: { name: "上海浦東", region: "CN" }, SHA: { name: "上海虹橋", region: "CN" },
+      PEK: { name: "北京首都", region: "CN" }, PKX: { name: "北京大興", region: "CN" },
+      CAN: { name: "廣州", region: "CN" }, SZX: { name: "深圳", region: "CN" },
+      XMN: { name: "廈門", region: "CN" }, FOC: { name: "福州", region: "CN" },
+      HGH: { name: "杭州", region: "CN" }, NKG: { name: "南京", region: "CN" },
+      TFU: { name: "成都天府", region: "CN" }, CKG: { name: "重慶", region: "CN" },
+      WUH: { name: "武漢", region: "CN" }, CSX: { name: "長沙", region: "CN" },
+      XIY: { name: "西安", region: "CN" }, TAO: { name: "青島", region: "CN" },
+      DLC: { name: "大連", region: "CN" }, SHE: { name: "瀋陽", region: "CN" },
+      TSN: { name: "天津", region: "CN" }, CGO: { name: "鄭州", region: "CN" },
+      NGB: { name: "寧波", region: "CN" }, WNZ: { name: "溫州", region: "CN" },
+      KMG: { name: "昆明", region: "CN" }, HAK: { name: "海口", region: "CN" },
+      // 東南亞
+      BKK: { name: "曼谷蘇凡納布", region: "SEA" }, DMK: { name: "曼谷廊曼", region: "SEA" },
+      CNX: { name: "清邁", region: "SEA" }, HKT: { name: "普吉島", region: "SEA" },
+      SIN: { name: "新加坡", region: "SEA" }, KUL: { name: "吉隆坡", region: "SEA" },
+      PEN: { name: "檳城", region: "SEA" }, BKI: { name: "亞庇(沙巴)", region: "SEA" },
+      SGN: { name: "胡志明市", region: "SEA" }, HAN: { name: "河內", region: "SEA" },
+      DAD: { name: "峴港", region: "SEA" }, PQC: { name: "富國島", region: "SEA" },
+      CXR: { name: "芽莊", region: "SEA" }, MNL: { name: "馬尼拉", region: "SEA" },
+      CEB: { name: "宿霧", region: "SEA" }, CRK: { name: "克拉克", region: "SEA" },
+      CGK: { name: "雅加達", region: "SEA" }, DPS: { name: "峇里島", region: "SEA" },
+      PNH: { name: "金邊", region: "SEA" }, SAI: { name: "暹粒", region: "SEA" },
+      RGN: { name: "仰光", region: "SEA" }, BWN: { name: "汶萊", region: "SEA" },
+      // 歐美紐澳與中東
+      LAX: { name: "洛杉磯", region: "LONG" }, SFO: { name: "舊金山", region: "LONG" },
+      SEA: { name: "西雅圖", region: "LONG" }, ONT: { name: "安大略(加州)", region: "LONG" },
+      JFK: { name: "紐約甘迺迪", region: "LONG" }, IAH: { name: "休士頓", region: "LONG" },
+      ORD: { name: "芝加哥", region: "LONG" }, YVR: { name: "溫哥華", region: "LONG" },
+      YYZ: { name: "多倫多", region: "LONG" }, LHR: { name: "倫敦希斯洛", region: "LONG" },
+      CDG: { name: "巴黎戴高樂", region: "LONG" }, FRA: { name: "法蘭克福", region: "LONG" },
+      AMS: { name: "阿姆斯特丹", region: "LONG" }, VIE: { name: "維也納", region: "LONG" },
+      MUC: { name: "慕尼黑", region: "LONG" }, FCO: { name: "羅馬", region: "LONG" },
+      MXP: { name: "米蘭", region: "LONG" }, PRG: { name: "布拉格", region: "LONG" },
+      IST: { name: "伊斯坦堡", region: "LONG" }, DXB: { name: "杜拜", region: "LONG" },
+      SYD: { name: "雪梨", region: "LONG" }, MEL: { name: "墨爾本", region: "LONG" },
+      BNE: { name: "布里斯本", region: "LONG" }, AKL: { name: "奧克蘭", region: "LONG" },
+      GUM: { name: "關島", region: "LONG" }, ROR: { name: "帛琉", region: "LONG" },
+      // 國內離島
+      TPE: { name: "桃園", region: "TW" }, TSA: { name: "台北松山", region: "TW" },
+      KHH: { name: "高雄小港", region: "TW" }, RMQ: { name: "台中", region: "TW" },
+      TNN: { name: "台南", region: "TW" }, CYI: { name: "嘉義", region: "TW" },
+      MZG: { name: "澎湖馬公", region: "TW" }, KNH: { name: "金門", region: "TW" },
+      LZN: { name: "馬祖南竿", region: "TW" }, MFK: { name: "馬祖北竿", region: "TW" },
+      TTT: { name: "台東", region: "TW" }, HUN: { name: "花蓮", region: "TW" },
+      GNI: { name: "綠島", region: "TW" }, KYD: { name: "蘭嶼", region: "TW" },
+      CMJ: { name: "七美", region: "TW" }, WOT: { name: "望安", region: "TW" }
+    };
+
+    const AIRLINE_MAP = {
+      CI: "中華航空", BR: "長榮航空", JX: "星宇航空", IT: "台灣虎航",
+      AE: "華信航空", B7: "立榮航空", CX: "國泰航空", UO: "香港快運",
+      HX: "香港航空", JL: "日本航空", NH: "全日空", MM: "樂桃航空",
+      GK: "捷星日本", TR: "酷航", SQ: "新加坡航空", TG: "泰國航空",
+      FD: "亞洲航空", SL: "泰獅航", VZ: "泰越捷", VJ: "越捷航空",
+      VN: "越南航空", KE: "大韓航空", OZ: "韓亞航空", TW: "德威航空",
+      LJ: "真航空", "7C": "濟州航空", ZE: "易斯達航空", BX: "釜山航空",
+      PR: "菲律賓航空", "5J": "宿霧太平洋", Z2: "菲亞航", NX: "澳門航空",
+      CA: "中國國航", MU: "東方航空", CZ: "南方航空", MF: "廈門航空",
+      ZH: "深圳航空", HO: "吉祥航空", EK: "阿聯酋航空", TK: "土耳其航空",
+      KL: "荷蘭皇家航空", UA: "聯合航空", DL: "達美航空", AC: "加拿大航空"
+    };
+
+    let flightData = null;
+    let currentAirport = "KHH";
+    let currentRegion = "ALL";
+    let searchKeyword = "";
+
+    function formatTime(raw) {
+      if (!raw) return "--:--";
+      const match = raw.match(/(\d{2}:\d{2})/);
+      return match ? match[1] : raw;
+    }
+
+    function getStatusBadge(status) {
+      const text = status || "表定";
+      if (/取消|Cancel/i.test(text)) {
+        return `<span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-rose-500/20 text-rose-300 border border-rose-500/30">${text}</span>`;
+      }
+      if (/延誤|Delay/i.test(text)) {
+        return `<span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-500/20 text-amber-300 border border-amber-500/30">${text}</span>`;
+      }
+      if (/已飛|離站|Departed/i.test(text)) {
+        return `<span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-slate-700/60 text-slate-300 border border-slate-600/50">${text}</span>`;
+      }
+      return `<span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">${text}</span>`;
+    }
+
+    function updateTabStyles() {
+      document.querySelectorAll(".airport-tab").forEach(btn => {
+        const active = btn.dataset.code === currentAirport;
+        btn.className = active
+          ? "airport-tab px-4 py-3 rounded-xl font-semibold text-left border transition cursor-pointer bg-sky-500/15 border-sky-400 text-white shadow-sm"
+          : "airport-tab px-4 py-3 rounded-xl font-semibold text-left border transition cursor-pointer bg-slate-900 border-slate-800 text-slate-400 hover:border-slate-700 hover:text-slate-200";
+      });
+
+      document.querySelectorAll(".region-btn").forEach(btn => {
+        const active = btn.dataset.region === currentRegion;
+        btn.className = active
+          ? "region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer bg-sky-500 text-slate-950 font-semibold"
+          : "region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-700";
+      });
+    }
+
+    function render() {
+      updateTabStyles();
+      const tbody = document.getElementById("flight-tbody");
+      const summaryBar = document.getElementById("summary-bar");
+
+      if (!flightData || !flightData.airports) return;
+
+      const list = flightData.airports[currentAirport] || [];
+      const kw = searchKeyword.trim().toLowerCase();
+
+      const filtered = list.filter(f => {
+        const info = DEST_MAP[f.destination] || { name: "", region: "OTHER" };
+        if (currentRegion !== "ALL" && info.region !== currentRegion) return false;
+
+        if (kw) {
+          const airlineName = AIRLINE_MAP[f.airline] || "";
+          const haystack = `${f.destination} ${info.name} ${f.flight_no} ${airlineName}`.toLowerCase();
+          if (!haystack.includes(kw)) return false;
+        }
+        return true;
+      });
+
+      summaryBar.textContent = `顯示 ${filtered.length} 筆航班（該機場今日共 ${list.length} 筆）`;
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="6" class="py-12 text-center text-slate-400">找不到符合條件的航班</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(f => {
+        const destInfo = DEST_MAP[f.destination];
+        const destTitle = destInfo ? `${destInfo.name} <span class="text-xs text-slate-400 font-mono">(${f.destination})</span>` : `<span class="font-mono">${f.destination || "-"}</span>`;
+        const airlineName = AIRLINE_MAP[f.airline] || f.airline;
+        const altTime = formatTime(f.actual_time || f.estimated_time);
+        const gateText = [f.terminal ? `T${f.terminal}` : "", f.gate ? `Gate ${f.gate}` : ""].filter(Boolean).join(" · ") || "-";
+
+        return `
+          <tr class="hover:bg-slate-800/40 transition">
+            <td class="py-3.5 px-4 font-mono text-base font-semibold text-white">${formatTime(f.schedule_time)}</td>
+            <td class="py-3.5 px-4 font-mono text-slate-300">${altTime}</td>
+            <td class="py-3.5 px-4 font-medium text-slate-100">${destTitle}</td>
+            <td class="py-3.5 px-4">
+              <div class="font-mono font-semibold text-sky-400">${f.flight_no}</div>
+              <div class="text-xs text-slate-400">${airlineName}</div>
+            </td>
+            <td class="py-3.5 px-4 text-xs text-slate-300 font-mono">${gateText}</td>
+            <td class="py-3.5 px-4">${getStatusBadge(f.status)}</td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    async function loadFlights() {
+      try {
+        const res = await fetch(`./flights.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("Fetch failed");
+        flightData = await res.json();
+        document.getElementById("updated-at").textContent = `更新時間：${flightData.updated_at || "未知"}`;
+        render();
+      } catch (err) {
+        document.getElementById("flight-tbody").innerHTML =
+          `<tr><td colspan="6" class="py-12 text-center text-slate-400">資料更新中，請稍後再重新整理</td></tr>`;
+      }
+    }
+
+    document.querySelectorAll(".airport-tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentAirport = btn.dataset.code;
+        render();
+      });
+    });
+
+    document.querySelectorAll(".region-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentRegion = btn.dataset.region;
+        render();
+      });
+    });
+
+    document.getElementById("search-input").addEventListener("input", e => {
+      searchKeyword = e.target.value;
+      render();
+    });
+
+    document.getElementById("refresh-btn").addEventListener("click", loadFlights);
+
+    loadFlights();
+  </script>
+</body>
+</html>
