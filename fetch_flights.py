@@ -31,7 +31,7 @@ headers = {
     "User-Agent": "Mozilla/5.0",
 }
 
-# 2. 依序抓取四座機場當日離站航班
+# 2. 依序抓取四座機場當日離站航班（含 429 自動重試機制）
 tw_tz = timezone(timedelta(hours=8))
 all_data = {
     "updated_at": datetime.now(tw_tz).strftime("%Y-%m-%d %H:%M:%S"),
@@ -40,7 +40,15 @@ all_data = {
 
 for code in AIRPORTS:
     url = f"https://tdx.transportdata.tw/api/basic/v2/Air/FIDS/Airport/Departure/{code}?$format=JSON"
-    res = requests.get(url, headers=headers, timeout=15)
+
+    for attempt in range(3):
+        res = requests.get(url, headers=headers, timeout=15)
+        if res.status_code == 429:
+            print(f"{code} 觸發頻率限制 (429)，等待 6 秒後進行第 {attempt + 1} 次重試...")
+            time.sleep(6)
+            continue
+        break
+
     if not res.ok:
         print(f"抓取 {code} 失敗：", res.status_code, res.text)
         res.raise_for_status()
@@ -62,7 +70,8 @@ for code in AIRPORTS:
 
     cleaned.sort(key=lambda x: x["schedule_time"] or "")
     all_data["airports"][code] = cleaned
-    time.sleep(1)
+    print(f"成功抓取 {code}，共 {len(cleaned)} 筆航班")
+    time.sleep(3)  # 拉長為間隔 3 秒，避開 TDX 頻率限制
 
 # 3. 輸出成 JSON 檔案
 os.makedirs("public", exist_ok=True)
