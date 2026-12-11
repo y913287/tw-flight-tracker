@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 05:00:39",
+  "updated_at": "2026-12-12 07:00:19",
   "airports": {
     "KHH": [
       {
@@ -8,8 +8,8 @@
         "destination": "ICN",
         "schedule_time": "2026-12-12T06:50",
         "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
+        "actual_time": "2026-12-12T06:54",
+        "status": "出發",
         "terminal": "",
         "gate": "29"
       },
@@ -19,21 +19,10 @@
         "destination": "ICN",
         "schedule_time": "2026-12-12T06:50",
         "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
+        "actual_time": "2026-12-12T06:54",
+        "status": "出發",
         "terminal": "",
         "gate": "29"
-      },
-      {
-        "flight_no": "IT284",
-        "airline": "IT",
-        "destination": "KIX",
-        "schedule_time": "2026-12-12T06:55",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": "27"
       },
       {
         "flight_no": "CI7760",
@@ -42,9 +31,20 @@
         "schedule_time": "2026-12-12T06:55",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "出發",
         "terminal": "",
         "gate": "23"
+      },
+      {
+        "flight_no": "IT284",
+        "airline": "IT",
+        "destination": "KIX",
+        "schedule_time": "2026-12-12T06:55",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "出發",
+        "terminal": "",
+        "gate": "27"
       },
       {
         "flight_no": "B78911",
@@ -53,9 +53,9 @@
         "schedule_time": "2026-12-12T07:00",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "出發",
         "terminal": "",
-        "gate": ""
+        "gate": "17"
       },
       {
         "flight_no": "BR108",
@@ -69,8 +69,8 @@
         "gate": "31"
       },
       {
-        "flight_no": "AC6547",
-        "airline": "AC",
+        "flight_no": "NH5832",
+        "airline": "NH",
         "destination": "NRT",
         "schedule_time": "2026-12-12T07:00",
         "estimated_time": "",
@@ -80,8 +80,8 @@
         "gate": "31"
       },
       {
-        "flight_no": "NH5832",
-        "airline": "NH",
+        "flight_no": "AC6547",
+        "airline": "AC",
         "destination": "NRT",
         "schedule_time": "2026-12-12T07:00",
         "estimated_time": "",
@@ -113,17 +113,6 @@
         "gate": "21"
       },
       {
-        "flight_no": "CI581",
-        "airline": "CI",
-        "destination": "PVG",
-        "schedule_time": "2026-12-12T07:10",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": "24"
-      },
-      {
         "flight_no": "CI184",
         "airline": "CI",
         "destination": "GMP",
@@ -133,6 +122,17 @@
         "status": "準時",
         "terminal": "",
         "gate": "30"
+      },
+      {
+        "flight_no": "CI581",
+        "airline": "CI",
+        "destination": "PVG",
+        "schedule_time": "2026-12-12T07:10",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "準時",
+        "terminal": "",
+        "gate": "24"
       },
       {
         "flight_no": "AE967",
@@ -168,17 +168,6 @@
         "gate": "22"
       },
       {
-        "flight_no": "B78689",
-        "airline": "B7",
-        "destination": "MZG",
-        "schedule_time": "2026-12-12T07:20",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": ""
-      },
-      {
         "flight_no": "AE301",
         "airline": "AE",
         "destination": "KNH",
@@ -187,7 +176,18 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "16"
+      },
+      {
+        "flight_no": "B78689",
+        "airline": "B7",
+        "destination": "MZG",
+        "schedule_time": "2026-12-12T07:20",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "準時",
+        "terminal": "",
+        "gate": "15"
       },
       {
         "flight_no": "VN581",
@@ -242,7 +242,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "12"
       },
       {
         "flight_no": "B78915",
@@ -253,18 +253,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
-      },
-      {
-        "flight_no": "IT260",
-        "airline": "IT",
-        "destination": "CTS",
-        "schedule_time": "2026-12-12T08:00",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": "23"
+        "gate": "11"
       },
       {
         "flight_no": "CI102",
@@ -287,6 +276,17 @@
         "status": "準時",
         "terminal": "",
         "gate": "32"
+      },
+      {
+        "flight_no": "IT260",
+        "airline": "IT",
+        "destination": "CTS",
+        "schedule_time": "2026-12-12T08:00",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "準時",
+        "terminal": "",
+        "gate": "23"
       },
       {
         "flight_no": "FD234",
@@ -319,22 +319,11 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "13"
       },
       {
         "flight_no": "VN587",
         "airline": "VN",
-        "destination": "HAN",
-        "schedule_time": "2026-12-12T08:40",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": "24"
-      },
-      {
-        "flight_no": "CI9587",
-        "airline": "CI",
         "destination": "HAN",
         "schedule_time": "2026-12-12T08:40",
         "estimated_time": "",
@@ -355,6 +344,17 @@
         "gate": "24"
       },
       {
+        "flight_no": "CI9587",
+        "airline": "CI",
+        "destination": "HAN",
+        "schedule_time": "2026-12-12T08:40",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "準時",
+        "terminal": "",
+        "gate": "24"
+      },
+      {
         "flight_no": "AE333",
         "airline": "AE",
         "destination": "MZG",
@@ -363,7 +363,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "14"
       },
       {
         "flight_no": "NX657",
@@ -440,7 +440,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "17"
       },
       {
         "flight_no": "UO131",
@@ -465,17 +465,6 @@
         "gate": "23"
       },
       {
-        "flight_no": "AE303",
-        "airline": "AE",
-        "destination": "KNH",
-        "schedule_time": "2026-12-12T10:20",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": ""
-      },
-      {
         "flight_no": "B78917",
         "airline": "B7",
         "destination": "KNH",
@@ -484,7 +473,18 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "15"
+      },
+      {
+        "flight_no": "AE303",
+        "airline": "AE",
+        "destination": "KNH",
+        "schedule_time": "2026-12-12T10:20",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "準時",
+        "terminal": "",
+        "gate": "16"
       },
       {
         "flight_no": "DA7009",
@@ -506,7 +506,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "14"
       },
       {
         "flight_no": "NX665",
@@ -539,7 +539,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "16"
       },
       {
         "flight_no": "CX431",
@@ -594,22 +594,11 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "17"
       },
       {
         "flight_no": "VN585",
         "airline": "VN",
-        "destination": "HAN",
-        "schedule_time": "2026-12-12T12:05",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": "27"
-      },
-      {
-        "flight_no": "EY7321",
-        "airline": "EY",
         "destination": "HAN",
         "schedule_time": "2026-12-12T12:05",
         "estimated_time": "",
@@ -630,6 +619,17 @@
         "gate": "27"
       },
       {
+        "flight_no": "EY7321",
+        "airline": "EY",
+        "destination": "HAN",
+        "schedule_time": "2026-12-12T12:05",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "準時",
+        "terminal": "",
+        "gate": "27"
+      },
+      {
         "flight_no": "B79227",
         "airline": "B7",
         "destination": "KNH",
@@ -638,7 +638,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "15"
       },
       {
         "flight_no": "B78701",
@@ -649,7 +649,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "13"
       },
       {
         "flight_no": "HO1312",
@@ -759,7 +759,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "14"
       },
       {
         "flight_no": "AE339",
@@ -770,7 +770,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "16"
       },
       {
         "flight_no": "TW690",
@@ -792,7 +792,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "17"
       },
       {
         "flight_no": "GK18",
@@ -847,7 +847,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "15"
       },
       {
         "flight_no": "MM32",
@@ -891,7 +891,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "16"
       },
       {
         "flight_no": "CI839",
@@ -990,7 +990,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "17"
       },
       {
         "flight_no": "BR148",
@@ -1100,7 +1100,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "16"
       },
       {
         "flight_no": "VJ947",
@@ -1122,7 +1122,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "17"
       },
       {
         "flight_no": "BR849",
@@ -1199,7 +1199,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "14"
       },
       {
         "flight_no": "AE309",
@@ -1210,7 +1210,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "16"
       },
       {
         "flight_no": "TG631",
@@ -1265,7 +1265,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "15"
       },
       {
         "flight_no": "B78715",
@@ -1276,7 +1276,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "17"
       },
       {
         "flight_no": "FD235",
@@ -1331,7 +1331,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": ""
+        "gate": "16"
       },
       {
         "flight_no": "VJ1949",
@@ -1374,8 +1374,8 @@
         "destination": "KNH",
         "schedule_time": "2026-12-12T07:00",
         "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
+        "actual_time": "2026-12-12T06:46",
+        "status": "出發",
         "terminal": "",
         "gate": ""
       },
@@ -1386,9 +1386,9 @@
         "schedule_time": "2026-12-12T07:00",
         "estimated_time": "",
         "actual_time": "",
-        "status": "報到",
+        "status": "登機",
         "terminal": "",
-        "gate": ""
+        "gate": "7"
       },
       {
         "flight_no": "JX320",
@@ -1396,8 +1396,8 @@
         "destination": "NGO",
         "schedule_time": "2026-12-12T07:05",
         "estimated_time": "",
-        "actual_time": "",
-        "status": "報到",
+        "actual_time": "2026-12-12T06:52",
+        "status": "出發",
         "terminal": "",
         "gate": "1"
       },
@@ -1408,7 +1408,7 @@
         "schedule_time": "2026-12-12T07:10",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "登機",
         "terminal": "",
         "gate": ""
       },
@@ -1419,7 +1419,7 @@
         "schedule_time": "2026-12-12T07:25",
         "estimated_time": "",
         "actual_time": "",
-        "status": "報到",
+        "status": "登機",
         "terminal": "",
         "gate": "2"
       },
@@ -1430,7 +1430,7 @@
         "schedule_time": "2026-12-12T07:40",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "檢查",
         "terminal": "",
         "gate": ""
       },
@@ -1441,7 +1441,7 @@
         "schedule_time": "2026-12-12T07:50",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
         "gate": ""
       },
@@ -1452,9 +1452,9 @@
         "schedule_time": "2026-12-12T07:55",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
-        "gate": ""
+        "gate": "8"
       },
       {
         "flight_no": "JX310",
@@ -1463,7 +1463,7 @@
         "schedule_time": "2026-12-12T08:00",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
         "gate": "4"
       },
@@ -1474,7 +1474,7 @@
         "schedule_time": "2026-12-12T08:20",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
         "gate": ""
       },
@@ -1485,9 +1485,9 @@
         "schedule_time": "2026-12-12T08:25",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
-        "gate": ""
+        "gate": "6"
       },
       {
         "flight_no": "BR3499",
@@ -1496,9 +1496,9 @@
         "schedule_time": "2026-12-12T08:25",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
-        "gate": ""
+        "gate": "6"
       },
       {
         "flight_no": "AE771",
@@ -1507,7 +1507,7 @@
         "schedule_time": "2026-12-12T08:30",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
         "gate": ""
       },
@@ -1518,7 +1518,7 @@
         "schedule_time": "2026-12-12T09:00",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
         "gate": "5"
       },
@@ -1529,7 +1529,7 @@
         "schedule_time": "2026-12-12T09:15",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
         "gate": "3"
       },
@@ -2482,17 +2482,6 @@
         "gate": " C3"
       },
       {
-        "flight_no": "NZ4924",
-        "airline": "NZ",
-        "destination": "CTS",
-        "schedule_time": "2026-12-11T06:15",
-        "estimated_time": "2026-12-11T06:14",
-        "actual_time": "2026-12-11T06:14",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C3"
-      },
-      {
         "flight_no": "NH5838",
         "airline": "NH",
         "destination": "CTS",
@@ -2506,6 +2495,17 @@
       {
         "flight_no": "TG6366",
         "airline": "TG",
+        "destination": "CTS",
+        "schedule_time": "2026-12-11T06:15",
+        "estimated_time": "2026-12-11T06:14",
+        "actual_time": "2026-12-11T06:14",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C3"
+      },
+      {
+        "flight_no": "NZ4924",
+        "airline": "NZ",
         "destination": "CTS",
         "schedule_time": "2026-12-11T06:15",
         "estimated_time": "2026-12-11T06:14",
@@ -2559,17 +2559,6 @@
         "gate": "D15R"
       },
       {
-        "flight_no": "TG6354",
-        "airline": "TG",
-        "destination": "KIX",
-        "schedule_time": "2026-12-11T06:30",
-        "estimated_time": "2026-12-11T06:44",
-        "actual_time": "2026-12-11T06:44",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": "D15R"
-      },
-      {
         "flight_no": "NH5834",
         "airline": "NH",
         "destination": "KIX",
@@ -2592,30 +2581,19 @@
         "gate": "D15R"
       },
       {
+        "flight_no": "TG6354",
+        "airline": "TG",
+        "destination": "KIX",
+        "schedule_time": "2026-12-11T06:30",
+        "estimated_time": "2026-12-11T06:44",
+        "actual_time": "2026-12-11T06:44",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": "D15R"
+      },
+      {
         "flight_no": "BR158",
         "airline": "BR",
-        "destination": "KMQ",
-        "schedule_time": "2026-12-11T06:35",
-        "estimated_time": "2026-12-11T06:49",
-        "actual_time": "2026-12-11T06:49",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": "C5R"
-      },
-      {
-        "flight_no": "NZ4920",
-        "airline": "NZ",
-        "destination": "KMQ",
-        "schedule_time": "2026-12-11T06:35",
-        "estimated_time": "2026-12-11T06:49",
-        "actual_time": "2026-12-11T06:49",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": "C5R"
-      },
-      {
-        "flight_no": "TK9543",
-        "airline": "TK",
         "destination": "KMQ",
         "schedule_time": "2026-12-11T06:35",
         "estimated_time": "2026-12-11T06:49",
@@ -2638,6 +2616,28 @@
       {
         "flight_no": "NH5820",
         "airline": "NH",
+        "destination": "KMQ",
+        "schedule_time": "2026-12-11T06:35",
+        "estimated_time": "2026-12-11T06:49",
+        "actual_time": "2026-12-11T06:49",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": "C5R"
+      },
+      {
+        "flight_no": "TK9543",
+        "airline": "TK",
+        "destination": "KMQ",
+        "schedule_time": "2026-12-11T06:35",
+        "estimated_time": "2026-12-11T06:49",
+        "actual_time": "2026-12-11T06:49",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": "C5R"
+      },
+      {
+        "flight_no": "NZ4920",
+        "airline": "NZ",
         "destination": "KMQ",
         "schedule_time": "2026-12-11T06:35",
         "estimated_time": "2026-12-11T06:49",
@@ -2801,8 +2801,8 @@
         "gate": "C10"
       },
       {
-        "flight_no": "TK9454",
-        "airline": "TK",
+        "flight_no": "TG6332",
+        "airline": "TG",
         "destination": "OKA",
         "schedule_time": "2026-12-11T06:55",
         "estimated_time": "2026-12-11T06:59",
@@ -2823,8 +2823,8 @@
         "gate": "C10"
       },
       {
-        "flight_no": "TG6332",
-        "airline": "TG",
+        "flight_no": "TK9454",
+        "airline": "TK",
         "destination": "OKA",
         "schedule_time": "2026-12-11T06:55",
         "estimated_time": "2026-12-11T06:59",
@@ -2922,8 +2922,8 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "TG6396",
-        "airline": "TG",
+        "flight_no": "AC6535",
+        "airline": "AC",
         "destination": "ICN",
         "schedule_time": "2026-12-11T07:05",
         "estimated_time": "2026-12-11T07:59",
@@ -2944,8 +2944,8 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "AC6535",
-        "airline": "AC",
+        "flight_no": "NZ4926",
+        "airline": "NZ",
         "destination": "ICN",
         "schedule_time": "2026-12-11T07:05",
         "estimated_time": "2026-12-11T07:59",
@@ -2955,8 +2955,8 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "NZ4926",
-        "airline": "NZ",
+        "flight_no": "TG6396",
+        "airline": "TG",
         "destination": "ICN",
         "schedule_time": "2026-12-11T07:05",
         "estimated_time": "2026-12-11T07:59",
@@ -3087,8 +3087,8 @@
         "gate": " A1"
       },
       {
-        "flight_no": "KL4994",
-        "airline": "KL",
+        "flight_no": "KE5696",
+        "airline": "KE",
         "destination": "PUS",
         "schedule_time": "2026-12-11T07:25",
         "estimated_time": "2026-12-11T07:55",
@@ -3098,8 +3098,8 @@
         "gate": " A1"
       },
       {
-        "flight_no": "KE5696",
-        "airline": "KE",
+        "flight_no": "KL4994",
+        "airline": "KL",
         "destination": "PUS",
         "schedule_time": "2026-12-11T07:25",
         "estimated_time": "2026-12-11T07:55",
@@ -3142,8 +3142,8 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "SQ5805",
-        "airline": "SQ",
+        "flight_no": "AI7057",
+        "airline": "AI",
         "destination": "SIN",
         "schedule_time": "2026-12-11T07:25",
         "estimated_time": "2026-12-11T07:47",
@@ -3153,8 +3153,8 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "AI7057",
-        "airline": "AI",
+        "flight_no": "SQ5805",
+        "airline": "SQ",
         "destination": "SIN",
         "schedule_time": "2026-12-11T07:25",
         "estimated_time": "2026-12-11T07:47",
@@ -3175,8 +3175,8 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "TG6323",
-        "airline": "TG",
+        "flight_no": "TK9467",
+        "airline": "TK",
         "destination": "CNX",
         "schedule_time": "2026-12-11T07:30",
         "estimated_time": "2026-12-11T07:51",
@@ -3186,8 +3186,8 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "TK9467",
-        "airline": "TK",
+        "flight_no": "TG6323",
+        "airline": "TG",
         "destination": "CNX",
         "schedule_time": "2026-12-11T07:30",
         "estimated_time": "2026-12-11T07:51",
@@ -3296,8 +3296,8 @@
         "gate": "D15R"
       },
       {
-        "flight_no": "JL5112",
-        "airline": "JL",
+        "flight_no": "KL4984",
+        "airline": "KL",
         "destination": "NGO",
         "schedule_time": "2026-12-11T07:40",
         "estimated_time": "2026-12-11T08:13",
@@ -3307,8 +3307,8 @@
         "gate": "D15R"
       },
       {
-        "flight_no": "KL4984",
-        "airline": "KL",
+        "flight_no": "JL5112",
+        "airline": "JL",
         "destination": "NGO",
         "schedule_time": "2026-12-11T07:40",
         "estimated_time": "2026-12-11T08:13",
@@ -3417,8 +3417,8 @@
         "gate": " B2"
       },
       {
-        "flight_no": "DL7717",
-        "airline": "DL",
+        "flight_no": "KE5692",
+        "airline": "KE",
         "destination": "ICN",
         "schedule_time": "2026-12-11T07:50",
         "estimated_time": "2026-12-11T08:31",
@@ -3439,8 +3439,8 @@
         "gate": " B2"
       },
       {
-        "flight_no": "KE5692",
-        "airline": "KE",
+        "flight_no": "DL7717",
+        "airline": "DL",
         "destination": "ICN",
         "schedule_time": "2026-12-11T07:50",
         "estimated_time": "2026-12-11T08:31",
@@ -3505,8 +3505,8 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "NH5850",
-        "airline": "NH",
+        "flight_no": "AC6536",
+        "airline": "AC",
         "destination": "NRT",
         "schedule_time": "2026-12-11T07:55",
         "estimated_time": "2026-12-11T08:37",
@@ -3527,8 +3527,8 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "AC6536",
-        "airline": "AC",
+        "flight_no": "TG6364",
+        "airline": "TG",
         "destination": "NRT",
         "schedule_time": "2026-12-11T07:55",
         "estimated_time": "2026-12-11T08:37",
@@ -3538,8 +3538,8 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "TG6364",
-        "airline": "TG",
+        "flight_no": "NH5850",
+        "airline": "NH",
         "destination": "NRT",
         "schedule_time": "2026-12-11T07:55",
         "estimated_time": "2026-12-11T08:37",
@@ -3582,17 +3582,6 @@
         "gate": "D17"
       },
       {
-        "flight_no": "TG6362",
-        "airline": "TG",
-        "destination": "FUK",
-        "schedule_time": "2026-12-11T08:00",
-        "estimated_time": "2026-12-11T08:13",
-        "actual_time": "2026-12-11T08:13",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": "D17"
-      },
-      {
         "flight_no": "NH5802",
         "airline": "NH",
         "destination": "FUK",
@@ -3606,6 +3595,17 @@
       {
         "flight_no": "NZ4906",
         "airline": "NZ",
+        "destination": "FUK",
+        "schedule_time": "2026-12-11T08:00",
+        "estimated_time": "2026-12-11T08:13",
+        "actual_time": "2026-12-11T08:13",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": "D17"
+      },
+      {
+        "flight_no": "TG6362",
+        "airline": "TG",
         "destination": "FUK",
         "schedule_time": "2026-12-11T08:00",
         "estimated_time": "2026-12-11T08:13",
@@ -3637,8 +3637,8 @@
         "gate": " C7"
       },
       {
-        "flight_no": "TG6303",
-        "airline": "TG",
+        "flight_no": "AI7053",
+        "airline": "AI",
         "destination": "BKK",
         "schedule_time": "2026-12-11T08:05",
         "estimated_time": "2026-12-11T08:41",
@@ -3648,8 +3648,8 @@
         "gate": " C7"
       },
       {
-        "flight_no": "AI7053",
-        "airline": "AI",
+        "flight_no": "TG6303",
+        "airline": "TG",
         "destination": "BKK",
         "schedule_time": "2026-12-11T08:05",
         "estimated_time": "2026-12-11T08:41",
@@ -3747,8 +3747,8 @@
         "gate": "D10"
       },
       {
-        "flight_no": "MH5604",
-        "airline": "MH",
+        "flight_no": "JL5134",
+        "airline": "JL",
         "destination": "OKA",
         "schedule_time": "2026-12-11T08:15",
         "estimated_time": "2026-12-11T08:34",
@@ -3758,8 +3758,8 @@
         "gate": "D10"
       },
       {
-        "flight_no": "JL5134",
-        "airline": "JL",
+        "flight_no": "MH5604",
+        "airline": "MH",
         "destination": "OKA",
         "schedule_time": "2026-12-11T08:15",
         "estimated_time": "2026-12-11T08:34",
@@ -3846,8 +3846,8 @@
         "gate": " B7"
       },
       {
-        "flight_no": "TG6315",
-        "airline": "TG",
+        "flight_no": "AI7051",
+        "airline": "AI",
         "destination": "BKK",
         "schedule_time": "2026-12-11T08:25",
         "estimated_time": "2026-12-11T09:38",
@@ -3857,8 +3857,8 @@
         "gate": " B7"
       },
       {
-        "flight_no": "AI7051",
-        "airline": "AI",
+        "flight_no": "TG6315",
+        "airline": "TG",
         "destination": "BKK",
         "schedule_time": "2026-12-11T08:25",
         "estimated_time": "2026-12-11T09:38",
@@ -3912,8 +3912,8 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "NH5812",
-        "airline": "NH",
+        "flight_no": "TG6356",
+        "airline": "TG",
         "destination": "KIX",
         "schedule_time": "2026-12-11T08:30",
         "estimated_time": "2026-12-11T08:39",
@@ -3923,8 +3923,8 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "TG6356",
-        "airline": "TG",
+        "flight_no": "NH5812",
+        "airline": "NH",
         "destination": "KIX",
         "schedule_time": "2026-12-11T08:30",
         "estimated_time": "2026-12-11T08:39",
@@ -3978,8 +3978,8 @@
         "gate": " D9"
       },
       {
-        "flight_no": "KL4978",
-        "airline": "KL",
+        "flight_no": "JL5100",
+        "airline": "JL",
         "destination": "CTS",
         "schedule_time": "2026-12-11T08:35",
         "estimated_time": "2026-12-11T08:56",
@@ -3989,8 +3989,8 @@
         "gate": " D9"
       },
       {
-        "flight_no": "JL5100",
-        "airline": "JL",
+        "flight_no": "KL4978",
+        "airline": "KL",
         "destination": "CTS",
         "schedule_time": "2026-12-11T08:35",
         "estimated_time": "2026-12-11T08:56",
@@ -4099,30 +4099,8 @@
         "gate": " C6"
       },
       {
-        "flight_no": "LO5344",
-        "airline": "LO",
-        "destination": "NRT",
-        "schedule_time": "2026-12-11T08:50",
-        "estimated_time": "2026-12-11T09:02",
-        "actual_time": "2026-12-11T09:02",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C6"
-      },
-      {
-        "flight_no": "NH5808",
-        "airline": "NH",
-        "destination": "NRT",
-        "schedule_time": "2026-12-11T08:50",
-        "estimated_time": "2026-12-11T09:02",
-        "actual_time": "2026-12-11T09:02",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C6"
-      },
-      {
-        "flight_no": "TG6346",
-        "airline": "TG",
+        "flight_no": "AC6543",
+        "airline": "AC",
         "destination": "NRT",
         "schedule_time": "2026-12-11T08:50",
         "estimated_time": "2026-12-11T09:02",
@@ -4143,8 +4121,30 @@
         "gate": " C6"
       },
       {
-        "flight_no": "AC6543",
-        "airline": "AC",
+        "flight_no": "LO5344",
+        "airline": "LO",
+        "destination": "NRT",
+        "schedule_time": "2026-12-11T08:50",
+        "estimated_time": "2026-12-11T09:02",
+        "actual_time": "2026-12-11T09:02",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C6"
+      },
+      {
+        "flight_no": "TG6346",
+        "airline": "TG",
+        "destination": "NRT",
+        "schedule_time": "2026-12-11T08:50",
+        "estimated_time": "2026-12-11T09:02",
+        "actual_time": "2026-12-11T09:02",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C6"
+      },
+      {
+        "flight_no": "NH5808",
+        "airline": "NH",
         "destination": "NRT",
         "schedule_time": "2026-12-11T08:50",
         "estimated_time": "2026-12-11T09:02",
@@ -4495,8 +4495,8 @@
         "gate": " B8"
       },
       {
-        "flight_no": "SQ5803",
-        "airline": "SQ",
+        "flight_no": "AI7059",
+        "airline": "AI",
         "destination": "SIN",
         "schedule_time": "2026-12-11T09:35",
         "estimated_time": "2026-12-11T09:46",
@@ -4506,8 +4506,8 @@
         "gate": " B8"
       },
       {
-        "flight_no": "AI7059",
-        "airline": "AI",
+        "flight_no": "SQ5803",
+        "airline": "SQ",
         "destination": "SIN",
         "schedule_time": "2026-12-11T09:35",
         "estimated_time": "2026-12-11T09:46",
@@ -4605,6 +4605,17 @@
         "gate": " C1"
       },
       {
+        "flight_no": "HO3182",
+        "airline": "HO",
+        "destination": "PVG",
+        "schedule_time": "2026-12-11T09:50",
+        "estimated_time": "2026-12-11T09:55",
+        "actual_time": "2026-12-11T09:55",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C1"
+      },
+      {
         "flight_no": "B77016",
         "airline": "B7",
         "destination": "PVG",
@@ -4618,17 +4629,6 @@
       {
         "flight_no": "CA5512",
         "airline": "CA",
-        "destination": "PVG",
-        "schedule_time": "2026-12-11T09:50",
-        "estimated_time": "2026-12-11T09:55",
-        "actual_time": "2026-12-11T09:55",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C1"
-      },
-      {
-        "flight_no": "HO3182",
-        "airline": "HO",
         "destination": "PVG",
         "schedule_time": "2026-12-11T09:50",
         "estimated_time": "2026-12-11T09:55",
@@ -4682,8 +4682,8 @@
         "gate": " C3"
       },
       {
-        "flight_no": "TG6296",
-        "airline": "TG",
+        "flight_no": "TK9541",
+        "airline": "TK",
         "destination": "AOJ",
         "schedule_time": "2026-12-11T09:55",
         "estimated_time": "2026-12-11T10:23",
@@ -4693,8 +4693,8 @@
         "gate": " C3"
       },
       {
-        "flight_no": "TK9541",
-        "airline": "TK",
+        "flight_no": "TG6296",
+        "airline": "TG",
         "destination": "AOJ",
         "schedule_time": "2026-12-11T09:55",
         "estimated_time": "2026-12-11T10:23",
@@ -4825,8 +4825,8 @@
         "gate": "D10"
       },
       {
-        "flight_no": "NH5818",
-        "airline": "NH",
+        "flight_no": "TK9464",
+        "airline": "TK",
         "destination": "SDJ",
         "schedule_time": "2026-12-11T10:15",
         "estimated_time": "2026-12-11T10:30",
@@ -4836,8 +4836,8 @@
         "gate": "D10"
       },
       {
-        "flight_no": "TK9464",
-        "airline": "TK",
+        "flight_no": "NH5818",
+        "airline": "NH",
         "destination": "SDJ",
         "schedule_time": "2026-12-11T10:15",
         "estimated_time": "2026-12-11T10:30",
@@ -4957,6 +4957,17 @@
         "gate": " D7"
       },
       {
+        "flight_no": "CI9902",
+        "airline": "CI",
+        "destination": "NRT",
+        "schedule_time": "2026-12-11T10:40",
+        "estimated_time": "2026-12-11T11:06",
+        "actual_time": "2026-12-11T11:06",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " D7"
+      },
+      {
         "flight_no": "MH9796",
         "airline": "MH",
         "destination": "NRT",
@@ -4970,17 +4981,6 @@
       {
         "flight_no": "AA8424",
         "airline": "AA",
-        "destination": "NRT",
-        "schedule_time": "2026-12-11T10:40",
-        "estimated_time": "2026-12-11T11:06",
-        "actual_time": "2026-12-11T11:06",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " D7"
-      },
-      {
-        "flight_no": "CI9902",
-        "airline": "CI",
         "destination": "NRT",
         "schedule_time": "2026-12-11T10:40",
         "estimated_time": "2026-12-11T11:06",
@@ -5166,17 +5166,6 @@
         "gate": " C9"
       },
       {
-        "flight_no": "TG6242",
-        "airline": "TG",
-        "destination": "LAX",
-        "schedule_time": "2026-12-11T11:20",
-        "estimated_time": "2026-12-11T11:37",
-        "actual_time": "2026-12-11T11:37",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C9"
-      },
-      {
         "flight_no": "CM8006",
         "airline": "CM",
         "destination": "LAX",
@@ -5190,6 +5179,17 @@
       {
         "flight_no": "AV4505",
         "airline": "AV",
+        "destination": "LAX",
+        "schedule_time": "2026-12-11T11:20",
+        "estimated_time": "2026-12-11T11:37",
+        "actual_time": "2026-12-11T11:37",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C9"
+      },
+      {
+        "flight_no": "TG6242",
+        "airline": "TG",
         "destination": "LAX",
         "schedule_time": "2026-12-11T11:20",
         "estimated_time": "2026-12-11T11:37",
@@ -5573,8 +5573,8 @@
         "gate": " D4"
       },
       {
-        "flight_no": "JL5176",
-        "airline": "JL",
+        "flight_no": "QF8738",
+        "airline": "QF",
         "destination": "NRT",
         "schedule_time": "2026-12-11T12:35",
         "estimated_time": "2026-12-11T12:40",
@@ -5584,8 +5584,8 @@
         "gate": " D4"
       },
       {
-        "flight_no": "QF8738",
-        "airline": "QF",
+        "flight_no": "JL5176",
+        "airline": "JL",
         "destination": "NRT",
         "schedule_time": "2026-12-11T12:35",
         "estimated_time": "2026-12-11T12:40",
@@ -5606,8 +5606,8 @@
         "gate": " C7"
       },
       {
-        "flight_no": "CA5524",
-        "airline": "CA",
+        "flight_no": "HO3186",
+        "airline": "HO",
         "destination": "PVG",
         "schedule_time": "2026-12-11T12:35",
         "estimated_time": "2026-12-11T12:42",
@@ -5617,8 +5617,8 @@
         "gate": " C7"
       },
       {
-        "flight_no": "HO3186",
-        "airline": "HO",
+        "flight_no": "CA5524",
+        "airline": "CA",
         "destination": "PVG",
         "schedule_time": "2026-12-11T12:35",
         "estimated_time": "2026-12-11T12:42",
@@ -5705,8 +5705,8 @@
         "gate": " B8"
       },
       {
-        "flight_no": "MU3980",
-        "airline": "MU",
+        "flight_no": "BR2732",
+        "airline": "BR",
         "destination": "PVG",
         "schedule_time": "2026-12-11T12:50",
         "estimated_time": "2026-12-11T12:44",
@@ -5716,8 +5716,8 @@
         "gate": " B8"
       },
       {
-        "flight_no": "BR2732",
-        "airline": "BR",
+        "flight_no": "MU3980",
+        "airline": "MU",
         "destination": "PVG",
         "schedule_time": "2026-12-11T12:50",
         "estimated_time": "2026-12-11T12:44",
@@ -5848,8 +5848,8 @@
         "gate": " C4"
       },
       {
-        "flight_no": "TG6342",
-        "airline": "TG",
+        "flight_no": "NH5828",
+        "airline": "NH",
         "destination": "KIX",
         "schedule_time": "2026-12-11T13:30",
         "estimated_time": "2026-12-11T13:33",
@@ -5870,8 +5870,8 @@
         "gate": " C4"
       },
       {
-        "flight_no": "NH5828",
-        "airline": "NH",
+        "flight_no": "TG6342",
+        "airline": "TG",
         "destination": "KIX",
         "schedule_time": "2026-12-11T13:30",
         "estimated_time": "2026-12-11T13:33",
@@ -6035,8 +6035,8 @@
         "gate": " B5"
       },
       {
-        "flight_no": "BR2221",
-        "airline": "BR",
+        "flight_no": "TK8375",
+        "airline": "TK",
         "destination": "BKK",
         "schedule_time": "2026-12-11T13:55",
         "estimated_time": "2026-12-11T14:04",
@@ -6046,8 +6046,8 @@
         "gate": " B5"
       },
       {
-        "flight_no": "TK8375",
-        "airline": "TK",
+        "flight_no": "BR2221",
+        "airline": "BR",
         "destination": "BKK",
         "schedule_time": "2026-12-11T13:55",
         "estimated_time": "2026-12-11T14:04",
@@ -6200,8 +6200,8 @@
         "gate": "D18"
       },
       {
-        "flight_no": "KL4971",
-        "airline": "KL",
+        "flight_no": "JL5174",
+        "airline": "JL",
         "destination": "FUK",
         "schedule_time": "2026-12-11T14:15",
         "estimated_time": "2026-12-11T14:18",
@@ -6211,8 +6211,8 @@
         "gate": "D18"
       },
       {
-        "flight_no": "JL5174",
-        "airline": "JL",
+        "flight_no": "KL4971",
+        "airline": "KL",
         "destination": "FUK",
         "schedule_time": "2026-12-11T14:15",
         "estimated_time": "2026-12-11T14:18",
@@ -6651,8 +6651,8 @@
         "gate": " D8"
       },
       {
-        "flight_no": "B77010",
-        "airline": "B7",
+        "flight_no": "BR2782",
+        "airline": "BR",
         "destination": "PVG",
         "schedule_time": "2026-12-11T15:05",
         "estimated_time": "2026-12-11T15:08",
@@ -6662,8 +6662,8 @@
         "gate": " D8"
       },
       {
-        "flight_no": "BR2782",
-        "airline": "BR",
+        "flight_no": "B77010",
+        "airline": "B7",
         "destination": "PVG",
         "schedule_time": "2026-12-11T15:05",
         "estimated_time": "2026-12-11T15:08",
@@ -6728,39 +6728,6 @@
         "gate": " C4"
       },
       {
-        "flight_no": "OZ6872",
-        "airline": "OZ",
-        "destination": "ICN",
-        "schedule_time": "2026-12-11T15:15",
-        "estimated_time": "2026-12-11T15:33",
-        "actual_time": "2026-12-11T15:33",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C4"
-      },
-      {
-        "flight_no": "NZ4922",
-        "airline": "NZ",
-        "destination": "ICN",
-        "schedule_time": "2026-12-11T15:15",
-        "estimated_time": "2026-12-11T15:33",
-        "actual_time": "2026-12-11T15:33",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C4"
-      },
-      {
-        "flight_no": "TK9547",
-        "airline": "TK",
-        "destination": "ICN",
-        "schedule_time": "2026-12-11T15:15",
-        "estimated_time": "2026-12-11T15:33",
-        "actual_time": "2026-12-11T15:33",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C4"
-      },
-      {
         "flight_no": "TG6392",
         "airline": "TG",
         "destination": "ICN",
@@ -6783,6 +6750,39 @@
         "gate": " C4"
       },
       {
+        "flight_no": "TK9547",
+        "airline": "TK",
+        "destination": "ICN",
+        "schedule_time": "2026-12-11T15:15",
+        "estimated_time": "2026-12-11T15:33",
+        "actual_time": "2026-12-11T15:33",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C4"
+      },
+      {
+        "flight_no": "OZ6872",
+        "airline": "OZ",
+        "destination": "ICN",
+        "schedule_time": "2026-12-11T15:15",
+        "estimated_time": "2026-12-11T15:33",
+        "actual_time": "2026-12-11T15:33",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C4"
+      },
+      {
+        "flight_no": "NZ4922",
+        "airline": "NZ",
+        "destination": "ICN",
+        "schedule_time": "2026-12-11T15:15",
+        "estimated_time": "2026-12-11T15:33",
+        "actual_time": "2026-12-11T15:33",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C4"
+      },
+      {
         "flight_no": "BR196",
         "airline": "BR",
         "destination": "NRT",
@@ -6794,8 +6794,30 @@
         "gate": " C6"
       },
       {
+        "flight_no": "NZ4932",
+        "airline": "NZ",
+        "destination": "NRT",
+        "schedule_time": "2026-12-11T15:20",
+        "estimated_time": "2026-12-11T16:26",
+        "actual_time": "2026-12-11T16:26",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C6"
+      },
+      {
         "flight_no": "LO5342",
         "airline": "LO",
+        "destination": "NRT",
+        "schedule_time": "2026-12-11T15:20",
+        "estimated_time": "2026-12-11T16:26",
+        "actual_time": "2026-12-11T16:26",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C6"
+      },
+      {
+        "flight_no": "TK9408",
+        "airline": "TK",
         "destination": "NRT",
         "schedule_time": "2026-12-11T15:20",
         "estimated_time": "2026-12-11T16:26",
@@ -6818,28 +6840,6 @@
       {
         "flight_no": "NH5806",
         "airline": "NH",
-        "destination": "NRT",
-        "schedule_time": "2026-12-11T15:20",
-        "estimated_time": "2026-12-11T16:26",
-        "actual_time": "2026-12-11T16:26",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C6"
-      },
-      {
-        "flight_no": "NZ4932",
-        "airline": "NZ",
-        "destination": "NRT",
-        "schedule_time": "2026-12-11T15:20",
-        "estimated_time": "2026-12-11T16:26",
-        "actual_time": "2026-12-11T16:26",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C6"
-      },
-      {
-        "flight_no": "TK9408",
-        "airline": "TK",
         "destination": "NRT",
         "schedule_time": "2026-12-11T15:20",
         "estimated_time": "2026-12-11T16:26",
@@ -6981,8 +6981,8 @@
         "gate": " A6"
       },
       {
-        "flight_no": "DL7719",
-        "airline": "DL",
+        "flight_no": "KE5694",
+        "airline": "KE",
         "destination": "ICN",
         "schedule_time": "2026-12-11T15:40",
         "estimated_time": "2026-12-11T16:13",
@@ -6992,8 +6992,8 @@
         "gate": " A6"
       },
       {
-        "flight_no": "KE5694",
-        "airline": "KE",
+        "flight_no": "DL7719",
+        "airline": "DL",
         "destination": "ICN",
         "schedule_time": "2026-12-11T15:40",
         "estimated_time": "2026-12-11T16:13",
@@ -7014,8 +7014,8 @@
         "gate": " A9"
       },
       {
-        "flight_no": "KL4974",
-        "airline": "KL",
+        "flight_no": "MH5602",
+        "airline": "MH",
         "destination": "PUS",
         "schedule_time": "2026-12-11T15:40",
         "estimated_time": "2026-12-11T15:37",
@@ -7036,8 +7036,8 @@
         "gate": " A9"
       },
       {
-        "flight_no": "MH5602",
-        "airline": "MH",
+        "flight_no": "KL4974",
+        "airline": "KL",
         "destination": "PUS",
         "schedule_time": "2026-12-11T15:40",
         "estimated_time": "2026-12-11T15:37",
@@ -7168,8 +7168,8 @@
         "gate": " D9"
       },
       {
-        "flight_no": "KL4988",
-        "airline": "KL",
+        "flight_no": "MH5595",
+        "airline": "MH",
         "destination": "FUK",
         "schedule_time": "2026-12-11T16:25",
         "estimated_time": "2026-12-11T16:25",
@@ -7179,8 +7179,8 @@
         "gate": " D9"
       },
       {
-        "flight_no": "MH5595",
-        "airline": "MH",
+        "flight_no": "KL4988",
+        "airline": "KL",
         "destination": "FUK",
         "schedule_time": "2026-12-11T16:25",
         "estimated_time": "2026-12-11T16:25",
@@ -7410,6 +7410,28 @@
         "gate": " C7"
       },
       {
+        "flight_no": "TR867",
+        "airline": "TR",
+        "destination": "SIN",
+        "schedule_time": "2026-12-11T16:40",
+        "estimated_time": "2026-12-11T18:30",
+        "actual_time": "",
+        "status": "取消CANCELLED",
+        "terminal": "1",
+        "gate": "   "
+      },
+      {
+        "flight_no": "SQ8647",
+        "airline": "SQ",
+        "destination": "SIN",
+        "schedule_time": "2026-12-11T16:40",
+        "estimated_time": "2026-12-11T18:30",
+        "actual_time": "",
+        "status": "取消CANCELLED",
+        "terminal": "1",
+        "gate": "   "
+      },
+      {
         "flight_no": "CI122",
         "airline": "CI",
         "destination": "OKA",
@@ -7498,8 +7520,8 @@
         "gate": "D18"
       },
       {
-        "flight_no": "NH5810",
-        "airline": "NH",
+        "flight_no": "TG6334",
+        "airline": "TG",
         "destination": "OKA",
         "schedule_time": "2026-12-11T16:50",
         "estimated_time": "2026-12-11T16:55",
@@ -7520,8 +7542,8 @@
         "gate": "D18"
       },
       {
-        "flight_no": "TG6334",
-        "airline": "TG",
+        "flight_no": "NZ4904",
+        "airline": "NZ",
         "destination": "OKA",
         "schedule_time": "2026-12-11T16:50",
         "estimated_time": "2026-12-11T16:55",
@@ -7531,8 +7553,8 @@
         "gate": "D18"
       },
       {
-        "flight_no": "NZ4904",
-        "airline": "NZ",
+        "flight_no": "NH5810",
+        "airline": "NH",
         "destination": "OKA",
         "schedule_time": "2026-12-11T16:50",
         "estimated_time": "2026-12-11T16:55",
@@ -7630,8 +7652,8 @@
         "gate": " D1"
       },
       {
-        "flight_no": "JL5114",
-        "airline": "JL",
+        "flight_no": "KL4998",
+        "airline": "KL",
         "destination": "NGO",
         "schedule_time": "2026-12-11T17:15",
         "estimated_time": "2026-12-11T18:01",
@@ -7641,8 +7663,8 @@
         "gate": " D1"
       },
       {
-        "flight_no": "KL4998",
-        "airline": "KL",
+        "flight_no": "JL5114",
+        "airline": "JL",
         "destination": "NGO",
         "schedule_time": "2026-12-11T17:15",
         "estimated_time": "2026-12-11T18:01",
@@ -8004,8 +8026,8 @@
         "gate": " A9"
       },
       {
-        "flight_no": "CI8003",
-        "airline": "CI",
+        "flight_no": "HO3506",
+        "airline": "HO",
         "destination": "PVG",
         "schedule_time": "2026-12-11T18:40",
         "estimated_time": "2026-12-11T18:32",
@@ -8015,8 +8037,8 @@
         "gate": " A9"
       },
       {
-        "flight_no": "HO3506",
-        "airline": "HO",
+        "flight_no": "CI8003",
+        "airline": "CI",
         "destination": "PVG",
         "schedule_time": "2026-12-11T18:40",
         "estimated_time": "2026-12-11T18:32",
@@ -8158,6 +8180,17 @@
         "gate": " C9"
       },
       {
+        "flight_no": "TG6266",
+        "airline": "TG",
+        "destination": "JFK",
+        "schedule_time": "2026-12-11T19:20",
+        "estimated_time": "2026-12-11T19:33",
+        "actual_time": "2026-12-11T19:33",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C9"
+      },
+      {
         "flight_no": "CM8017",
         "airline": "CM",
         "destination": "JFK",
@@ -8180,19 +8213,19 @@
         "gate": " C9"
       },
       {
-        "flight_no": "TG6266",
-        "airline": "TG",
-        "destination": "JFK",
-        "schedule_time": "2026-12-11T19:20",
-        "estimated_time": "2026-12-11T19:33",
-        "actual_time": "2026-12-11T19:33",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C9"
-      },
-      {
         "flight_no": "BR36",
         "airline": "BR",
+        "destination": "YYZ",
+        "schedule_time": "2026-12-11T19:20",
+        "estimated_time": "2026-12-11T20:00",
+        "actual_time": "2026-12-11T20:00",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C7"
+      },
+      {
+        "flight_no": "TG6276",
+        "airline": "TG",
         "destination": "YYZ",
         "schedule_time": "2026-12-11T19:20",
         "estimated_time": "2026-12-11T20:00",
@@ -8215,17 +8248,6 @@
       {
         "flight_no": "AC6548",
         "airline": "AC",
-        "destination": "YYZ",
-        "schedule_time": "2026-12-11T19:20",
-        "estimated_time": "2026-12-11T20:00",
-        "actual_time": "2026-12-11T20:00",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C7"
-      },
-      {
-        "flight_no": "TG6276",
-        "airline": "TG",
         "destination": "YYZ",
         "schedule_time": "2026-12-11T19:20",
         "estimated_time": "2026-12-11T20:00",
@@ -8411,8 +8433,8 @@
         "gate": " C4"
       },
       {
-        "flight_no": "TG6244",
-        "airline": "TG",
+        "flight_no": "CM8008",
+        "airline": "CM",
         "destination": "LAX",
         "schedule_time": "2026-12-11T19:40",
         "estimated_time": "2026-12-11T19:50",
@@ -8422,8 +8444,8 @@
         "gate": " C4"
       },
       {
-        "flight_no": "CM8008",
-        "airline": "CM",
+        "flight_no": "TG6244",
+        "airline": "TG",
         "destination": "LAX",
         "schedule_time": "2026-12-11T19:40",
         "estimated_time": "2026-12-11T19:50",
@@ -8466,8 +8488,8 @@
         "gate": " C3"
       },
       {
-        "flight_no": "AV4515",
-        "airline": "AV",
+        "flight_no": "TG6326",
+        "airline": "TG",
         "destination": "DFW",
         "schedule_time": "2026-12-11T19:45",
         "estimated_time": "2026-12-11T19:49",
@@ -8477,8 +8499,8 @@
         "gate": " C3"
       },
       {
-        "flight_no": "TG6326",
-        "airline": "TG",
+        "flight_no": "AV4515",
+        "airline": "AV",
         "destination": "DFW",
         "schedule_time": "2026-12-11T19:45",
         "estimated_time": "2026-12-11T19:49",
@@ -8499,8 +8521,8 @@
         "gate": " C6"
       },
       {
-        "flight_no": "TG6252",
-        "airline": "TG",
+        "flight_no": "AV4509",
+        "airline": "AV",
         "destination": "SFO",
         "schedule_time": "2026-12-11T19:50",
         "estimated_time": "2026-12-11T19:58",
@@ -8521,8 +8543,8 @@
         "gate": " C6"
       },
       {
-        "flight_no": "AV4509",
-        "airline": "AV",
+        "flight_no": "TG6252",
+        "airline": "TG",
         "destination": "SFO",
         "schedule_time": "2026-12-11T19:50",
         "estimated_time": "2026-12-11T19:58",
@@ -8565,6 +8587,17 @@
         "gate": " C2"
       },
       {
+        "flight_no": "TG6272",
+        "airline": "TG",
+        "destination": "ORD",
+        "schedule_time": "2026-12-11T20:00",
+        "estimated_time": "2026-12-11T20:00",
+        "actual_time": "2026-12-11T20:00",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C2"
+      },
+      {
         "flight_no": "AV4519",
         "airline": "AV",
         "destination": "ORD",
@@ -8578,17 +8611,6 @@
       {
         "flight_no": "CM8018",
         "airline": "CM",
-        "destination": "ORD",
-        "schedule_time": "2026-12-11T20:00",
-        "estimated_time": "2026-12-11T20:00",
-        "actual_time": "2026-12-11T20:00",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C2"
-      },
-      {
-        "flight_no": "TG6272",
-        "airline": "TG",
         "destination": "ORD",
         "schedule_time": "2026-12-11T20:00",
         "estimated_time": "2026-12-11T20:00",
@@ -8686,17 +8708,6 @@
         "gate": "D13"
       },
       {
-        "flight_no": "AS7210",
-        "airline": "AS",
-        "destination": "SEA",
-        "schedule_time": "2026-12-11T20:30",
-        "estimated_time": "2026-12-11T20:41",
-        "actual_time": "2026-12-11T20:41",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": "D13"
-      },
-      {
         "flight_no": "AA8370",
         "airline": "AA",
         "destination": "SEA",
@@ -8708,8 +8719,30 @@
         "gate": "D13"
       },
       {
+        "flight_no": "AS7210",
+        "airline": "AS",
+        "destination": "SEA",
+        "schedule_time": "2026-12-11T20:30",
+        "estimated_time": "2026-12-11T20:41",
+        "actual_time": "2026-12-11T20:41",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": "D13"
+      },
+      {
         "flight_no": "BR205",
         "airline": "BR",
+        "destination": "BKK",
+        "schedule_time": "2026-12-11T20:45",
+        "estimated_time": "2026-12-11T21:01",
+        "actual_time": "2026-12-11T21:01",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C8"
+      },
+      {
+        "flight_no": "AI7063",
+        "airline": "AI",
         "destination": "BKK",
         "schedule_time": "2026-12-11T20:45",
         "estimated_time": "2026-12-11T21:01",
@@ -8732,17 +8765,6 @@
       {
         "flight_no": "TG6307",
         "airline": "TG",
-        "destination": "BKK",
-        "schedule_time": "2026-12-11T20:45",
-        "estimated_time": "2026-12-11T21:01",
-        "actual_time": "2026-12-11T21:01",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C8"
-      },
-      {
-        "flight_no": "AI7063",
-        "airline": "AI",
         "destination": "BKK",
         "schedule_time": "2026-12-11T20:45",
         "estimated_time": "2026-12-11T21:01",
@@ -9038,8 +9060,8 @@
         "gate": " A6"
       },
       {
-        "flight_no": "KL210",
-        "airline": "KL",
+        "flight_no": "UX3000",
+        "airline": "UX",
         "destination": "AMS",
         "schedule_time": "2026-12-11T23:15",
         "estimated_time": "2026-12-11T23:23",
@@ -9049,8 +9071,8 @@
         "gate": " A6"
       },
       {
-        "flight_no": "UX3000",
-        "airline": "UX",
+        "flight_no": "KL210",
+        "airline": "KL",
         "destination": "AMS",
         "schedule_time": "2026-12-11T23:15",
         "estimated_time": "2026-12-11T23:23",
@@ -9137,8 +9159,8 @@
         "gate": " C9"
       },
       {
-        "flight_no": "TG6254",
-        "airline": "TG",
+        "flight_no": "AV4507",
+        "airline": "AV",
         "destination": "SFO",
         "schedule_time": "2026-12-11T23:30",
         "estimated_time": "2026-12-11T23:54",
@@ -9159,8 +9181,8 @@
         "gate": " C9"
       },
       {
-        "flight_no": "AV4507",
-        "airline": "AV",
+        "flight_no": "TG6254",
+        "airline": "TG",
         "destination": "SFO",
         "schedule_time": "2026-12-11T23:30",
         "estimated_time": "2026-12-11T23:54",
@@ -9335,8 +9357,8 @@
         "gate": " D2"
       },
       {
-        "flight_no": "DL7721",
-        "airline": "DL",
+        "flight_no": "VN3002",
+        "airline": "VN",
         "destination": "LAX",
         "schedule_time": "2026-12-11T23:50",
         "estimated_time": "2026-12-12T00:32",
@@ -9346,8 +9368,8 @@
         "gate": " D2"
       },
       {
-        "flight_no": "VN3002",
-        "airline": "VN",
+        "flight_no": "DL7721",
+        "airline": "DL",
         "destination": "LAX",
         "schedule_time": "2026-12-11T23:50",
         "estimated_time": "2026-12-12T00:32",
@@ -9423,8 +9445,8 @@
         "gate": " C2"
       },
       {
-        "flight_no": "AC6546",
-        "airline": "AC",
+        "flight_no": "TG6274",
+        "airline": "TG",
         "destination": "YVR",
         "schedule_time": "2026-12-11T23:55",
         "estimated_time": "2026-12-12T00:12",
@@ -9434,8 +9456,8 @@
         "gate": " C2"
       },
       {
-        "flight_no": "TG6274",
-        "airline": "TG",
+        "flight_no": "AC6546",
+        "airline": "AC",
         "destination": "YVR",
         "schedule_time": "2026-12-11T23:55",
         "estimated_time": "2026-12-12T00:12",
@@ -9456,8 +9478,8 @@
         "gate": " C6"
       },
       {
-        "flight_no": "AV4501",
-        "airline": "AV",
+        "flight_no": "TG6246",
+        "airline": "TG",
         "destination": "LAX",
         "schedule_time": "2026-12-11T23:55",
         "estimated_time": "2026-12-12T00:27",
@@ -9467,8 +9489,8 @@
         "gate": " C6"
       },
       {
-        "flight_no": "TG6246",
-        "airline": "TG",
+        "flight_no": "AV4501",
+        "airline": "AV",
         "destination": "LAX",
         "schedule_time": "2026-12-11T23:55",
         "estimated_time": "2026-12-12T00:27",
@@ -9500,8 +9522,8 @@
         "gate": "D12"
       },
       {
-        "flight_no": "AA8366",
-        "airline": "AA",
+        "flight_no": "AS7218",
+        "airline": "AS",
         "destination": "SFO",
         "schedule_time": "2026-12-12T00:05",
         "estimated_time": "2026-12-12T00:27",
@@ -9511,8 +9533,8 @@
         "gate": "D12"
       },
       {
-        "flight_no": "AS7218",
-        "airline": "AS",
+        "flight_no": "AA8366",
+        "airline": "AA",
         "destination": "SFO",
         "schedule_time": "2026-12-12T00:05",
         "estimated_time": "2026-12-12T00:27",
@@ -9669,7 +9691,7 @@
         "airline": "CI",
         "destination": "ANC",
         "schedule_time": "2026-12-12T01:50",
-        "estimated_time": "2026-12-12T11:00",
+        "estimated_time": "2026-12-11T12:30",
         "actual_time": "",
         "status": "時間更改SCHEDULE CHANGE",
         "terminal": "1",
@@ -9691,9 +9713,9 @@
         "airline": "CI",
         "destination": "DEL",
         "schedule_time": "2026-12-12T02:20",
-        "estimated_time": "2026-12-12T03:25",
-        "actual_time": "",
-        "status": "時間更改SCHEDULE CHANGE",
+        "estimated_time": "2026-12-12T03:15",
+        "actual_time": "2026-12-12T03:15",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": ""
       },
@@ -9878,9 +9900,9 @@
         "airline": "CK",
         "destination": "PVG",
         "schedule_time": "2026-12-12T03:05",
-        "estimated_time": "2026-12-12T03:05",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T02:31",
+        "actual_time": "2026-12-12T02:31",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": ""
       },
@@ -9933,7 +9955,7 @@
         "airline": "CI",
         "destination": "LAX",
         "schedule_time": "2026-12-12T04:10",
-        "estimated_time": "2026-12-12T11:05",
+        "estimated_time": "2026-12-12T12:05",
         "actual_time": "",
         "status": "時間更改SCHEDULE CHANGE",
         "terminal": "1",
@@ -9966,9 +9988,9 @@
         "airline": "Y8",
         "destination": "CAN",
         "schedule_time": "2026-12-12T05:30",
-        "estimated_time": "2026-12-12T05:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T04:25",
+        "actual_time": "2026-12-12T04:25",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": ""
       },
@@ -9977,9 +9999,9 @@
         "airline": "VZ",
         "destination": "CTS",
         "schedule_time": "2026-12-12T05:40",
-        "estimated_time": "2026-12-12T05:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T05:37",
+        "actual_time": "2026-12-12T05:37",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " A4"
       },
@@ -9988,9 +10010,9 @@
         "airline": "CI",
         "destination": "KMJ",
         "schedule_time": "2026-12-12T05:50",
-        "estimated_time": "2026-12-12T05:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T05:58",
+        "actual_time": "2026-12-12T05:58",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " D5"
       },
@@ -9999,9 +10021,9 @@
         "airline": "JL",
         "destination": "KMJ",
         "schedule_time": "2026-12-12T05:50",
-        "estimated_time": "2026-12-12T05:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T05:58",
+        "actual_time": "2026-12-12T05:58",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " D5"
       },
@@ -10010,9 +10032,9 @@
         "airline": "VZ",
         "destination": "KIX",
         "schedule_time": "2026-12-12T05:55",
-        "estimated_time": "2026-12-12T05:55",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T05:54",
+        "actual_time": "2026-12-12T05:54",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " A2"
       },
@@ -10021,20 +10043,9 @@
         "airline": "BR",
         "destination": "CTS",
         "schedule_time": "2026-12-12T06:15",
-        "estimated_time": "2026-12-12T06:15",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " B8"
-      },
-      {
-        "flight_no": "NH5838",
-        "airline": "NH",
-        "destination": "CTS",
-        "schedule_time": "2026-12-12T06:15",
-        "estimated_time": "2026-12-12T06:15",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T06:26",
+        "actual_time": "2026-12-12T06:26",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " B8"
       },
@@ -10043,9 +10054,9 @@
         "airline": "TG",
         "destination": "CTS",
         "schedule_time": "2026-12-12T06:15",
-        "estimated_time": "2026-12-12T06:15",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T06:26",
+        "actual_time": "2026-12-12T06:26",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " B8"
       },
@@ -10054,9 +10065,20 @@
         "airline": "NZ",
         "destination": "CTS",
         "schedule_time": "2026-12-12T06:15",
-        "estimated_time": "2026-12-12T06:15",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T06:26",
+        "actual_time": "2026-12-12T06:26",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " B8"
+      },
+      {
+        "flight_no": "NH5838",
+        "airline": "NH",
+        "destination": "CTS",
+        "schedule_time": "2026-12-12T06:15",
+        "estimated_time": "2026-12-12T06:26",
+        "actual_time": "2026-12-12T06:26",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " B8"
       },
@@ -10065,9 +10087,9 @@
         "airline": "IT",
         "destination": "CTS",
         "schedule_time": "2026-12-12T06:20",
-        "estimated_time": "2026-12-12T06:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T06:18",
+        "actual_time": "2026-12-12T06:18",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " B5"
       },
@@ -10076,9 +10098,9 @@
         "airline": "BR",
         "destination": "KIX",
         "schedule_time": "2026-12-12T06:30",
-        "estimated_time": "2026-12-12T06:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T06:36",
+        "actual_time": "2026-12-12T06:36",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " B7"
       },
@@ -10087,9 +10109,9 @@
         "airline": "TG",
         "destination": "KIX",
         "schedule_time": "2026-12-12T06:30",
-        "estimated_time": "2026-12-12T06:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T06:36",
+        "actual_time": "2026-12-12T06:36",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " B7"
       },
@@ -10098,9 +10120,9 @@
         "airline": "NH",
         "destination": "KIX",
         "schedule_time": "2026-12-12T06:30",
-        "estimated_time": "2026-12-12T06:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T06:36",
+        "actual_time": "2026-12-12T06:36",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " B7"
       },
@@ -10109,9 +10131,9 @@
         "airline": "NZ",
         "destination": "KIX",
         "schedule_time": "2026-12-12T06:30",
-        "estimated_time": "2026-12-12T06:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T06:36",
+        "actual_time": "2026-12-12T06:36",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " B7"
       },
@@ -10121,8 +10143,8 @@
         "destination": "CJU",
         "schedule_time": "2026-12-12T06:30",
         "estimated_time": "2026-12-12T06:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "actual_time": "2026-12-12T06:30",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": "B1R"
       },
@@ -10131,31 +10153,9 @@
         "airline": "BR",
         "destination": "KMQ",
         "schedule_time": "2026-12-12T06:35",
-        "estimated_time": "2026-12-12T06:35",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " C9"
-      },
-      {
-        "flight_no": "TG6376",
-        "airline": "TG",
-        "destination": "KMQ",
-        "schedule_time": "2026-12-12T06:35",
-        "estimated_time": "2026-12-12T06:35",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " C9"
-      },
-      {
-        "flight_no": "NH5820",
-        "airline": "NH",
-        "destination": "KMQ",
-        "schedule_time": "2026-12-12T06:35",
-        "estimated_time": "2026-12-12T06:35",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T06:34",
+        "actual_time": "2026-12-12T06:34",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C9"
       },
@@ -10164,9 +10164,9 @@
         "airline": "TK",
         "destination": "KMQ",
         "schedule_time": "2026-12-12T06:35",
-        "estimated_time": "2026-12-12T06:35",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T06:34",
+        "actual_time": "2026-12-12T06:34",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C9"
       },
@@ -10175,9 +10175,31 @@
         "airline": "NZ",
         "destination": "KMQ",
         "schedule_time": "2026-12-12T06:35",
-        "estimated_time": "2026-12-12T06:35",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T06:34",
+        "actual_time": "2026-12-12T06:34",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C9"
+      },
+      {
+        "flight_no": "TG6376",
+        "airline": "TG",
+        "destination": "KMQ",
+        "schedule_time": "2026-12-12T06:35",
+        "estimated_time": "2026-12-12T06:34",
+        "actual_time": "2026-12-12T06:34",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C9"
+      },
+      {
+        "flight_no": "NH5820",
+        "airline": "NH",
+        "destination": "KMQ",
+        "schedule_time": "2026-12-12T06:35",
+        "estimated_time": "2026-12-12T06:34",
+        "actual_time": "2026-12-12T06:34",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C9"
       },
@@ -10197,9 +10219,9 @@
         "airline": "IT",
         "destination": "OKA",
         "schedule_time": "2026-12-12T06:35",
-        "estimated_time": "2026-12-12T06:35",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T06:43",
+        "actual_time": "2026-12-12T06:43",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": "B1R"
       },
@@ -10208,9 +10230,9 @@
         "airline": "IT",
         "destination": "ISG",
         "schedule_time": "2026-12-12T06:35",
-        "estimated_time": "2026-12-12T06:35",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T06:37",
+        "actual_time": "2026-12-12T06:37",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " B2"
       },
@@ -10219,9 +10241,9 @@
         "airline": "IT",
         "destination": "FUK",
         "schedule_time": "2026-12-12T06:45",
-        "estimated_time": "2026-12-12T06:45",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T06:44",
+        "actual_time": "2026-12-12T06:44",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": "B1R"
       },
@@ -10296,7 +10318,7 @@
         "airline": "CI",
         "destination": "ANC",
         "schedule_time": "2026-12-12T06:50",
-        "estimated_time": "2026-12-12T08:40",
+        "estimated_time": "2026-12-12T09:40",
         "actual_time": "",
         "status": "時間更改SCHEDULE CHANGE",
         "terminal": "1",
@@ -10305,28 +10327,6 @@
       {
         "flight_no": "BR112",
         "airline": "BR",
-        "destination": "OKA",
-        "schedule_time": "2026-12-12T06:55",
-        "estimated_time": "2026-12-12T06:55",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "C10"
-      },
-      {
-        "flight_no": "NH5836",
-        "airline": "NH",
-        "destination": "OKA",
-        "schedule_time": "2026-12-12T06:55",
-        "estimated_time": "2026-12-12T06:55",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "C10"
-      },
-      {
-        "flight_no": "NZ4907",
-        "airline": "NZ",
         "destination": "OKA",
         "schedule_time": "2026-12-12T06:55",
         "estimated_time": "2026-12-12T06:55",
@@ -10349,6 +10349,28 @@
       {
         "flight_no": "TK9454",
         "airline": "TK",
+        "destination": "OKA",
+        "schedule_time": "2026-12-12T06:55",
+        "estimated_time": "2026-12-12T06:55",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "C10"
+      },
+      {
+        "flight_no": "NH5836",
+        "airline": "NH",
+        "destination": "OKA",
+        "schedule_time": "2026-12-12T06:55",
+        "estimated_time": "2026-12-12T06:55",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "C10"
+      },
+      {
+        "flight_no": "NZ4907",
+        "airline": "NZ",
         "destination": "OKA",
         "schedule_time": "2026-12-12T06:55",
         "estimated_time": "2026-12-12T06:55",
@@ -10446,6 +10468,28 @@
         "gate": "C5R"
       },
       {
+        "flight_no": "NZ4926",
+        "airline": "NZ",
+        "destination": "ICN",
+        "schedule_time": "2026-12-12T07:05",
+        "estimated_time": "2026-12-12T07:05",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "C5R"
+      },
+      {
+        "flight_no": "LO5348",
+        "airline": "LO",
+        "destination": "ICN",
+        "schedule_time": "2026-12-12T07:05",
+        "estimated_time": "2026-12-12T07:05",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "C5R"
+      },
+      {
         "flight_no": "B77028",
         "airline": "B7",
         "destination": "ICN",
@@ -10470,28 +10514,6 @@
       {
         "flight_no": "AC6535",
         "airline": "AC",
-        "destination": "ICN",
-        "schedule_time": "2026-12-12T07:05",
-        "estimated_time": "2026-12-12T07:05",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "C5R"
-      },
-      {
-        "flight_no": "NZ4926",
-        "airline": "NZ",
-        "destination": "ICN",
-        "schedule_time": "2026-12-12T07:05",
-        "estimated_time": "2026-12-12T07:05",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "C5R"
-      },
-      {
-        "flight_no": "LO5348",
-        "airline": "LO",
         "destination": "ICN",
         "schedule_time": "2026-12-12T07:05",
         "estimated_time": "2026-12-12T07:05",
@@ -10692,9 +10714,9 @@
         "airline": "BR",
         "destination": "ANC",
         "schedule_time": "2026-12-12T07:25",
-        "estimated_time": "2026-12-12T07:20",
+        "estimated_time": "2026-12-12T08:10",
         "actual_time": "",
-        "status": "準時ON TIME",
+        "status": "時間更改SCHEDULE CHANGE",
         "terminal": "1",
         "gate": ""
       },
@@ -10710,8 +10732,8 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "TK9467",
-        "airline": "TK",
+        "flight_no": "TG6323",
+        "airline": "TG",
         "destination": "CNX",
         "schedule_time": "2026-12-12T07:30",
         "estimated_time": "2026-12-12T07:30",
@@ -10721,8 +10743,8 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "TG6323",
-        "airline": "TG",
+        "flight_no": "TK9467",
+        "airline": "TK",
         "destination": "CNX",
         "schedule_time": "2026-12-12T07:30",
         "estimated_time": "2026-12-12T07:30",
@@ -10820,8 +10842,8 @@
         "gate": " D6"
       },
       {
-        "flight_no": "JL5112",
-        "airline": "JL",
+        "flight_no": "KL4984",
+        "airline": "KL",
         "destination": "NGO",
         "schedule_time": "2026-12-12T07:40",
         "estimated_time": "2026-12-12T07:40",
@@ -10831,8 +10853,8 @@
         "gate": " D6"
       },
       {
-        "flight_no": "KL4984",
-        "airline": "KL",
+        "flight_no": "JL5112",
+        "airline": "JL",
         "destination": "NGO",
         "schedule_time": "2026-12-12T07:40",
         "estimated_time": "2026-12-12T07:40",
@@ -10853,8 +10875,8 @@
         "gate": " C6"
       },
       {
-        "flight_no": "TG6305",
-        "airline": "TG",
+        "flight_no": "AI7055",
+        "airline": "AI",
         "destination": "BKK",
         "schedule_time": "2026-12-12T07:40",
         "estimated_time": "2026-12-12T07:40",
@@ -10864,8 +10886,8 @@
         "gate": " C6"
       },
       {
-        "flight_no": "AI7055",
-        "airline": "AI",
+        "flight_no": "TG6305",
+        "airline": "TG",
         "destination": "BKK",
         "schedule_time": "2026-12-12T07:40",
         "estimated_time": "2026-12-12T07:40",
@@ -10985,17 +11007,6 @@
         "gate": " B7"
       },
       {
-        "flight_no": "KE5692",
-        "airline": "KE",
-        "destination": "ICN",
-        "schedule_time": "2026-12-12T07:50",
-        "estimated_time": "2026-12-12T07:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": " B7"
-      },
-      {
         "flight_no": "AF4161",
         "airline": "AF",
         "destination": "ICN",
@@ -11009,6 +11020,17 @@
       {
         "flight_no": "DL7717",
         "airline": "DL",
+        "destination": "ICN",
+        "schedule_time": "2026-12-12T07:50",
+        "estimated_time": "2026-12-12T07:50",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": " B7"
+      },
+      {
+        "flight_no": "KE5692",
+        "airline": "KE",
         "destination": "ICN",
         "schedule_time": "2026-12-12T07:50",
         "estimated_time": "2026-12-12T07:50",
@@ -11062,6 +11084,17 @@
         "gate": "C5R"
       },
       {
+        "flight_no": "TG6364",
+        "airline": "TG",
+        "destination": "NRT",
+        "schedule_time": "2026-12-12T07:55",
+        "estimated_time": "2026-12-12T07:55",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "C5R"
+      },
+      {
         "flight_no": "NH5850",
         "airline": "NH",
         "destination": "NRT",
@@ -11086,17 +11119,6 @@
       {
         "flight_no": "AC6536",
         "airline": "AC",
-        "destination": "NRT",
-        "schedule_time": "2026-12-12T07:55",
-        "estimated_time": "2026-12-12T07:55",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "C5R"
-      },
-      {
-        "flight_no": "TG6364",
-        "airline": "TG",
         "destination": "NRT",
         "schedule_time": "2026-12-12T07:55",
         "estimated_time": "2026-12-12T07:55",
@@ -11139,6 +11161,17 @@
         "gate": "C5R"
       },
       {
+        "flight_no": "TG6362",
+        "airline": "TG",
+        "destination": "FUK",
+        "schedule_time": "2026-12-12T08:00",
+        "estimated_time": "2026-12-12T08:00",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "C5R"
+      },
+      {
         "flight_no": "NH5802",
         "airline": "NH",
         "destination": "FUK",
@@ -11152,17 +11185,6 @@
       {
         "flight_no": "NZ4906",
         "airline": "NZ",
-        "destination": "FUK",
-        "schedule_time": "2026-12-12T08:00",
-        "estimated_time": "2026-12-12T08:00",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "C5R"
-      },
-      {
-        "flight_no": "TG6362",
-        "airline": "TG",
         "destination": "FUK",
         "schedule_time": "2026-12-12T08:00",
         "estimated_time": "2026-12-12T08:00",
@@ -11216,8 +11238,8 @@
         "gate": " C9"
       },
       {
-        "flight_no": "TG6303",
-        "airline": "TG",
+        "flight_no": "AI7053",
+        "airline": "AI",
         "destination": "BKK",
         "schedule_time": "2026-12-12T08:05",
         "estimated_time": "2026-12-12T08:05",
@@ -11227,8 +11249,8 @@
         "gate": " C9"
       },
       {
-        "flight_no": "AI7053",
-        "airline": "AI",
+        "flight_no": "TG6303",
+        "airline": "TG",
         "destination": "BKK",
         "schedule_time": "2026-12-12T08:05",
         "estimated_time": "2026-12-12T08:05",
@@ -11304,6 +11326,17 @@
         "gate": "D5R"
       },
       {
+        "flight_no": "MH5604",
+        "airline": "MH",
+        "destination": "OKA",
+        "schedule_time": "2026-12-12T08:15",
+        "estimated_time": "2026-12-12T08:10",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "D5R"
+      },
+      {
         "flight_no": "KL4997",
         "airline": "KL",
         "destination": "OKA",
@@ -11317,17 +11350,6 @@
       {
         "flight_no": "JL5134",
         "airline": "JL",
-        "destination": "OKA",
-        "schedule_time": "2026-12-12T08:15",
-        "estimated_time": "2026-12-12T08:10",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "D5R"
-      },
-      {
-        "flight_no": "MH5604",
-        "airline": "MH",
         "destination": "OKA",
         "schedule_time": "2026-12-12T08:15",
         "estimated_time": "2026-12-12T08:10",
@@ -11513,6 +11535,17 @@
         "gate": "C5R"
       },
       {
+        "flight_no": "NH5812",
+        "airline": "NH",
+        "destination": "KIX",
+        "schedule_time": "2026-12-12T08:30",
+        "estimated_time": "2026-12-12T08:20",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "C5R"
+      },
+      {
         "flight_no": "TG6356",
         "airline": "TG",
         "destination": "KIX",
@@ -11535,22 +11568,11 @@
         "gate": "C5R"
       },
       {
-        "flight_no": "NH5812",
-        "airline": "NH",
-        "destination": "KIX",
-        "schedule_time": "2026-12-12T08:30",
-        "estimated_time": "2026-12-12T08:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "C5R"
-      },
-      {
         "flight_no": "CI5865",
         "airline": "CI",
         "destination": "KUL",
         "schedule_time": "2026-12-12T08:30",
-        "estimated_time": "2026-12-12T10:00",
+        "estimated_time": "2026-12-12T10:30",
         "actual_time": "",
         "status": "時間更改SCHEDULE CHANGE",
         "terminal": "1",
@@ -11631,7 +11653,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": " B3"
+        "gate": " B2"
       },
       {
         "flight_no": "BR265",
@@ -11653,7 +11675,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": " A1"
+        "gate": " A2"
       },
       {
         "flight_no": "CI501",
@@ -11796,7 +11818,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": " B2"
+        "gate": " B3"
       },
       {
         "flight_no": "CI5258",
@@ -11884,7 +11906,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": " C7"
+        "gate": " C8"
       },
       {
         "flight_no": "BR391",
@@ -12016,18 +12038,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": " A2"
-      },
-      {
-        "flight_no": "MH5599",
-        "airline": "MH",
-        "destination": "PEN",
-        "schedule_time": "2026-12-12T09:30",
-        "estimated_time": "2026-12-12T09:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": " A2"
+        "gate": " A1"
       },
       {
         "flight_no": "DL7723",
@@ -12038,11 +12049,33 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": " A2"
+        "gate": " A1"
+      },
+      {
+        "flight_no": "MH5599",
+        "airline": "MH",
+        "destination": "PEN",
+        "schedule_time": "2026-12-12T09:30",
+        "estimated_time": "2026-12-12T09:30",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": " A1"
       },
       {
         "flight_no": "BR116",
         "airline": "BR",
+        "destination": "CTS",
+        "schedule_time": "2026-12-12T09:30",
+        "estimated_time": "2026-12-12T09:30",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": " C1"
+      },
+      {
+        "flight_no": "NH5816",
+        "airline": "NH",
         "destination": "CTS",
         "schedule_time": "2026-12-12T09:30",
         "estimated_time": "2026-12-12T09:30",
@@ -12085,17 +12118,6 @@
         "gate": " C1"
       },
       {
-        "flight_no": "NH5816",
-        "airline": "NH",
-        "destination": "CTS",
-        "schedule_time": "2026-12-12T09:30",
-        "estimated_time": "2026-12-12T09:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " C1"
-      },
-      {
         "flight_no": "BR325",
         "airline": "BR",
         "destination": "BNE",
@@ -12129,8 +12151,8 @@
         "gate": "D13"
       },
       {
-        "flight_no": "AI7059",
-        "airline": "AI",
+        "flight_no": "SQ5803",
+        "airline": "SQ",
         "destination": "SIN",
         "schedule_time": "2026-12-12T09:35",
         "estimated_time": "2026-12-12T09:35",
@@ -12140,8 +12162,8 @@
         "gate": "D13"
       },
       {
-        "flight_no": "SQ5803",
-        "airline": "SQ",
+        "flight_no": "AI7059",
+        "airline": "AI",
         "destination": "SIN",
         "schedule_time": "2026-12-12T09:35",
         "estimated_time": "2026-12-12T09:35",
@@ -12155,11 +12177,11 @@
         "airline": "MM",
         "destination": "KIX",
         "schedule_time": "2026-12-12T09:40",
-        "estimated_time": "2026-12-12T09:40",
+        "estimated_time": "2026-12-12T11:00",
         "actual_time": "",
-        "status": "準時ON TIME",
+        "status": "時間更改SCHEDULE CHANGE",
         "terminal": "1",
-        "gate": " B3"
+        "gate": "B1R"
       },
       {
         "flight_no": "CI152",
@@ -12192,18 +12214,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": " C8"
-      },
-      {
-        "flight_no": "AI7065",
-        "airline": "AI",
-        "destination": "BKK",
-        "schedule_time": "2026-12-12T09:45",
-        "estimated_time": "2026-12-12T09:45",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " C8"
+        "gate": " C7"
       },
       {
         "flight_no": "TG6317",
@@ -12214,7 +12225,18 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": " C8"
+        "gate": " C7"
+      },
+      {
+        "flight_no": "AI7065",
+        "airline": "AI",
+        "destination": "BKK",
+        "schedule_time": "2026-12-12T09:45",
+        "estimated_time": "2026-12-12T09:45",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": " C7"
       },
       {
         "flight_no": "BR383",
@@ -12247,7 +12269,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": " A1"
+        "gate": " A3"
       },
       {
         "flight_no": "MM922",
@@ -12283,6 +12305,17 @@
         "gate": "C5R"
       },
       {
+        "flight_no": "CA5512",
+        "airline": "CA",
+        "destination": "PVG",
+        "schedule_time": "2026-12-12T09:50",
+        "estimated_time": "2026-12-12T09:50",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "C5R"
+      },
+      {
         "flight_no": "B77016",
         "airline": "B7",
         "destination": "PVG",
@@ -12296,17 +12329,6 @@
       {
         "flight_no": "HO3182",
         "airline": "HO",
-        "destination": "PVG",
-        "schedule_time": "2026-12-12T09:50",
-        "estimated_time": "2026-12-12T09:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "C5R"
-      },
-      {
-        "flight_no": "CA5512",
-        "airline": "CA",
         "destination": "PVG",
         "schedule_time": "2026-12-12T09:50",
         "estimated_time": "2026-12-12T09:50",
@@ -12492,6 +12514,17 @@
         "gate": "D17"
       },
       {
+        "flight_no": "NH5818",
+        "airline": "NH",
+        "destination": "SDJ",
+        "schedule_time": "2026-12-12T10:15",
+        "estimated_time": "2026-12-12T10:15",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "D17"
+      },
+      {
         "flight_no": "NZ4910",
         "airline": "NZ",
         "destination": "SDJ",
@@ -12516,17 +12549,6 @@
       {
         "flight_no": "TG6372",
         "airline": "TG",
-        "destination": "SDJ",
-        "schedule_time": "2026-12-12T10:15",
-        "estimated_time": "2026-12-12T10:15",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "D17"
-      },
-      {
-        "flight_no": "NH5818",
-        "airline": "NH",
         "destination": "SDJ",
         "schedule_time": "2026-12-12T10:15",
         "estimated_time": "2026-12-12T10:15",
@@ -12624,17 +12646,6 @@
         "gate": " D4"
       },
       {
-        "flight_no": "CI9902",
-        "airline": "CI",
-        "destination": "NRT",
-        "schedule_time": "2026-12-12T10:40",
-        "estimated_time": "2026-12-12T10:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " D4"
-      },
-      {
         "flight_no": "MH9796",
         "airline": "MH",
         "destination": "NRT",
@@ -12648,6 +12659,17 @@
       {
         "flight_no": "AA8424",
         "airline": "AA",
+        "destination": "NRT",
+        "schedule_time": "2026-12-12T10:40",
+        "estimated_time": "2026-12-12T10:40",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": " D4"
+      },
+      {
+        "flight_no": "CI9902",
+        "airline": "CI",
         "destination": "NRT",
         "schedule_time": "2026-12-12T10:40",
         "estimated_time": "2026-12-12T10:40",
@@ -12855,17 +12877,6 @@
         "gate": " C5"
       },
       {
-        "flight_no": "AV4505",
-        "airline": "AV",
-        "destination": "LAX",
-        "schedule_time": "2026-12-12T11:20",
-        "estimated_time": "2026-12-12T11:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " C5"
-      },
-      {
         "flight_no": "CM8006",
         "airline": "CM",
         "destination": "LAX",
@@ -12879,6 +12890,17 @@
       {
         "flight_no": "TG6242",
         "airline": "TG",
+        "destination": "LAX",
+        "schedule_time": "2026-12-12T11:20",
+        "estimated_time": "2026-12-12T11:20",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": " C5"
+      },
+      {
+        "flight_no": "AV4505",
+        "airline": "AV",
         "destination": "LAX",
         "schedule_time": "2026-12-12T11:20",
         "estimated_time": "2026-12-12T11:20",
@@ -13823,8 +13845,8 @@
         "gate": "D10"
       },
       {
-        "flight_no": "QF8740",
-        "airline": "QF",
+        "flight_no": "JL5048",
+        "airline": "JL",
         "destination": "NRT",
         "schedule_time": "2026-12-12T14:25",
         "estimated_time": "2026-12-12T14:25",
@@ -13834,8 +13856,8 @@
         "gate": "D10"
       },
       {
-        "flight_no": "JL5048",
-        "airline": "JL",
+        "flight_no": "QF8740",
+        "airline": "QF",
         "destination": "NRT",
         "schedule_time": "2026-12-12T14:25",
         "estimated_time": "2026-12-12T14:25",
@@ -14175,8 +14197,8 @@
         "gate": " D7"
       },
       {
-        "flight_no": "B77010",
-        "airline": "B7",
+        "flight_no": "BR2782",
+        "airline": "BR",
         "destination": "PVG",
         "schedule_time": "2026-12-12T15:05",
         "estimated_time": "2026-12-12T15:05",
@@ -14186,8 +14208,8 @@
         "gate": " D7"
       },
       {
-        "flight_no": "BR2782",
-        "airline": "BR",
+        "flight_no": "B77010",
+        "airline": "B7",
         "destination": "PVG",
         "schedule_time": "2026-12-12T15:05",
         "estimated_time": "2026-12-12T15:05",
@@ -14241,28 +14263,6 @@
         "gate": " C3"
       },
       {
-        "flight_no": "B77026",
-        "airline": "B7",
-        "destination": "ICN",
-        "schedule_time": "2026-12-12T15:15",
-        "estimated_time": "2026-12-12T15:15",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " C3"
-      },
-      {
-        "flight_no": "TG6392",
-        "airline": "TG",
-        "destination": "ICN",
-        "schedule_time": "2026-12-12T15:15",
-        "estimated_time": "2026-12-12T15:15",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " C3"
-      },
-      {
         "flight_no": "TK9547",
         "airline": "TK",
         "destination": "ICN",
@@ -14287,6 +14287,28 @@
       {
         "flight_no": "OZ6872",
         "airline": "OZ",
+        "destination": "ICN",
+        "schedule_time": "2026-12-12T15:15",
+        "estimated_time": "2026-12-12T15:15",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": " C3"
+      },
+      {
+        "flight_no": "B77026",
+        "airline": "B7",
+        "destination": "ICN",
+        "schedule_time": "2026-12-12T15:15",
+        "estimated_time": "2026-12-12T15:15",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": " C3"
+      },
+      {
+        "flight_no": "TG6392",
+        "airline": "TG",
         "destination": "ICN",
         "schedule_time": "2026-12-12T15:15",
         "estimated_time": "2026-12-12T15:15",
@@ -14428,17 +14450,6 @@
         "gate": " A6"
       },
       {
-        "flight_no": "KE5694",
-        "airline": "KE",
-        "destination": "ICN",
-        "schedule_time": "2026-12-12T15:40",
-        "estimated_time": "2026-12-12T15:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": " A6"
-      },
-      {
         "flight_no": "DL7719",
         "airline": "DL",
         "destination": "ICN",
@@ -14450,8 +14461,30 @@
         "gate": " A6"
       },
       {
+        "flight_no": "KE5694",
+        "airline": "KE",
+        "destination": "ICN",
+        "schedule_time": "2026-12-12T15:40",
+        "estimated_time": "2026-12-12T15:40",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": " A6"
+      },
+      {
         "flight_no": "CI186",
         "airline": "CI",
+        "destination": "PUS",
+        "schedule_time": "2026-12-12T15:40",
+        "estimated_time": "2026-12-12T15:40",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": "B1R"
+      },
+      {
+        "flight_no": "MH5602",
+        "airline": "MH",
         "destination": "PUS",
         "schedule_time": "2026-12-12T15:40",
         "estimated_time": "2026-12-12T15:40",
@@ -14474,17 +14507,6 @@
       {
         "flight_no": "KE5698",
         "airline": "KE",
-        "destination": "PUS",
-        "schedule_time": "2026-12-12T15:40",
-        "estimated_time": "2026-12-12T15:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "B1R"
-      },
-      {
-        "flight_no": "MH5602",
-        "airline": "MH",
         "destination": "PUS",
         "schedule_time": "2026-12-12T15:40",
         "estimated_time": "2026-12-12T15:40",
@@ -14604,6 +14626,17 @@
         "gate": " D8"
       },
       {
+        "flight_no": "JL5128",
+        "airline": "JL",
+        "destination": "FUK",
+        "schedule_time": "2026-12-12T16:25",
+        "estimated_time": "2026-12-12T16:25",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": " D8"
+      },
+      {
         "flight_no": "BI3503",
         "airline": "BI",
         "destination": "FUK",
@@ -14637,30 +14670,8 @@
         "gate": " D8"
       },
       {
-        "flight_no": "JL5128",
-        "airline": "JL",
-        "destination": "FUK",
-        "schedule_time": "2026-12-12T16:25",
-        "estimated_time": "2026-12-12T16:25",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " D8"
-      },
-      {
         "flight_no": "BR102",
         "airline": "BR",
-        "destination": "FUK",
-        "schedule_time": "2026-12-12T16:25",
-        "estimated_time": "2026-12-12T16:25",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " C9"
-      },
-      {
-        "flight_no": "TK9452",
-        "airline": "TK",
         "destination": "FUK",
         "schedule_time": "2026-12-12T16:25",
         "estimated_time": "2026-12-12T16:25",
@@ -14683,6 +14694,17 @@
       {
         "flight_no": "TG6282",
         "airline": "TG",
+        "destination": "FUK",
+        "schedule_time": "2026-12-12T16:25",
+        "estimated_time": "2026-12-12T16:25",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": " C9"
+      },
+      {
+        "flight_no": "TK9452",
+        "airline": "TK",
         "destination": "FUK",
         "schedule_time": "2026-12-12T16:25",
         "estimated_time": "2026-12-12T16:25",
@@ -14791,8 +14813,8 @@
         "gate": " D5"
       },
       {
-        "flight_no": "MU8903",
-        "airline": "MU",
+        "flight_no": "CZ7975",
+        "airline": "CZ",
         "destination": "PVG",
         "schedule_time": "2026-12-12T16:35",
         "estimated_time": "2026-12-12T16:35",
@@ -14802,8 +14824,8 @@
         "gate": " D5"
       },
       {
-        "flight_no": "CZ7975",
-        "airline": "CZ",
+        "flight_no": "MU8903",
+        "airline": "MU",
         "destination": "PVG",
         "schedule_time": "2026-12-12T16:35",
         "estimated_time": "2026-12-12T16:35",
@@ -14890,6 +14912,17 @@
         "gate": " D3"
       },
       {
+        "flight_no": "KL4980",
+        "airline": "KL",
+        "destination": "OKA",
+        "schedule_time": "2026-12-12T16:45",
+        "estimated_time": "2026-12-12T16:50",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": " D3"
+      },
+      {
         "flight_no": "MH5596",
         "airline": "MH",
         "destination": "OKA",
@@ -14923,41 +14956,8 @@
         "gate": " D3"
       },
       {
-        "flight_no": "KL4980",
-        "airline": "KL",
-        "destination": "OKA",
-        "schedule_time": "2026-12-12T16:45",
-        "estimated_time": "2026-12-12T16:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " D3"
-      },
-      {
         "flight_no": "BR186",
         "airline": "BR",
-        "destination": "OKA",
-        "schedule_time": "2026-12-12T16:50",
-        "estimated_time": "2026-12-12T16:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "D14R"
-      },
-      {
-        "flight_no": "TG6334",
-        "airline": "TG",
-        "destination": "OKA",
-        "schedule_time": "2026-12-12T16:50",
-        "estimated_time": "2026-12-12T16:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "D14R"
-      },
-      {
-        "flight_no": "NZ4904",
-        "airline": "NZ",
         "destination": "OKA",
         "schedule_time": "2026-12-12T16:50",
         "estimated_time": "2026-12-12T16:50",
@@ -14980,6 +14980,28 @@
       {
         "flight_no": "NH5810",
         "airline": "NH",
+        "destination": "OKA",
+        "schedule_time": "2026-12-12T16:50",
+        "estimated_time": "2026-12-12T16:50",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "D14R"
+      },
+      {
+        "flight_no": "TG6334",
+        "airline": "TG",
+        "destination": "OKA",
+        "schedule_time": "2026-12-12T16:50",
+        "estimated_time": "2026-12-12T16:50",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "D14R"
+      },
+      {
+        "flight_no": "NZ4904",
+        "airline": "NZ",
         "destination": "OKA",
         "schedule_time": "2026-12-12T16:50",
         "estimated_time": "2026-12-12T16:50",
@@ -15088,6 +15110,17 @@
         "gate": "D11"
       },
       {
+        "flight_no": "MH5618",
+        "airline": "MH",
+        "destination": "NGO",
+        "schedule_time": "2026-12-12T17:15",
+        "estimated_time": "2026-12-12T17:15",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "D11"
+      },
+      {
         "flight_no": "JL5114",
         "airline": "JL",
         "destination": "NGO",
@@ -15101,17 +15134,6 @@
       {
         "flight_no": "KL4998",
         "airline": "KL",
-        "destination": "NGO",
-        "schedule_time": "2026-12-12T17:15",
-        "estimated_time": "2026-12-12T17:15",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "D11"
-      },
-      {
-        "flight_no": "MH5618",
-        "airline": "MH",
         "destination": "NGO",
         "schedule_time": "2026-12-12T17:15",
         "estimated_time": "2026-12-12T17:15",
@@ -15506,8 +15528,8 @@
         "gate": " D8"
       },
       {
-        "flight_no": "HO3506",
-        "airline": "HO",
+        "flight_no": "CI8003",
+        "airline": "CI",
         "destination": "PVG",
         "schedule_time": "2026-12-12T18:40",
         "estimated_time": "2026-12-12T18:40",
@@ -15517,8 +15539,8 @@
         "gate": " D8"
       },
       {
-        "flight_no": "CI8003",
-        "airline": "CI",
+        "flight_no": "HO3506",
+        "airline": "HO",
         "destination": "PVG",
         "schedule_time": "2026-12-12T18:40",
         "estimated_time": "2026-12-12T18:40",
@@ -15781,17 +15803,6 @@
         "gate": " C5"
       },
       {
-        "flight_no": "AC6548",
-        "airline": "AC",
-        "destination": "YYZ",
-        "schedule_time": "2026-12-12T19:20",
-        "estimated_time": "2026-12-12T19:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " C5"
-      },
-      {
         "flight_no": "AV4521",
         "airline": "AV",
         "destination": "YYZ",
@@ -15805,6 +15816,17 @@
       {
         "flight_no": "TG6276",
         "airline": "TG",
+        "destination": "YYZ",
+        "schedule_time": "2026-12-12T19:20",
+        "estimated_time": "2026-12-12T19:20",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": " C5"
+      },
+      {
+        "flight_no": "AC6548",
+        "airline": "AC",
         "destination": "YYZ",
         "schedule_time": "2026-12-12T19:20",
         "estimated_time": "2026-12-12T19:20",
@@ -15990,17 +16012,6 @@
         "gate": " C2"
       },
       {
-        "flight_no": "AV4503",
-        "airline": "AV",
-        "destination": "LAX",
-        "schedule_time": "2026-12-12T19:40",
-        "estimated_time": "2026-12-12T19:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " C2"
-      },
-      {
         "flight_no": "CM8008",
         "airline": "CM",
         "destination": "LAX",
@@ -16014,6 +16025,17 @@
       {
         "flight_no": "TG6244",
         "airline": "TG",
+        "destination": "LAX",
+        "schedule_time": "2026-12-12T19:40",
+        "estimated_time": "2026-12-12T19:40",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": " C2"
+      },
+      {
+        "flight_no": "AV4503",
+        "airline": "AV",
         "destination": "LAX",
         "schedule_time": "2026-12-12T19:40",
         "estimated_time": "2026-12-12T19:40",
@@ -16045,8 +16067,8 @@
         "gate": " C9"
       },
       {
-        "flight_no": "AV4515",
-        "airline": "AV",
+        "flight_no": "TG6326",
+        "airline": "TG",
         "destination": "DFW",
         "schedule_time": "2026-12-12T19:45",
         "estimated_time": "2026-12-12T19:45",
@@ -16056,8 +16078,8 @@
         "gate": " C9"
       },
       {
-        "flight_no": "TG6326",
-        "airline": "TG",
+        "flight_no": "AV4515",
+        "airline": "AV",
         "destination": "DFW",
         "schedule_time": "2026-12-12T19:45",
         "estimated_time": "2026-12-12T19:45",
@@ -16144,6 +16166,17 @@
         "gate": " C7"
       },
       {
+        "flight_no": "AV4519",
+        "airline": "AV",
+        "destination": "ORD",
+        "schedule_time": "2026-12-12T20:00",
+        "estimated_time": "2026-12-12T20:00",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": " C7"
+      },
+      {
         "flight_no": "TG6272",
         "airline": "TG",
         "destination": "ORD",
@@ -16157,17 +16190,6 @@
       {
         "flight_no": "CM8018",
         "airline": "CM",
-        "destination": "ORD",
-        "schedule_time": "2026-12-12T20:00",
-        "estimated_time": "2026-12-12T20:00",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": " C7"
-      },
-      {
-        "flight_no": "AV4519",
-        "airline": "AV",
         "destination": "ORD",
         "schedule_time": "2026-12-12T20:00",
         "estimated_time": "2026-12-12T20:00",
@@ -16254,17 +16276,6 @@
         "gate": "D12"
       },
       {
-        "flight_no": "AS7210",
-        "airline": "AS",
-        "destination": "SEA",
-        "schedule_time": "2026-12-12T20:30",
-        "estimated_time": "2026-12-12T20:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "D12"
-      },
-      {
         "flight_no": "AA8370",
         "airline": "AA",
         "destination": "SEA",
@@ -16276,8 +16287,30 @@
         "gate": "D12"
       },
       {
+        "flight_no": "AS7210",
+        "airline": "AS",
+        "destination": "SEA",
+        "schedule_time": "2026-12-12T20:30",
+        "estimated_time": "2026-12-12T20:30",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "D12"
+      },
+      {
         "flight_no": "BR205",
         "airline": "BR",
+        "destination": "BKK",
+        "schedule_time": "2026-12-12T20:45",
+        "estimated_time": "2026-12-12T20:45",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "D13"
+      },
+      {
+        "flight_no": "TK9458",
+        "airline": "TK",
         "destination": "BKK",
         "schedule_time": "2026-12-12T20:45",
         "estimated_time": "2026-12-12T20:45",
@@ -16300,17 +16333,6 @@
       {
         "flight_no": "AI7063",
         "airline": "AI",
-        "destination": "BKK",
-        "schedule_time": "2026-12-12T20:45",
-        "estimated_time": "2026-12-12T20:45",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "D13"
-      },
-      {
-        "flight_no": "TK9458",
-        "airline": "TK",
         "destination": "BKK",
         "schedule_time": "2026-12-12T20:45",
         "estimated_time": "2026-12-12T20:45",
@@ -16903,8 +16925,8 @@
         "gate": "D11"
       },
       {
-        "flight_no": "AA8362",
-        "airline": "AA",
+        "flight_no": "AS7214",
+        "airline": "AS",
         "destination": "LAX",
         "schedule_time": "2026-12-12T23:40",
         "estimated_time": "2026-12-12T23:40",
@@ -16914,8 +16936,8 @@
         "gate": "D11"
       },
       {
-        "flight_no": "AS7214",
-        "airline": "AS",
+        "flight_no": "AA8362",
+        "airline": "AA",
         "destination": "LAX",
         "schedule_time": "2026-12-12T23:40",
         "estimated_time": "2026-12-12T23:40",
@@ -16991,8 +17013,8 @@
         "gate": " D5"
       },
       {
-        "flight_no": "VN3002",
-        "airline": "VN",
+        "flight_no": "DL7721",
+        "airline": "DL",
         "destination": "LAX",
         "schedule_time": "2026-12-12T23:50",
         "estimated_time": "2026-12-12T23:50",
@@ -17002,8 +17024,8 @@
         "gate": " D5"
       },
       {
-        "flight_no": "DL7721",
-        "airline": "DL",
+        "flight_no": "VN3002",
+        "airline": "VN",
         "destination": "LAX",
         "schedule_time": "2026-12-12T23:50",
         "estimated_time": "2026-12-12T23:50",
@@ -17112,8 +17134,8 @@
         "gate": " C8"
       },
       {
-        "flight_no": "AV4501",
-        "airline": "AV",
+        "flight_no": "TG6246",
+        "airline": "TG",
         "destination": "LAX",
         "schedule_time": "2026-12-12T23:55",
         "estimated_time": "2026-12-12T23:55",
@@ -17134,8 +17156,8 @@
         "gate": " C8"
       },
       {
-        "flight_no": "TG6246",
-        "airline": "TG",
+        "flight_no": "AV4501",
+        "airline": "AV",
         "destination": "LAX",
         "schedule_time": "2026-12-12T23:55",
         "estimated_time": "2026-12-12T23:55",
@@ -17805,28 +17827,6 @@
         "gate": "   "
       },
       {
-        "flight_no": "TK9543",
-        "airline": "TK",
-        "destination": "KMQ",
-        "schedule_time": "2026-12-13T06:35",
-        "estimated_time": "2026-12-13T06:35",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "NZ4920",
-        "airline": "NZ",
-        "destination": "KMQ",
-        "schedule_time": "2026-12-13T06:35",
-        "estimated_time": "2026-12-13T06:35",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
         "flight_no": "NH5820",
         "airline": "NH",
         "destination": "KMQ",
@@ -17840,6 +17840,28 @@
       {
         "flight_no": "TG6376",
         "airline": "TG",
+        "destination": "KMQ",
+        "schedule_time": "2026-12-13T06:35",
+        "estimated_time": "2026-12-13T06:35",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
+        "flight_no": "TK9543",
+        "airline": "TK",
+        "destination": "KMQ",
+        "schedule_time": "2026-12-13T06:35",
+        "estimated_time": "2026-12-13T06:35",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
+        "flight_no": "NZ4920",
+        "airline": "NZ",
         "destination": "KMQ",
         "schedule_time": "2026-12-13T06:35",
         "estimated_time": "2026-12-13T06:35",
@@ -17970,8 +17992,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "TG6332",
-        "airline": "TG",
+        "flight_no": "NZ4907",
+        "airline": "NZ",
         "destination": "OKA",
         "schedule_time": "2026-12-13T06:55",
         "estimated_time": "2026-12-13T06:55",
@@ -17992,8 +18014,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "NH5836",
-        "airline": "NH",
+        "flight_no": "TG6332",
+        "airline": "TG",
         "destination": "OKA",
         "schedule_time": "2026-12-13T06:55",
         "estimated_time": "2026-12-13T06:55",
@@ -18003,8 +18025,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "NZ4907",
-        "airline": "NZ",
+        "flight_no": "NH5836",
+        "airline": "NH",
         "destination": "OKA",
         "schedule_time": "2026-12-13T06:55",
         "estimated_time": "2026-12-13T06:55",
@@ -18608,7 +18630,7 @@
         "gate": "   "
       },
       {
-        "flight_no": "BR692",
+        "flight_no": "BR638",
         "airline": "BR",
         "destination": "ANC",
         "schedule_time": "2026-12-13T07:50",
@@ -18619,7 +18641,7 @@
         "gate": ""
       },
       {
-        "flight_no": "BR638",
+        "flight_no": "BR692",
         "airline": "BR",
         "destination": "ANC",
         "schedule_time": "2026-12-13T07:50",
@@ -18740,6 +18762,17 @@
         "gate": "   "
       },
       {
+        "flight_no": "NZ4906",
+        "airline": "NZ",
+        "destination": "FUK",
+        "schedule_time": "2026-12-13T08:00",
+        "estimated_time": "2026-12-13T08:00",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
         "flight_no": "TG6362",
         "airline": "TG",
         "destination": "FUK",
@@ -18753,17 +18786,6 @@
       {
         "flight_no": "NH5802",
         "airline": "NH",
-        "destination": "FUK",
-        "schedule_time": "2026-12-13T08:00",
-        "estimated_time": "2026-12-13T08:00",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "NZ4906",
-        "airline": "NZ",
         "destination": "FUK",
         "schedule_time": "2026-12-13T08:00",
         "estimated_time": "2026-12-13T08:00",
@@ -19026,8 +19048,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "TG6315",
-        "airline": "TG",
+        "flight_no": "AI7051",
+        "airline": "AI",
         "destination": "BKK",
         "schedule_time": "2026-12-13T08:25",
         "estimated_time": "2026-12-13T08:25",
@@ -19037,8 +19059,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "AI7051",
-        "airline": "AI",
+        "flight_no": "TG6315",
+        "airline": "TG",
         "destination": "BKK",
         "schedule_time": "2026-12-13T08:25",
         "estimated_time": "2026-12-13T08:25",
@@ -19092,6 +19114,17 @@
         "gate": "   "
       },
       {
+        "flight_no": "NH5812",
+        "airline": "NH",
+        "destination": "KIX",
+        "schedule_time": "2026-12-13T08:30",
+        "estimated_time": "2026-12-13T08:30",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
         "flight_no": "TG6356",
         "airline": "TG",
         "destination": "KIX",
@@ -19105,17 +19138,6 @@
       {
         "flight_no": "NZ4914",
         "airline": "NZ",
-        "destination": "KIX",
-        "schedule_time": "2026-12-13T08:30",
-        "estimated_time": "2026-12-13T08:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "NH5812",
-        "airline": "NH",
         "destination": "KIX",
         "schedule_time": "2026-12-13T08:30",
         "estimated_time": "2026-12-13T08:30",
@@ -19279,6 +19301,17 @@
         "gate": "   "
       },
       {
+        "flight_no": "NZ4934",
+        "airline": "NZ",
+        "destination": "NRT",
+        "schedule_time": "2026-12-13T08:50",
+        "estimated_time": "2026-12-13T08:50",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
         "flight_no": "NH5808",
         "airline": "NH",
         "destination": "NRT",
@@ -19303,17 +19336,6 @@
       {
         "flight_no": "TG6346",
         "airline": "TG",
-        "destination": "NRT",
-        "schedule_time": "2026-12-13T08:50",
-        "estimated_time": "2026-12-13T08:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "NZ4934",
-        "airline": "NZ",
         "destination": "NRT",
         "schedule_time": "2026-12-13T08:50",
         "estimated_time": "2026-12-13T08:50",
@@ -19543,17 +19565,6 @@
         "gate": "   "
       },
       {
-        "flight_no": "DL7723",
-        "airline": "DL",
-        "destination": "PEN",
-        "schedule_time": "2026-12-13T09:30",
-        "estimated_time": "2026-12-13T09:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "   "
-      },
-      {
         "flight_no": "MH5599",
         "airline": "MH",
         "destination": "PEN",
@@ -19565,30 +19576,19 @@
         "gate": "   "
       },
       {
+        "flight_no": "DL7723",
+        "airline": "DL",
+        "destination": "PEN",
+        "schedule_time": "2026-12-13T09:30",
+        "estimated_time": "2026-12-13T09:30",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": "   "
+      },
+      {
         "flight_no": "BR116",
         "airline": "BR",
-        "destination": "CTS",
-        "schedule_time": "2026-12-13T09:30",
-        "estimated_time": "2026-12-13T09:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "TK9450",
-        "airline": "TK",
-        "destination": "CTS",
-        "schedule_time": "2026-12-13T09:30",
-        "estimated_time": "2026-12-13T09:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "NZ4908",
-        "airline": "NZ",
         "destination": "CTS",
         "schedule_time": "2026-12-13T09:30",
         "estimated_time": "2026-12-13T09:30",
@@ -19611,6 +19611,28 @@
       {
         "flight_no": "NH5816",
         "airline": "NH",
+        "destination": "CTS",
+        "schedule_time": "2026-12-13T09:30",
+        "estimated_time": "2026-12-13T09:30",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
+        "flight_no": "TK9450",
+        "airline": "TK",
+        "destination": "CTS",
+        "schedule_time": "2026-12-13T09:30",
+        "estimated_time": "2026-12-13T09:30",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
+        "flight_no": "NZ4908",
+        "airline": "NZ",
         "destination": "CTS",
         "schedule_time": "2026-12-13T09:30",
         "estimated_time": "2026-12-13T09:30",
@@ -19961,6 +19983,17 @@
         "gate": "   "
       },
       {
+        "flight_no": "NH5818",
+        "airline": "NH",
+        "destination": "SDJ",
+        "schedule_time": "2026-12-13T10:15",
+        "estimated_time": "2026-12-13T10:15",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
         "flight_no": "TG6372",
         "airline": "TG",
         "destination": "SDJ",
@@ -19985,17 +20018,6 @@
       {
         "flight_no": "TK9464",
         "airline": "TK",
-        "destination": "SDJ",
-        "schedule_time": "2026-12-13T10:15",
-        "estimated_time": "2026-12-13T10:15",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "NH5818",
-        "airline": "NH",
         "destination": "SDJ",
         "schedule_time": "2026-12-13T10:15",
         "estimated_time": "2026-12-13T10:15",
@@ -20082,6 +20104,17 @@
         "gate": "   "
       },
       {
+        "flight_no": "AA8424",
+        "airline": "AA",
+        "destination": "NRT",
+        "schedule_time": "2026-12-13T10:40",
+        "estimated_time": "2026-12-13T10:40",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
         "flight_no": "CI9902",
         "airline": "CI",
         "destination": "NRT",
@@ -20095,17 +20128,6 @@
       {
         "flight_no": "MH9796",
         "airline": "MH",
-        "destination": "NRT",
-        "schedule_time": "2026-12-13T10:40",
-        "estimated_time": "2026-12-13T10:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "AA8424",
-        "airline": "AA",
         "destination": "NRT",
         "schedule_time": "2026-12-13T10:40",
         "estimated_time": "2026-12-13T10:40",
@@ -20181,8 +20203,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "BR2786",
-        "airline": "BR",
+        "flight_no": "B77008",
+        "airline": "B7",
         "destination": "PVG",
         "schedule_time": "2026-12-13T10:50",
         "estimated_time": "2026-12-13T10:50",
@@ -20192,8 +20214,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "B77008",
-        "airline": "B7",
+        "flight_no": "BR2786",
+        "airline": "BR",
         "destination": "PVG",
         "schedule_time": "2026-12-13T10:50",
         "estimated_time": "2026-12-13T10:50",
@@ -20335,6 +20357,17 @@
         "gate": "   "
       },
       {
+        "flight_no": "TG6242",
+        "airline": "TG",
+        "destination": "LAX",
+        "schedule_time": "2026-12-13T11:20",
+        "estimated_time": "2026-12-13T11:20",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
         "flight_no": "AV4505",
         "airline": "AV",
         "destination": "LAX",
@@ -20348,17 +20381,6 @@
       {
         "flight_no": "CM8006",
         "airline": "CM",
-        "destination": "LAX",
-        "schedule_time": "2026-12-13T11:20",
-        "estimated_time": "2026-12-13T11:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "TG6242",
-        "airline": "TG",
         "destination": "LAX",
         "schedule_time": "2026-12-13T11:20",
         "estimated_time": "2026-12-13T11:20",
@@ -20676,17 +20698,6 @@
         "gate": "   "
       },
       {
-        "flight_no": "CI9064",
-        "airline": "CI",
-        "destination": "ICN",
-        "schedule_time": "2026-12-13T12:25",
-        "estimated_time": "2026-12-13T12:25",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "   "
-      },
-      {
         "flight_no": "DL7776",
         "airline": "DL",
         "destination": "ICN",
@@ -20700,6 +20711,17 @@
       {
         "flight_no": "OZ9838",
         "airline": "OZ",
+        "destination": "ICN",
+        "schedule_time": "2026-12-13T12:25",
+        "estimated_time": "2026-12-13T12:25",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": "   "
+      },
+      {
+        "flight_no": "CI9064",
+        "airline": "CI",
         "destination": "ICN",
         "schedule_time": "2026-12-13T12:25",
         "estimated_time": "2026-12-13T12:25",
@@ -20885,8 +20907,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "BR2732",
-        "airline": "BR",
+        "flight_no": "MU3980",
+        "airline": "MU",
         "destination": "PVG",
         "schedule_time": "2026-12-13T12:50",
         "estimated_time": "2026-12-13T12:50",
@@ -20896,8 +20918,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "MU3980",
-        "airline": "MU",
+        "flight_no": "BR2732",
+        "airline": "BR",
         "destination": "PVG",
         "schedule_time": "2026-12-13T12:50",
         "estimated_time": "2026-12-13T12:50",
@@ -21083,8 +21105,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "TG6342",
-        "airline": "TG",
+        "flight_no": "NH5828",
+        "airline": "NH",
         "destination": "KIX",
         "schedule_time": "2026-12-13T13:30",
         "estimated_time": "2026-12-13T13:30",
@@ -21094,8 +21116,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "NH5828",
-        "airline": "NH",
+        "flight_no": "TG6342",
+        "airline": "TG",
         "destination": "KIX",
         "schedule_time": "2026-12-13T13:30",
         "estimated_time": "2026-12-13T13:30",
@@ -21831,6 +21853,17 @@
         "gate": "   "
       },
       {
+        "flight_no": "TG6392",
+        "airline": "TG",
+        "destination": "ICN",
+        "schedule_time": "2026-12-13T15:15",
+        "estimated_time": "2026-12-13T15:15",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
         "flight_no": "TK9547",
         "airline": "TK",
         "destination": "ICN",
@@ -21875,17 +21908,6 @@
         "gate": "   "
       },
       {
-        "flight_no": "TG6392",
-        "airline": "TG",
-        "destination": "ICN",
-        "schedule_time": "2026-12-13T15:15",
-        "estimated_time": "2026-12-13T15:15",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
         "flight_no": "CI5346",
         "airline": "CI",
         "destination": "SFO",
@@ -21899,6 +21921,17 @@
       {
         "flight_no": "BR196",
         "airline": "BR",
+        "destination": "NRT",
+        "schedule_time": "2026-12-13T15:20",
+        "estimated_time": "2026-12-13T15:20",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
+        "flight_no": "NZ4932",
+        "airline": "NZ",
         "destination": "NRT",
         "schedule_time": "2026-12-13T15:20",
         "estimated_time": "2026-12-13T15:20",
@@ -21932,17 +21965,6 @@
       {
         "flight_no": "TG6352",
         "airline": "TG",
-        "destination": "NRT",
-        "schedule_time": "2026-12-13T15:20",
-        "estimated_time": "2026-12-13T15:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "NZ4932",
-        "airline": "NZ",
         "destination": "NRT",
         "schedule_time": "2026-12-13T15:20",
         "estimated_time": "2026-12-13T15:20",
@@ -22282,6 +22304,17 @@
         "gate": "   "
       },
       {
+        "flight_no": "KL4988",
+        "airline": "KL",
+        "destination": "FUK",
+        "schedule_time": "2026-12-13T16:25",
+        "estimated_time": "2026-12-13T16:25",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
         "flight_no": "MH5595",
         "airline": "MH",
         "destination": "FUK",
@@ -22306,17 +22339,6 @@
       {
         "flight_no": "JL5128",
         "airline": "JL",
-        "destination": "FUK",
-        "schedule_time": "2026-12-13T16:25",
-        "estimated_time": "2026-12-13T16:25",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "KL4988",
-        "airline": "KL",
         "destination": "FUK",
         "schedule_time": "2026-12-13T16:25",
         "estimated_time": "2026-12-13T16:25",
@@ -22634,19 +22656,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "NZ4904",
-        "airline": "NZ",
-        "destination": "OKA",
-        "schedule_time": "2026-12-13T16:50",
-        "estimated_time": "2026-12-13T16:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "NH5810",
-        "airline": "NH",
+        "flight_no": "TK9455",
+        "airline": "TK",
         "destination": "OKA",
         "schedule_time": "2026-12-13T16:50",
         "estimated_time": "2026-12-13T16:50",
@@ -22667,8 +22678,19 @@
         "gate": "   "
       },
       {
-        "flight_no": "TK9455",
-        "airline": "TK",
+        "flight_no": "NZ4904",
+        "airline": "NZ",
+        "destination": "OKA",
+        "schedule_time": "2026-12-13T16:50",
+        "estimated_time": "2026-12-13T16:50",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
+        "flight_no": "NH5810",
+        "airline": "NH",
         "destination": "OKA",
         "schedule_time": "2026-12-13T16:50",
         "estimated_time": "2026-12-13T16:50",
@@ -22777,6 +22799,17 @@
         "gate": "   "
       },
       {
+        "flight_no": "JL5114",
+        "airline": "JL",
+        "destination": "NGO",
+        "schedule_time": "2026-12-13T17:15",
+        "estimated_time": "2026-12-13T17:15",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
         "flight_no": "KL4998",
         "airline": "KL",
         "destination": "NGO",
@@ -22790,17 +22823,6 @@
       {
         "flight_no": "MH5618",
         "airline": "MH",
-        "destination": "NGO",
-        "schedule_time": "2026-12-13T17:15",
-        "estimated_time": "2026-12-13T17:15",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "JL5114",
-        "airline": "JL",
         "destination": "NGO",
         "schedule_time": "2026-12-13T17:15",
         "estimated_time": "2026-12-13T17:15",
@@ -23008,8 +23030,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "BR2782",
-        "airline": "BR",
+        "flight_no": "B77010",
+        "airline": "B7",
         "destination": "PVG",
         "schedule_time": "2026-12-13T17:50",
         "estimated_time": "2026-12-13T17:50",
@@ -23019,8 +23041,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "B77010",
-        "airline": "B7",
+        "flight_no": "BR2782",
+        "airline": "BR",
         "destination": "PVG",
         "schedule_time": "2026-12-13T17:50",
         "estimated_time": "2026-12-13T17:50",
@@ -23415,17 +23437,6 @@
         "gate": "   "
       },
       {
-        "flight_no": "AC6548",
-        "airline": "AC",
-        "destination": "YYZ",
-        "schedule_time": "2026-12-13T19:20",
-        "estimated_time": "2026-12-13T19:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
         "flight_no": "TG6276",
         "airline": "TG",
         "destination": "YYZ",
@@ -23439,6 +23450,17 @@
       {
         "flight_no": "AV4521",
         "airline": "AV",
+        "destination": "YYZ",
+        "schedule_time": "2026-12-13T19:20",
+        "estimated_time": "2026-12-13T19:20",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
+        "flight_no": "AC6548",
+        "airline": "AC",
         "destination": "YYZ",
         "schedule_time": "2026-12-13T19:20",
         "estimated_time": "2026-12-13T19:20",
@@ -23481,6 +23503,17 @@
         "gate": "   "
       },
       {
+        "flight_no": "OZ9840",
+        "airline": "OZ",
+        "destination": "ICN",
+        "schedule_time": "2026-12-13T19:25",
+        "estimated_time": "2026-12-13T19:25",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": "   "
+      },
+      {
         "flight_no": "CI9066",
         "airline": "CI",
         "destination": "ICN",
@@ -23494,17 +23527,6 @@
       {
         "flight_no": "DL7778",
         "airline": "DL",
-        "destination": "ICN",
-        "schedule_time": "2026-12-13T19:25",
-        "estimated_time": "2026-12-13T19:25",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "   "
-      },
-      {
-        "flight_no": "OZ9840",
-        "airline": "OZ",
         "destination": "ICN",
         "schedule_time": "2026-12-13T19:25",
         "estimated_time": "2026-12-13T19:25",
@@ -23602,6 +23624,17 @@
         "gate": "   "
       },
       {
+        "flight_no": "TG6244",
+        "airline": "TG",
+        "destination": "LAX",
+        "schedule_time": "2026-12-13T19:40",
+        "estimated_time": "2026-12-13T19:40",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
         "flight_no": "AV4503",
         "airline": "AV",
         "destination": "LAX",
@@ -23615,17 +23648,6 @@
       {
         "flight_no": "CM8008",
         "airline": "CM",
-        "destination": "LAX",
-        "schedule_time": "2026-12-13T19:40",
-        "estimated_time": "2026-12-13T19:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "TG6244",
-        "airline": "TG",
         "destination": "LAX",
         "schedule_time": "2026-12-13T19:40",
         "estimated_time": "2026-12-13T19:40",
@@ -23899,17 +23921,6 @@
         "gate": "   "
       },
       {
-        "flight_no": "AS7210",
-        "airline": "AS",
-        "destination": "SEA",
-        "schedule_time": "2026-12-13T20:30",
-        "estimated_time": "2026-12-13T20:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
         "flight_no": "AA8370",
         "airline": "AA",
         "destination": "SEA",
@@ -23921,8 +23932,30 @@
         "gate": "   "
       },
       {
+        "flight_no": "AS7210",
+        "airline": "AS",
+        "destination": "SEA",
+        "schedule_time": "2026-12-13T20:30",
+        "estimated_time": "2026-12-13T20:30",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
         "flight_no": "BR205",
         "airline": "BR",
+        "destination": "BKK",
+        "schedule_time": "2026-12-13T20:45",
+        "estimated_time": "2026-12-13T20:45",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "   "
+      },
+      {
+        "flight_no": "TK9458",
+        "airline": "TK",
         "destination": "BKK",
         "schedule_time": "2026-12-13T20:45",
         "estimated_time": "2026-12-13T20:45",
@@ -23945,17 +23978,6 @@
       {
         "flight_no": "AI7063",
         "airline": "AI",
-        "destination": "BKK",
-        "schedule_time": "2026-12-13T20:45",
-        "estimated_time": "2026-12-13T20:45",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "TK9458",
-        "airline": "TK",
         "destination": "BKK",
         "schedule_time": "2026-12-13T20:45",
         "estimated_time": "2026-12-13T20:45",
@@ -24581,8 +24603,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "DL7721",
-        "airline": "DL",
+        "flight_no": "VN3002",
+        "airline": "VN",
         "destination": "LAX",
         "schedule_time": "2026-12-13T23:50",
         "estimated_time": "2026-12-13T23:50",
@@ -24592,8 +24614,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "VN3002",
-        "airline": "VN",
+        "flight_no": "DL7721",
+        "airline": "DL",
         "destination": "LAX",
         "schedule_time": "2026-12-13T23:50",
         "estimated_time": "2026-12-13T23:50",
@@ -24680,8 +24702,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "AC6546",
-        "airline": "AC",
+        "flight_no": "TG6274",
+        "airline": "TG",
         "destination": "YVR",
         "schedule_time": "2026-12-13T23:55",
         "estimated_time": "2026-12-13T23:55",
@@ -24691,8 +24713,8 @@
         "gate": "   "
       },
       {
-        "flight_no": "TG6274",
-        "airline": "TG",
+        "flight_no": "AC6546",
+        "airline": "AC",
         "destination": "YVR",
         "schedule_time": "2026-12-13T23:55",
         "estimated_time": "2026-12-13T23:55",
@@ -24752,9 +24774,9 @@
         "airline": "B7",
         "destination": "LZN",
         "schedule_time": "2026-12-12T06:10",
-        "estimated_time": "2026-12-12T06:10",
+        "estimated_time": "",
         "actual_time": "2026-12-12T06:10",
-        "status": "準時",
+        "status": "出發",
         "terminal": "2",
         "gate": "13"
       },
@@ -24763,9 +24785,9 @@
         "airline": "B7",
         "destination": "LZN",
         "schedule_time": "2026-12-12T06:30",
-        "estimated_time": "2026-12-12T06:30",
+        "estimated_time": "",
         "actual_time": "2026-12-12T06:30",
-        "status": "準時",
+        "status": "出發",
         "terminal": "2",
         "gate": "13"
       },
@@ -24774,9 +24796,9 @@
         "airline": "AE",
         "destination": "MZG",
         "schedule_time": "2026-12-12T06:35",
-        "estimated_time": "2026-12-12T06:35",
-        "actual_time": "2026-12-12T06:35",
-        "status": "準時",
+        "estimated_time": "",
+        "actual_time": "2026-12-12T06:27",
+        "status": "出發",
         "terminal": "2",
         "gate": "12"
       },
@@ -24785,9 +24807,9 @@
         "airline": "AE",
         "destination": "KNH",
         "schedule_time": "2026-12-12T06:40",
-        "estimated_time": "2026-12-12T06:40",
-        "actual_time": "2026-12-12T06:40",
-        "status": "準時",
+        "estimated_time": "2026-12-12T06:50",
+        "actual_time": "2026-12-12T06:38",
+        "status": "出發",
         "terminal": "2",
         "gate": "12"
       },
@@ -24798,7 +24820,7 @@
         "schedule_time": "2026-12-12T07:00",
         "estimated_time": "2026-12-12T07:00",
         "actual_time": "2026-12-12T07:00",
-        "status": "準時",
+        "status": "登機",
         "terminal": "2",
         "gate": "11"
       },
@@ -24809,7 +24831,7 @@
         "schedule_time": "2026-12-12T07:10",
         "estimated_time": "2026-12-12T07:10",
         "actual_time": "2026-12-12T07:10",
-        "status": "準時",
+        "status": "登機",
         "terminal": "2",
         "gate": "13"
       },
@@ -24820,9 +24842,9 @@
         "schedule_time": "2026-12-12T07:15",
         "estimated_time": "2026-12-12T07:15",
         "actual_time": "2026-12-12T07:15",
-        "status": "準時",
+        "status": "登機",
         "terminal": "1",
-        "gate": "06"
+        "gate": "07"
       },
       {
         "flight_no": "NH5826",
@@ -24831,9 +24853,9 @@
         "schedule_time": "2026-12-12T07:15",
         "estimated_time": "2026-12-12T07:15",
         "actual_time": "2026-12-12T07:15",
-        "status": "準時",
+        "status": "登機",
         "terminal": "1",
-        "gate": "06"
+        "gate": "07"
       },
       {
         "flight_no": "B78781",
@@ -24919,9 +24941,9 @@
         "schedule_time": "2026-12-12T09:00",
         "estimated_time": "2026-12-12T09:00",
         "actual_time": "2026-12-12T09:00",
-        "status": "準時",
+        "status": "報到",
         "terminal": "1",
-        "gate": "07"
+        "gate": "04"
       },
       {
         "flight_no": "JL5042",
@@ -24930,9 +24952,9 @@
         "schedule_time": "2026-12-12T09:00",
         "estimated_time": "2026-12-12T09:00",
         "actual_time": "2026-12-12T09:00",
-        "status": "準時",
+        "status": "報到",
         "terminal": "1",
-        "gate": "07"
+        "gate": "04"
       },
       {
         "flight_no": "JL96",
@@ -25097,7 +25119,7 @@
         "actual_time": "2026-12-12T12:30",
         "status": "準時",
         "terminal": "1",
-        "gate": "06"
+        "gate": "07"
       },
       {
         "flight_no": "MU8905",
@@ -25108,7 +25130,7 @@
         "actual_time": "2026-12-12T12:30",
         "status": "準時",
         "terminal": "1",
-        "gate": "06"
+        "gate": "07"
       },
       {
         "flight_no": "FM8201",
@@ -25119,7 +25141,7 @@
         "actual_time": "2026-12-12T12:30",
         "status": "準時",
         "terminal": "1",
-        "gate": "06"
+        "gate": "07"
       },
       {
         "flight_no": "AE217",
@@ -25262,7 +25284,7 @@
         "actual_time": "2026-12-12T14:40",
         "status": "準時",
         "terminal": "1",
-        "gate": "06"
+        "gate": "05"
       },
       {
         "flight_no": "CA5514",
@@ -25273,7 +25295,7 @@
         "actual_time": "2026-12-12T14:40",
         "status": "準時",
         "terminal": "1",
-        "gate": "06"
+        "gate": "05"
       },
       {
         "flight_no": "AE373",
@@ -25328,7 +25350,7 @@
         "actual_time": "2026-12-12T15:35",
         "status": "準時",
         "terminal": "1",
-        "gate": "05"
+        "gate": "07"
       },
       {
         "flight_no": "CI9222",
@@ -25339,7 +25361,7 @@
         "actual_time": "2026-12-12T15:35",
         "status": "準時",
         "terminal": "1",
-        "gate": "05"
+        "gate": "07"
       },
       {
         "flight_no": "AE2073",
@@ -25372,7 +25394,7 @@
         "actual_time": "2026-12-12T16:30",
         "status": "準時",
         "terminal": "1",
-        "gate": "06"
+        "gate": "05"
       },
       {
         "flight_no": "NH5824",
@@ -25383,7 +25405,7 @@
         "actual_time": "2026-12-12T16:30",
         "status": "準時",
         "terminal": "1",
-        "gate": "06"
+        "gate": "05"
       },
       {
         "flight_no": "NH854",
@@ -25441,8 +25463,8 @@
         "gate": "07"
       },
       {
-        "flight_no": "FM3002",
-        "airline": "FM",
+        "flight_no": "CI8005",
+        "airline": "CI",
         "destination": "SHA",
         "schedule_time": "2026-12-12T17:15",
         "estimated_time": "2026-12-12T17:15",
@@ -25452,8 +25474,8 @@
         "gate": "07"
       },
       {
-        "flight_no": "CI8005",
-        "airline": "CI",
+        "flight_no": "FM3002",
+        "airline": "FM",
         "destination": "SHA",
         "schedule_time": "2026-12-12T17:15",
         "estimated_time": "2026-12-12T17:15",
@@ -25515,7 +25537,7 @@
         "actual_time": "2026-12-12T18:25",
         "status": "準時",
         "terminal": "1",
-        "gate": "06"
+        "gate": "05"
       },
       {
         "flight_no": "JL5044",
@@ -25526,7 +25548,7 @@
         "actual_time": "2026-12-12T18:25",
         "status": "準時",
         "terminal": "1",
-        "gate": "06"
+        "gate": "05"
       },
       {
         "flight_no": "AE377",
