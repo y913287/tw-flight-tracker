@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 22:23:17",
+  "updated_at": "2026-12-12 23:57:05",
   "airports": {
     "KHH": [
       {
@@ -2482,17 +2482,6 @@
         "gate": " C3"
       },
       {
-        "flight_no": "TG6366",
-        "airline": "TG",
-        "destination": "CTS",
-        "schedule_time": "2026-12-11T06:15",
-        "estimated_time": "2026-12-11T06:14",
-        "actual_time": "2026-12-11T06:14",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C3"
-      },
-      {
         "flight_no": "NH5838",
         "airline": "NH",
         "destination": "CTS",
@@ -2506,6 +2495,17 @@
       {
         "flight_no": "NZ4924",
         "airline": "NZ",
+        "destination": "CTS",
+        "schedule_time": "2026-12-11T06:15",
+        "estimated_time": "2026-12-11T06:14",
+        "actual_time": "2026-12-11T06:14",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C3"
+      },
+      {
+        "flight_no": "TG6366",
+        "airline": "TG",
         "destination": "CTS",
         "schedule_time": "2026-12-11T06:15",
         "estimated_time": "2026-12-11T06:14",
@@ -3582,8 +3582,8 @@
         "gate": "D17"
       },
       {
-        "flight_no": "NH5802",
-        "airline": "NH",
+        "flight_no": "TG6362",
+        "airline": "TG",
         "destination": "FUK",
         "schedule_time": "2026-12-11T08:00",
         "estimated_time": "2026-12-11T08:13",
@@ -3593,8 +3593,8 @@
         "gate": "D17"
       },
       {
-        "flight_no": "TG6362",
-        "airline": "TG",
+        "flight_no": "NH5802",
+        "airline": "NH",
         "destination": "FUK",
         "schedule_time": "2026-12-11T08:00",
         "estimated_time": "2026-12-11T08:13",
@@ -3637,8 +3637,8 @@
         "gate": " C7"
       },
       {
-        "flight_no": "AI7053",
-        "airline": "AI",
+        "flight_no": "TG6303",
+        "airline": "TG",
         "destination": "BKK",
         "schedule_time": "2026-12-11T08:05",
         "estimated_time": "2026-12-11T08:41",
@@ -3648,8 +3648,8 @@
         "gate": " C7"
       },
       {
-        "flight_no": "TG6303",
-        "airline": "TG",
+        "flight_no": "AI7053",
+        "airline": "AI",
         "destination": "BKK",
         "schedule_time": "2026-12-11T08:05",
         "estimated_time": "2026-12-11T08:41",
@@ -4495,8 +4495,8 @@
         "gate": " B8"
       },
       {
-        "flight_no": "AI7059",
-        "airline": "AI",
+        "flight_no": "SQ5803",
+        "airline": "SQ",
         "destination": "SIN",
         "schedule_time": "2026-12-11T09:35",
         "estimated_time": "2026-12-11T09:46",
@@ -4506,8 +4506,8 @@
         "gate": " B8"
       },
       {
-        "flight_no": "SQ5803",
-        "airline": "SQ",
+        "flight_no": "AI7059",
+        "airline": "AI",
         "destination": "SIN",
         "schedule_time": "2026-12-11T09:35",
         "estimated_time": "2026-12-11T09:46",
@@ -4968,8 +4968,8 @@
         "gate": " D7"
       },
       {
-        "flight_no": "CI9902",
-        "airline": "CI",
+        "flight_no": "MH9796",
+        "airline": "MH",
         "destination": "NRT",
         "schedule_time": "2026-12-11T10:40",
         "estimated_time": "2026-12-11T11:06",
@@ -4979,8 +4979,8 @@
         "gate": " D7"
       },
       {
-        "flight_no": "MH9796",
-        "airline": "MH",
+        "flight_no": "CI9902",
+        "airline": "CI",
         "destination": "NRT",
         "schedule_time": "2026-12-11T10:40",
         "estimated_time": "2026-12-11T11:06",
@@ -5177,8 +5177,8 @@
         "gate": " C9"
       },
       {
-        "flight_no": "CM8006",
-        "airline": "CM",
+        "flight_no": "TG6242",
+        "airline": "TG",
         "destination": "LAX",
         "schedule_time": "2026-12-11T11:20",
         "estimated_time": "2026-12-11T11:37",
@@ -5188,8 +5188,8 @@
         "gate": " C9"
       },
       {
-        "flight_no": "TG6242",
-        "airline": "TG",
+        "flight_no": "CM8006",
+        "airline": "CM",
         "destination": "LAX",
         "schedule_time": "2026-12-11T11:20",
         "estimated_time": "2026-12-11T11:37",
@@ -6816,8 +6816,8 @@
         "gate": " C6"
       },
       {
-        "flight_no": "NZ4932",
-        "airline": "NZ",
+        "flight_no": "TG6352",
+        "airline": "TG",
         "destination": "NRT",
         "schedule_time": "2026-12-11T15:20",
         "estimated_time": "2026-12-11T16:26",
@@ -6827,8 +6827,8 @@
         "gate": " C6"
       },
       {
-        "flight_no": "TG6352",
-        "airline": "TG",
+        "flight_no": "NZ4932",
+        "airline": "NZ",
         "destination": "NRT",
         "schedule_time": "2026-12-11T15:20",
         "estimated_time": "2026-12-11T16:26",
@@ -6981,8 +6981,8 @@
         "gate": " A6"
       },
       {
-        "flight_no": "KE5694",
-        "airline": "KE",
+        "flight_no": "DL7719",
+        "airline": "DL",
         "destination": "ICN",
         "schedule_time": "2026-12-11T15:40",
         "estimated_time": "2026-12-11T16:13",
@@ -6992,8 +6992,8 @@
         "gate": " A6"
       },
       {
-        "flight_no": "DL7719",
-        "airline": "DL",
+        "flight_no": "KE5694",
+        "airline": "KE",
         "destination": "ICN",
         "schedule_time": "2026-12-11T15:40",
         "estimated_time": "2026-12-11T16:13",
@@ -7146,8 +7146,8 @@
         "gate": " D9"
       },
       {
-        "flight_no": "BI3503",
-        "airline": "BI",
+        "flight_no": "MH5595",
+        "airline": "MH",
         "destination": "FUK",
         "schedule_time": "2026-12-11T16:25",
         "estimated_time": "2026-12-11T16:25",
@@ -7157,8 +7157,8 @@
         "gate": " D9"
       },
       {
-        "flight_no": "MH5595",
-        "airline": "MH",
+        "flight_no": "BI3503",
+        "airline": "BI",
         "destination": "FUK",
         "schedule_time": "2026-12-11T16:25",
         "estimated_time": "2026-12-11T16:25",
@@ -7212,8 +7212,8 @@
         "gate": "D15R"
       },
       {
-        "flight_no": "NZ4902",
-        "airline": "NZ",
+        "flight_no": "TG6282",
+        "airline": "TG",
         "destination": "FUK",
         "schedule_time": "2026-12-11T16:25",
         "estimated_time": "2026-12-11T16:19",
@@ -7223,8 +7223,8 @@
         "gate": "D15R"
       },
       {
-        "flight_no": "TG6282",
-        "airline": "TG",
+        "flight_no": "NZ4902",
+        "airline": "NZ",
         "destination": "FUK",
         "schedule_time": "2026-12-11T16:25",
         "estimated_time": "2026-12-11T16:19",
@@ -7443,17 +7443,6 @@
         "gate": " D3"
       },
       {
-        "flight_no": "MH5596",
-        "airline": "MH",
-        "destination": "OKA",
-        "schedule_time": "2026-12-11T16:45",
-        "estimated_time": "2026-12-11T17:31",
-        "actual_time": "2026-12-11T17:31",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " D3"
-      },
-      {
         "flight_no": "BI3501",
         "airline": "BI",
         "destination": "OKA",
@@ -7478,6 +7467,17 @@
       {
         "flight_no": "KL4980",
         "airline": "KL",
+        "destination": "OKA",
+        "schedule_time": "2026-12-11T16:45",
+        "estimated_time": "2026-12-11T17:31",
+        "actual_time": "2026-12-11T17:31",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " D3"
+      },
+      {
+        "flight_no": "MH5596",
+        "airline": "MH",
         "destination": "OKA",
         "schedule_time": "2026-12-11T16:45",
         "estimated_time": "2026-12-11T17:31",
@@ -7542,8 +7542,8 @@
         "gate": "D18"
       },
       {
-        "flight_no": "NH5810",
-        "airline": "NH",
+        "flight_no": "TG6334",
+        "airline": "TG",
         "destination": "OKA",
         "schedule_time": "2026-12-11T16:50",
         "estimated_time": "2026-12-11T16:55",
@@ -7553,8 +7553,8 @@
         "gate": "D18"
       },
       {
-        "flight_no": "TG6334",
-        "airline": "TG",
+        "flight_no": "NH5810",
+        "airline": "NH",
         "destination": "OKA",
         "schedule_time": "2026-12-11T16:50",
         "estimated_time": "2026-12-11T16:55",
@@ -8488,8 +8488,8 @@
         "gate": " C3"
       },
       {
-        "flight_no": "TG6326",
-        "airline": "TG",
+        "flight_no": "AV4515",
+        "airline": "AV",
         "destination": "DFW",
         "schedule_time": "2026-12-11T19:45",
         "estimated_time": "2026-12-11T19:49",
@@ -8499,8 +8499,8 @@
         "gate": " C3"
       },
       {
-        "flight_no": "AV4515",
-        "airline": "AV",
+        "flight_no": "TG6326",
+        "airline": "TG",
         "destination": "DFW",
         "schedule_time": "2026-12-11T19:45",
         "estimated_time": "2026-12-11T19:49",
@@ -8587,17 +8587,6 @@
         "gate": " C2"
       },
       {
-        "flight_no": "TG6272",
-        "airline": "TG",
-        "destination": "ORD",
-        "schedule_time": "2026-12-11T20:00",
-        "estimated_time": "2026-12-11T20:00",
-        "actual_time": "2026-12-11T20:00",
-        "status": "出發DEPARTED",
-        "terminal": "2",
-        "gate": " C2"
-      },
-      {
         "flight_no": "AV4519",
         "airline": "AV",
         "destination": "ORD",
@@ -8611,6 +8600,17 @@
       {
         "flight_no": "CM8018",
         "airline": "CM",
+        "destination": "ORD",
+        "schedule_time": "2026-12-11T20:00",
+        "estimated_time": "2026-12-11T20:00",
+        "actual_time": "2026-12-11T20:00",
+        "status": "出發DEPARTED",
+        "terminal": "2",
+        "gate": " C2"
+      },
+      {
+        "flight_no": "TG6272",
+        "airline": "TG",
         "destination": "ORD",
         "schedule_time": "2026-12-11T20:00",
         "estimated_time": "2026-12-11T20:00",
@@ -9445,8 +9445,8 @@
         "gate": " C2"
       },
       {
-        "flight_no": "TG6274",
-        "airline": "TG",
+        "flight_no": "AC6546",
+        "airline": "AC",
         "destination": "YVR",
         "schedule_time": "2026-12-11T23:55",
         "estimated_time": "2026-12-12T00:12",
@@ -9456,8 +9456,8 @@
         "gate": " C2"
       },
       {
-        "flight_no": "AC6546",
-        "airline": "AC",
+        "flight_no": "TG6274",
+        "airline": "TG",
         "destination": "YVR",
         "schedule_time": "2026-12-11T23:55",
         "estimated_time": "2026-12-12T00:12",
@@ -9874,17 +9874,6 @@
         "gate": " A4"
       },
       {
-        "flight_no": "CI5991",
-        "airline": "CI",
-        "destination": "XMN",
-        "schedule_time": "2026-12-12T03:00",
-        "estimated_time": "2026-12-12T20:00",
-        "actual_time": "",
-        "status": "延遲DELAY",
-        "terminal": "1",
-        "gate": ""
-      },
-      {
         "flight_no": "ZE886",
         "airline": "ZE",
         "destination": "CJU",
@@ -9977,9 +9966,9 @@
         "airline": "RH",
         "destination": "HKG",
         "schedule_time": "2026-12-12T04:20",
-        "estimated_time": "2026-12-12T23:00",
-        "actual_time": "",
-        "status": "時間更改SCHEDULE CHANGE",
+        "estimated_time": "2026-12-12T22:51",
+        "actual_time": "2026-12-12T22:51",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": ""
       },
@@ -15653,9 +15642,9 @@
         "airline": "VJ",
         "destination": "SGN",
         "schedule_time": "2026-12-12T19:00",
-        "estimated_time": "2026-12-12T22:45",
-        "actual_time": "",
-        "status": "時間更改SCHEDULE CHANGE",
+        "estimated_time": "2026-12-12T23:09",
+        "actual_time": "2026-12-12T23:09",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": "B1R"
       },
@@ -16544,9 +16533,9 @@
         "airline": "CX",
         "destination": "HKG",
         "schedule_time": "2026-12-12T22:25",
-        "estimated_time": "2026-12-12T22:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T22:39",
+        "actual_time": "2026-12-12T22:39",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " B7"
       },
@@ -16555,9 +16544,9 @@
         "airline": "CI",
         "destination": "BKK",
         "schedule_time": "2026-12-12T22:30",
-        "estimated_time": "2026-12-12T22:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T22:39",
+        "actual_time": "2026-12-12T22:39",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " D3"
       },
@@ -16566,9 +16555,9 @@
         "airline": "PG",
         "destination": "BKK",
         "schedule_time": "2026-12-12T22:30",
-        "estimated_time": "2026-12-12T22:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T22:39",
+        "actual_time": "2026-12-12T22:39",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " D3"
       },
@@ -16578,8 +16567,8 @@
         "destination": "BKK",
         "schedule_time": "2026-12-12T22:30",
         "estimated_time": "2026-12-12T22:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "actual_time": "2026-12-12T22:30",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C3"
       },
@@ -16589,8 +16578,8 @@
         "destination": "BKK",
         "schedule_time": "2026-12-12T22:30",
         "estimated_time": "2026-12-12T22:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "actual_time": "2026-12-12T22:30",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C3"
       },
@@ -16600,8 +16589,8 @@
         "destination": "BKK",
         "schedule_time": "2026-12-12T22:30",
         "estimated_time": "2026-12-12T22:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "actual_time": "2026-12-12T22:30",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C3"
       },
@@ -16611,8 +16600,8 @@
         "destination": "BKK",
         "schedule_time": "2026-12-12T22:30",
         "estimated_time": "2026-12-12T22:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "actual_time": "2026-12-12T22:30",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C3"
       },
@@ -16621,9 +16610,9 @@
         "airline": "BR",
         "destination": "SEA",
         "schedule_time": "2026-12-12T23:00",
-        "estimated_time": "2026-12-12T23:00",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T23:16",
+        "actual_time": "2026-12-12T23:16",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C4"
       },
@@ -16632,9 +16621,9 @@
         "airline": "TG",
         "destination": "SEA",
         "schedule_time": "2026-12-12T23:00",
-        "estimated_time": "2026-12-12T23:00",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T23:16",
+        "actual_time": "2026-12-12T23:16",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C4"
       },
@@ -16643,9 +16632,9 @@
         "airline": "EK",
         "destination": "DXB",
         "schedule_time": "2026-12-12T23:00",
-        "estimated_time": "2026-12-12T23:00",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T22:53",
+        "actual_time": "2026-12-12T22:53",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " D6"
       },
@@ -16654,9 +16643,9 @@
         "airline": "CI",
         "destination": "HKG",
         "schedule_time": "2026-12-12T23:00",
-        "estimated_time": "2026-12-12T23:00",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T22:53",
+        "actual_time": "2026-12-12T22:53",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": ""
       },
@@ -16665,9 +16654,9 @@
         "airline": "BR",
         "destination": "MXP",
         "schedule_time": "2026-12-12T23:10",
-        "estimated_time": "2026-12-12T23:10",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T23:34",
+        "actual_time": "2026-12-12T23:34",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C9"
       },
@@ -16676,9 +16665,9 @@
         "airline": "UA",
         "destination": "SFO",
         "schedule_time": "2026-12-12T23:20",
-        "estimated_time": "2026-12-12T23:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T23:25",
+        "actual_time": "2026-12-12T23:25",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " D9"
       },
@@ -16687,9 +16676,9 @@
         "airline": "TR",
         "destination": "SIN",
         "schedule_time": "2026-12-12T23:20",
-        "estimated_time": "2026-12-12T23:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T23:22",
+        "actual_time": "2026-12-12T23:22",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " B5"
       },
@@ -16698,31 +16687,20 @@
         "airline": "SQ",
         "destination": "SIN",
         "schedule_time": "2026-12-12T23:20",
-        "estimated_time": "2026-12-12T23:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T23:22",
+        "actual_time": "2026-12-12T23:22",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " B5"
-      },
-      {
-        "flight_no": "5Y4612",
-        "airline": "5Y",
-        "destination": "ANC",
-        "schedule_time": "2026-12-12T23:20",
-        "estimated_time": "2026-12-12T23:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": ""
       },
       {
         "flight_no": "CI75",
         "airline": "CI",
         "destination": "FCO",
         "schedule_time": "2026-12-12T23:25",
-        "estimated_time": "2026-12-12T23:25",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T23:33",
+        "actual_time": "2026-12-12T23:33",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " A6"
       },
@@ -16742,9 +16720,9 @@
         "airline": "BR",
         "destination": "SFO",
         "schedule_time": "2026-12-12T23:30",
-        "estimated_time": "2026-12-12T23:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T23:41",
+        "actual_time": "2026-12-12T23:41",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C6"
       },
@@ -16753,9 +16731,9 @@
         "airline": "AV",
         "destination": "SFO",
         "schedule_time": "2026-12-12T23:30",
-        "estimated_time": "2026-12-12T23:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T23:41",
+        "actual_time": "2026-12-12T23:41",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C6"
       },
@@ -16764,9 +16742,9 @@
         "airline": "CM",
         "destination": "SFO",
         "schedule_time": "2026-12-12T23:30",
-        "estimated_time": "2026-12-12T23:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T23:41",
+        "actual_time": "2026-12-12T23:41",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C6"
       },
@@ -16775,9 +16753,9 @@
         "airline": "TG",
         "destination": "SFO",
         "schedule_time": "2026-12-12T23:30",
-        "estimated_time": "2026-12-12T23:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T23:41",
+        "actual_time": "2026-12-12T23:41",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C6"
       },
@@ -16863,9 +16841,9 @@
         "airline": "JX",
         "destination": "LAX",
         "schedule_time": "2026-12-12T23:40",
-        "estimated_time": "2026-12-12T23:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T23:46",
+        "actual_time": "2026-12-12T23:46",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": "D11"
       },
@@ -16874,9 +16852,9 @@
         "airline": "AS",
         "destination": "LAX",
         "schedule_time": "2026-12-12T23:40",
-        "estimated_time": "2026-12-12T23:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T23:46",
+        "actual_time": "2026-12-12T23:46",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": "D11"
       },
@@ -16885,9 +16863,9 @@
         "airline": "AA",
         "destination": "LAX",
         "schedule_time": "2026-12-12T23:40",
-        "estimated_time": "2026-12-12T23:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-12T23:46",
+        "actual_time": "2026-12-12T23:46",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": "D11"
       },
@@ -17153,7 +17131,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "SQ8523",
@@ -17164,7 +17142,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "IT216",
@@ -17197,7 +17175,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A5"
       },
       {
         "flight_no": "AK177",
@@ -17208,16 +17186,16 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A3"
       },
       {
         "flight_no": "CI5897",
         "airline": "CI",
         "destination": "PVG",
         "schedule_time": "2026-12-13T00:35",
-        "estimated_time": "2026-12-13T00:35",
+        "estimated_time": "2026-12-13T13:00",
         "actual_time": "",
-        "status": "準時ON TIME",
+        "status": "時間更改SCHEDULE CHANGE",
         "terminal": "1",
         "gate": ""
       },
@@ -17241,7 +17219,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D6"
       },
       {
         "flight_no": "AF5135",
@@ -17252,7 +17230,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D6"
       },
       {
         "flight_no": "CI9387",
@@ -17263,7 +17241,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D6"
       },
       {
         "flight_no": "Z2129",
@@ -17274,7 +17252,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A7"
       },
       {
         "flight_no": "BR672",
@@ -17296,7 +17274,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "SQ8529",
@@ -17307,7 +17285,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "CI5663",
@@ -17329,7 +17307,18 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A9"
+      },
+      {
+        "flight_no": "CI5991",
+        "airline": "CI",
+        "destination": "XMN",
+        "schedule_time": "2026-12-13T02:00",
+        "estimated_time": "2026-12-13T02:00",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": ""
       },
       {
         "flight_no": "MM620",
@@ -17340,7 +17329,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A2"
       },
       {
         "flight_no": "GK12",
@@ -17351,7 +17340,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A4"
       },
       {
         "flight_no": "GK50",
@@ -17362,7 +17351,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A5"
       },
       {
         "flight_no": "5X95D",
@@ -17376,17 +17365,6 @@
         "gate": ""
       },
       {
-        "flight_no": "5X95",
-        "airline": "5X",
-        "destination": "ANC",
-        "schedule_time": "2026-12-13T02:30",
-        "estimated_time": "2026-12-13T02:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": ""
-      },
-      {
         "flight_no": "ZE782",
         "airline": "ZE",
         "destination": "CJJ",
@@ -17395,7 +17373,18 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B9"
+      },
+      {
+        "flight_no": "5Y4612",
+        "airline": "5Y",
+        "destination": "ANC",
+        "schedule_time": "2026-12-13T02:35",
+        "estimated_time": "2026-12-13T02:35",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": ""
       },
       {
         "flight_no": "LJ578",
@@ -17406,7 +17395,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A1"
       },
       {
         "flight_no": "KE5732",
@@ -17417,7 +17406,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A1"
       },
       {
         "flight_no": "LJ942",
@@ -17428,7 +17417,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "7C6164",
@@ -17439,7 +17428,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "ZE984",
@@ -17450,7 +17439,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B8"
       },
       {
         "flight_no": "MM724",
@@ -17461,7 +17450,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A3"
       },
       {
         "flight_no": "ZE988",
@@ -17472,18 +17461,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
-      },
-      {
-        "flight_no": "BR6001",
-        "airline": "BR",
-        "destination": "BKK",
-        "schedule_time": "2026-12-13T03:00",
-        "estimated_time": "2026-12-13T03:00",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": ""
+        "gate": " C1"
       },
       {
         "flight_no": "ZE886",
@@ -17494,7 +17472,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "CK262",
@@ -17502,17 +17480,6 @@
         "destination": "PVG",
         "schedule_time": "2026-12-13T03:05",
         "estimated_time": "2026-12-13T03:05",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": ""
-      },
-      {
-        "flight_no": "5X27",
-        "airline": "5X",
-        "destination": "DEL",
-        "schedule_time": "2026-12-13T03:10",
-        "estimated_time": "2026-12-13T03:10",
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
@@ -17527,25 +17494,14 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A8"
       },
       {
-        "flight_no": "CI5833",
-        "airline": "CI",
-        "destination": "HKG",
-        "schedule_time": "2026-12-13T03:35",
-        "estimated_time": "2026-12-13T10:35",
-        "actual_time": "",
-        "status": "時間更改SCHEDULE CHANGE",
-        "terminal": "1",
-        "gate": ""
-      },
-      {
-        "flight_no": "CI5234",
-        "airline": "CI",
-        "destination": "ANC",
+        "flight_no": "BR622",
+        "airline": "BR",
+        "destination": "LAX",
         "schedule_time": "2026-12-13T04:00",
-        "estimated_time": "2026-12-13T04:00",
+        "estimated_time": "2026-12-13T03:40",
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
@@ -17563,33 +17519,11 @@
         "gate": ""
       },
       {
-        "flight_no": "BR622",
-        "airline": "BR",
-        "destination": "LAX",
-        "schedule_time": "2026-12-13T04:00",
-        "estimated_time": "2026-12-13T03:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": ""
-      },
-      {
         "flight_no": "CI5895",
         "airline": "CI",
         "destination": "CAN",
         "schedule_time": "2026-12-13T04:05",
         "estimated_time": "2026-12-13T04:25",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": ""
-      },
-      {
-        "flight_no": "CV9365",
-        "airline": "CV",
-        "destination": "GYD",
-        "schedule_time": "2026-12-13T04:20",
-        "estimated_time": "2026-12-13T04:20",
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
@@ -17607,6 +17541,17 @@
         "gate": ""
       },
       {
+        "flight_no": "CV9365",
+        "airline": "CV",
+        "destination": "GYD",
+        "schedule_time": "2026-12-13T04:20",
+        "estimated_time": "2026-12-13T04:20",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": ""
+      },
+      {
         "flight_no": "CI5851",
         "airline": "CI",
         "destination": "CGK",
@@ -17614,17 +17559,6 @@
         "estimated_time": "2026-12-13T12:50",
         "actual_time": "",
         "status": "時間更改SCHEDULE CHANGE",
-        "terminal": "1",
-        "gate": ""
-      },
-      {
-        "flight_no": "5Y4578",
-        "airline": "5Y",
-        "destination": "ANC",
-        "schedule_time": "2026-12-13T05:00",
-        "estimated_time": "2026-12-13T05:00",
-        "actual_time": "",
-        "status": "準時ON TIME",
         "terminal": "1",
         "gate": ""
       },
@@ -17648,7 +17582,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A1"
       },
       {
         "flight_no": "FD242",
@@ -17659,7 +17593,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "BR166",
@@ -17670,7 +17604,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "TG6366",
@@ -17681,7 +17615,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "NZ4924",
@@ -17692,7 +17626,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "NH5838",
@@ -17703,7 +17637,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "IT234",
@@ -17714,7 +17648,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "BR110",
@@ -17725,7 +17659,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C9"
       },
       {
         "flight_no": "TK9545",
@@ -17736,7 +17670,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C9"
       },
       {
         "flight_no": "NH6611",
@@ -17747,7 +17681,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C9"
       },
       {
         "flight_no": "NZ4942",
@@ -17758,7 +17692,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C9"
       },
       {
         "flight_no": "TG6294",
@@ -17769,7 +17703,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C9"
       },
       {
         "flight_no": "JX834",
@@ -17780,7 +17714,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A7"
       },
       {
         "flight_no": "BR178",
@@ -17791,7 +17725,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "NZ4928",
@@ -17802,7 +17736,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "TG6354",
@@ -17813,7 +17747,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "NH5834",
@@ -17824,7 +17758,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "CI6865",
@@ -17868,7 +17802,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D17"
       },
       {
         "flight_no": "TG6376",
@@ -17879,7 +17813,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D17"
       },
       {
         "flight_no": "TK9543",
@@ -17890,7 +17824,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D17"
       },
       {
         "flight_no": "NZ4920",
@@ -17901,7 +17835,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D17"
       },
       {
         "flight_no": "NH5820",
@@ -17912,7 +17846,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D17"
       },
       {
         "flight_no": "IT200",
@@ -17923,7 +17857,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "IT230",
@@ -17934,7 +17868,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B1"
       },
       {
         "flight_no": "IT654",
@@ -17945,7 +17879,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "IT236",
@@ -17956,7 +17890,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B3"
       },
       {
         "flight_no": "IT240",
@@ -17967,7 +17901,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A2"
       },
       {
         "flight_no": "CI110",
@@ -17978,7 +17912,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D9"
       },
       {
         "flight_no": "JL5126",
@@ -17989,7 +17923,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D9"
       },
       {
         "flight_no": "TR866",
@@ -18000,7 +17934,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "SQ8646",
@@ -18011,7 +17945,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "JX761",
@@ -18022,7 +17956,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "BR112",
@@ -18033,7 +17967,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "NZ4907",
@@ -18044,18 +17978,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
-      },
-      {
-        "flight_no": "TG6332",
-        "airline": "TG",
-        "destination": "OKA",
-        "schedule_time": "2026-12-13T06:55",
-        "estimated_time": "2026-12-13T06:55",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "TK9454",
@@ -18066,7 +17989,18 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
+      },
+      {
+        "flight_no": "TG6332",
+        "airline": "TG",
+        "destination": "OKA",
+        "schedule_time": "2026-12-13T06:55",
+        "estimated_time": "2026-12-13T06:55",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "C5R"
       },
       {
         "flight_no": "NH5836",
@@ -18077,7 +18011,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "JX789",
@@ -18088,7 +18022,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D5R"
       },
       {
         "flight_no": "BR217",
@@ -18099,7 +18033,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D13"
       },
       {
         "flight_no": "BR891",
@@ -18110,7 +18044,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D15R"
       },
       {
         "flight_no": "HX1819",
@@ -18121,7 +18055,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D15R"
       },
       {
         "flight_no": "IT210",
@@ -18132,7 +18066,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B5"
       },
       {
         "flight_no": "5Y8700",
@@ -18154,7 +18088,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "NZ4926",
@@ -18165,7 +18099,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "B77028",
@@ -18176,7 +18110,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "AC6535",
@@ -18187,7 +18121,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "TG6396",
@@ -18198,7 +18132,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "CI112",
@@ -18209,7 +18143,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "JL5110",
@@ -18220,7 +18154,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "KL4976",
@@ -18231,7 +18165,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "CI833",
@@ -18242,7 +18176,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "PG4900",
@@ -18253,7 +18187,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "IT246",
@@ -18264,7 +18198,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "CI601",
@@ -18275,7 +18209,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D10"
       },
       {
         "flight_no": "VZ566",
@@ -18286,7 +18220,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "CI851",
@@ -18297,7 +18231,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A1"
       },
       {
         "flight_no": "PG4908",
@@ -18308,7 +18242,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A1"
       },
       {
         "flight_no": "CI188",
@@ -18319,7 +18253,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B1"
       },
       {
         "flight_no": "KE5696",
@@ -18330,7 +18264,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B1"
       },
       {
         "flight_no": "KL4994",
@@ -18341,7 +18275,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B1"
       },
       {
         "flight_no": "CI781",
@@ -18352,7 +18286,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A9"
       },
       {
         "flight_no": "VN3581",
@@ -18363,7 +18297,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A9"
       },
       {
         "flight_no": "BR225",
@@ -18374,7 +18308,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "SQ5805",
@@ -18385,7 +18319,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "AI7057",
@@ -18396,7 +18330,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "CI5142",
@@ -18418,7 +18352,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "TG6323",
@@ -18429,7 +18363,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "TK9467",
@@ -18440,7 +18374,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "JX846",
@@ -18451,7 +18385,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "EY5175",
@@ -18462,7 +18396,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "CI701",
@@ -18473,7 +18407,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A5"
       },
       {
         "flight_no": "PR3191",
@@ -18484,7 +18418,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A5"
       },
       {
         "flight_no": "VN579",
@@ -18495,7 +18429,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D5R"
       },
       {
         "flight_no": "CI9123",
@@ -18506,7 +18440,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D5R"
       },
       {
         "flight_no": "CI5268",
@@ -18561,7 +18495,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C3"
       },
       {
         "flight_no": "JX711",
@@ -18572,7 +18506,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D12"
       },
       {
         "flight_no": "JX820",
@@ -18583,7 +18517,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "EY5172",
@@ -18594,7 +18528,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "CI861",
@@ -18605,7 +18539,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A3"
       },
       {
         "flight_no": "VN571",
@@ -18616,7 +18550,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D5R"
       },
       {
         "flight_no": "CI9571",
@@ -18627,7 +18561,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D5R"
       },
       {
         "flight_no": "CI160",
@@ -18638,7 +18572,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "AF4161",
@@ -18649,7 +18583,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "KE5692",
@@ -18660,7 +18594,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "DL7717",
@@ -18671,7 +18605,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "JX842",
@@ -18682,23 +18616,23 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
-      },
-      {
-        "flight_no": "CI5706",
-        "airline": "CI",
-        "destination": "NRT",
-        "schedule_time": "2026-12-13T07:50",
-        "estimated_time": "2026-12-13T07:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": ""
+        "gate": "B1R"
       },
       {
         "flight_no": "BR692",
         "airline": "BR",
         "destination": "ANC",
+        "schedule_time": "2026-12-13T07:50",
+        "estimated_time": "2026-12-13T12:10",
+        "actual_time": "",
+        "status": "時間更改SCHEDULE CHANGE",
+        "terminal": "1",
+        "gate": ""
+      },
+      {
+        "flight_no": "CI5706",
+        "airline": "CI",
+        "destination": "NRT",
         "schedule_time": "2026-12-13T07:50",
         "estimated_time": "2026-12-13T07:50",
         "actual_time": "",
@@ -18726,7 +18660,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B3"
       },
       {
         "flight_no": "BR2219",
@@ -18737,7 +18671,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B3"
       },
       {
         "flight_no": "BR184",
@@ -18748,7 +18682,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "TG6364",
@@ -18759,7 +18693,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "NH5850",
@@ -18770,7 +18704,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "AC6536",
@@ -18781,7 +18715,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "NZ4944",
@@ -18792,7 +18726,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "CI551",
@@ -18803,7 +18737,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D6"
       },
       {
         "flight_no": "CI903",
@@ -18814,7 +18748,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D9"
       },
       {
         "flight_no": "BR106",
@@ -18825,7 +18759,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D18"
       },
       {
         "flight_no": "NZ4906",
@@ -18836,7 +18770,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D18"
       },
       {
         "flight_no": "TG6362",
@@ -18847,7 +18781,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D18"
       },
       {
         "flight_no": "NH5802",
@@ -18858,7 +18792,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D18"
       },
       {
         "flight_no": "CI705",
@@ -18869,7 +18803,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A2"
       },
       {
         "flight_no": "PR3303",
@@ -18880,7 +18814,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A2"
       },
       {
         "flight_no": "BR67",
@@ -18891,7 +18825,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "TG6303",
@@ -18902,7 +18836,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "AI7053",
@@ -18913,7 +18847,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "CI156",
@@ -18924,7 +18858,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D1"
       },
       {
         "flight_no": "JL5102",
@@ -18935,7 +18869,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D1"
       },
       {
         "flight_no": "BR707",
@@ -18946,7 +18880,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B9"
       },
       {
         "flight_no": "HU8122",
@@ -18957,7 +18891,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B9"
       },
       {
         "flight_no": "BR851",
@@ -18968,7 +18902,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "HX1821",
@@ -18979,7 +18913,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "CI120",
@@ -18990,7 +18924,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D14R"
       },
       {
         "flight_no": "JL5134",
@@ -19001,7 +18935,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D14R"
       },
       {
         "flight_no": "KL4997",
@@ -19012,7 +18946,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D14R"
       },
       {
         "flight_no": "MH5604",
@@ -19023,7 +18957,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D14R"
       },
       {
         "flight_no": "CI791",
@@ -19034,7 +18968,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "VN3585",
@@ -19045,7 +18979,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "JX785",
@@ -19056,7 +18990,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "CI753",
@@ -19067,7 +19001,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "QF8742",
@@ -19078,7 +19012,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "CX407",
@@ -19089,7 +19023,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "BR281",
@@ -19100,7 +19034,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C1"
       },
       {
         "flight_no": "BR211",
@@ -19111,7 +19045,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D13"
       },
       {
         "flight_no": "TG6315",
@@ -19122,7 +19056,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D13"
       },
       {
         "flight_no": "AI7051",
@@ -19133,7 +19067,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D13"
       },
       {
         "flight_no": "JX800",
@@ -19144,7 +19078,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B5"
       },
       {
         "flight_no": "CI721",
@@ -19155,7 +19089,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "MH5601",
@@ -19166,7 +19100,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "BR132",
@@ -19177,7 +19111,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D15R"
       },
       {
         "flight_no": "NH5812",
@@ -19188,7 +19122,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D15R"
       },
       {
         "flight_no": "TG6356",
@@ -19199,7 +19133,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D15R"
       },
       {
         "flight_no": "NZ4914",
@@ -19210,7 +19144,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D15R"
       },
       {
         "flight_no": "IT256",
@@ -19221,7 +19155,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "JX1834",
@@ -19232,7 +19166,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A1"
       },
       {
         "flight_no": "CI130",
@@ -19243,7 +19177,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D5"
       },
       {
         "flight_no": "KL4978",
@@ -19254,7 +19188,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D5"
       },
       {
         "flight_no": "JL5100",
@@ -19265,7 +19199,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D5"
       },
       {
         "flight_no": "AE991",
@@ -19276,7 +19210,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D10"
       },
       {
         "flight_no": "MF9024",
@@ -19287,7 +19221,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D10"
       },
       {
         "flight_no": "JX233",
@@ -19298,7 +19232,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A7"
       },
       {
         "flight_no": "JX771",
@@ -19309,7 +19243,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D11"
       },
       {
         "flight_no": "BR265",
@@ -19320,7 +19254,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "CI501",
@@ -19331,7 +19265,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D4"
       },
       {
         "flight_no": "CZ7973",
@@ -19342,7 +19276,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D4"
       },
       {
         "flight_no": "MU8901",
@@ -19353,7 +19287,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D4"
       },
       {
         "flight_no": "BR198",
@@ -19364,7 +19298,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "NH5808",
@@ -19375,7 +19309,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "AC6543",
@@ -19386,7 +19320,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "TG6346",
@@ -19397,7 +19331,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "NZ4934",
@@ -19408,7 +19342,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "BR233",
@@ -19419,7 +19353,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "JX3201",
@@ -19430,7 +19364,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A3"
       },
       {
         "flight_no": "BR237",
@@ -19441,7 +19375,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C3"
       },
       {
         "flight_no": "SL396",
@@ -19452,7 +19386,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B1"
       },
       {
         "flight_no": "BR650",
@@ -19474,7 +19408,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A5"
       },
       {
         "flight_no": "QF8744",
@@ -19485,7 +19419,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A5"
       },
       {
         "flight_no": "CI771",
@@ -19496,7 +19430,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A9"
       },
       {
         "flight_no": "QF8746",
@@ -19507,7 +19441,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A9"
       },
       {
         "flight_no": "BR271",
@@ -19518,7 +19452,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C9"
       },
       {
         "flight_no": "BR391",
@@ -19529,7 +19463,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C8"
       },
       {
         "flight_no": "BR397",
@@ -19540,7 +19474,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C2"
       },
       {
         "flight_no": "JX850",
@@ -19551,7 +19485,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "EY5165",
@@ -19562,7 +19496,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "JX822",
@@ -19573,7 +19507,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A4"
       },
       {
         "flight_no": "EY5173",
@@ -19584,7 +19518,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A4"
       },
       {
         "flight_no": "JX741",
@@ -19595,7 +19529,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D12"
       },
       {
         "flight_no": "CI100",
@@ -19606,7 +19540,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D6"
       },
       {
         "flight_no": "JL5046",
@@ -19617,7 +19551,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D6"
       },
       {
         "flight_no": "CI731",
@@ -19628,7 +19562,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A2"
       },
       {
         "flight_no": "MH5599",
@@ -19639,7 +19573,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A2"
       },
       {
         "flight_no": "DL7723",
@@ -19650,7 +19584,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A2"
       },
       {
         "flight_no": "BR116",
@@ -19661,7 +19595,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D17"
       },
       {
         "flight_no": "NH5816",
@@ -19672,7 +19606,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D17"
       },
       {
         "flight_no": "TK9450",
@@ -19683,7 +19617,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D17"
       },
       {
         "flight_no": "NZ4908",
@@ -19694,7 +19628,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D17"
       },
       {
         "flight_no": "TG6336",
@@ -19705,7 +19639,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D17"
       },
       {
         "flight_no": "CI5240",
@@ -19727,7 +19661,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "AI7059",
@@ -19738,7 +19672,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "SQ5803",
@@ -19749,7 +19683,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "MM24",
@@ -19760,7 +19694,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "CI152",
@@ -19771,7 +19705,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D2"
       },
       {
         "flight_no": "JL5104",
@@ -19782,7 +19716,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D2"
       },
       {
         "flight_no": "BR383",
@@ -19793,7 +19727,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D1"
       },
       {
         "flight_no": "TK9411",
@@ -19804,7 +19738,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D1"
       },
       {
         "flight_no": "Z2125",
@@ -19815,7 +19749,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B3"
       },
       {
         "flight_no": "MM922",
@@ -19826,7 +19760,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "BR712",
@@ -19837,7 +19771,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D16"
       },
       {
         "flight_no": "HO3182",
@@ -19848,7 +19782,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D16"
       },
       {
         "flight_no": "CA5512",
@@ -19859,7 +19793,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D16"
       },
       {
         "flight_no": "B77016",
@@ -19870,7 +19804,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D16"
       },
       {
         "flight_no": "BR867",
@@ -19881,7 +19815,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B9"
       },
       {
         "flight_no": "HX1823",
@@ -19892,7 +19826,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B9"
       },
       {
         "flight_no": "BR122",
@@ -19903,7 +19837,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "TK9541",
@@ -19914,7 +19848,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "NZ4946",
@@ -19925,7 +19859,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "TG6296",
@@ -19936,7 +19870,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "BR255",
@@ -19947,7 +19881,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B8"
       },
       {
         "flight_no": "BR801",
@@ -19958,7 +19892,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "NX3001",
@@ -19969,7 +19903,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "CI831",
@@ -19980,7 +19914,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A7"
       },
       {
         "flight_no": "PG4910",
@@ -19991,7 +19925,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A7"
       },
       {
         "flight_no": "JX765",
@@ -20002,7 +19936,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D9"
       },
       {
         "flight_no": "PR891",
@@ -20013,7 +19947,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A3"
       },
       {
         "flight_no": "CI9807",
@@ -20024,7 +19958,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A3"
       },
       {
         "flight_no": "JX802",
@@ -20035,7 +19969,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B5"
       },
       {
         "flight_no": "BR118",
@@ -20046,7 +19980,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D15R"
       },
       {
         "flight_no": "NH5818",
@@ -20057,7 +19991,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D15R"
       },
       {
         "flight_no": "TG6372",
@@ -20068,7 +20002,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D15R"
       },
       {
         "flight_no": "NZ4910",
@@ -20079,7 +20013,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D15R"
       },
       {
         "flight_no": "TK9464",
@@ -20090,7 +20024,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D15R"
       },
       {
         "flight_no": "NU302",
@@ -20101,7 +20035,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D10"
       },
       {
         "flight_no": "JX725",
@@ -20112,7 +20046,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D4"
       },
       {
         "flight_no": "5J313",
@@ -20123,18 +20057,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
-      },
-      {
-        "flight_no": "CI5226",
-        "airline": "CI",
-        "destination": "ANC",
-        "schedule_time": "2026-12-13T10:30",
-        "estimated_time": "2026-12-13T10:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": ""
+        "gate": " B6"
       },
       {
         "flight_no": "NX631",
@@ -20145,7 +20068,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "BR2901",
@@ -20156,7 +20079,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "JL802",
@@ -20167,7 +20090,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "AA8424",
@@ -20178,7 +20101,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "CI9902",
@@ -20189,7 +20112,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "MH9796",
@@ -20200,7 +20123,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "MM626",
@@ -20211,18 +20134,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
-      },
-      {
-        "flight_no": "5Y8996",
-        "airline": "5Y",
-        "destination": "ANC",
-        "schedule_time": "2026-12-13T10:40",
-        "estimated_time": "2026-12-13T10:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": ""
+        "gate": " A4"
       },
       {
         "flight_no": "CX489",
@@ -20233,7 +20145,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "ZE882",
@@ -20244,7 +20156,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A1"
       },
       {
         "flight_no": "CI909",
@@ -20255,7 +20167,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "CA192",
@@ -20266,7 +20178,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D6"
       },
       {
         "flight_no": "B77008",
@@ -20277,7 +20189,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D6"
       },
       {
         "flight_no": "BR2786",
@@ -20288,7 +20200,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D6"
       },
       {
         "flight_no": "DL68",
@@ -20299,7 +20211,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C1"
       },
       {
         "flight_no": "BR367",
@@ -20310,7 +20222,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C2"
       },
       {
         "flight_no": "AI7050",
@@ -20321,7 +20233,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C2"
       },
       {
         "flight_no": "CI5382",
@@ -20343,7 +20255,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "KE5660",
@@ -20354,7 +20266,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "UA872",
@@ -20365,7 +20277,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D5"
       },
       {
         "flight_no": "MF888",
@@ -20376,7 +20288,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D2"
       },
       {
         "flight_no": "AE5101",
@@ -20387,7 +20299,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D2"
       },
       {
         "flight_no": "IT214",
@@ -20398,7 +20310,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "CX564",
@@ -20409,7 +20321,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "BR6",
@@ -20420,7 +20332,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "TG6242",
@@ -20431,7 +20343,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "AV4505",
@@ -20442,7 +20354,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "CM8006",
@@ -20453,7 +20365,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "C85097",
@@ -20475,7 +20387,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D1"
       },
       {
         "flight_no": "AE5109",
@@ -20486,7 +20398,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D1"
       },
       {
         "flight_no": "BR8",
@@ -20497,7 +20409,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C3"
       },
       {
         "flight_no": "TG6256",
@@ -20508,18 +20420,18 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C3"
       },
       {
         "flight_no": "9C8952",
         "airline": "9C",
         "destination": "PVG",
         "schedule_time": "2026-12-13T11:30",
-        "estimated_time": "2026-12-13T11:30",
+        "estimated_time": "2026-12-13T12:20",
         "actual_time": "",
-        "status": "準時ON TIME",
+        "status": "時間更改SCHEDULE CHANGE",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B9"
       },
       {
         "flight_no": "RF512",
@@ -20530,7 +20442,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B5"
       },
       {
         "flight_no": "HB703",
@@ -20541,7 +20453,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A2"
       },
       {
         "flight_no": "JX715",
@@ -20552,7 +20464,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D11"
       },
       {
         "flight_no": "JX870",
@@ -20563,7 +20475,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A5"
       },
       {
         "flight_no": "EY5183",
@@ -20574,7 +20486,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A5"
       },
       {
         "flight_no": "HX253",
@@ -20585,7 +20497,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "BR2897",
@@ -20596,7 +20508,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "JX862",
@@ -20607,7 +20519,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A7"
       },
       {
         "flight_no": "EY5185",
@@ -20618,7 +20530,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A7"
       },
       {
         "flight_no": "JX860",
@@ -20629,7 +20541,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "EY5169",
@@ -20640,7 +20552,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "CX530",
@@ -20651,7 +20563,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "AK1510",
@@ -20662,7 +20574,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A9"
       },
       {
         "flight_no": "IT252",
@@ -20673,18 +20585,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
-      },
-      {
-        "flight_no": "CI5138",
-        "airline": "CI",
-        "destination": "LAX",
-        "schedule_time": "2026-12-13T12:05",
-        "estimated_time": "2026-12-13T15:00",
-        "actual_time": "",
-        "status": "時間更改SCHEDULE CHANGE",
-        "terminal": "1",
-        "gate": ""
+        "gate": " B3"
       },
       {
         "flight_no": "FX6127",
@@ -20698,6 +20599,17 @@
         "gate": ""
       },
       {
+        "flight_no": "CI5138",
+        "airline": "CI",
+        "destination": "LAX",
+        "schedule_time": "2026-12-13T12:05",
+        "estimated_time": "2026-12-13T15:00",
+        "actual_time": "",
+        "status": "時間更改SCHEDULE CHANGE",
+        "terminal": "1",
+        "gate": ""
+      },
+      {
         "flight_no": "SL394",
         "airline": "SL",
         "destination": "NRT",
@@ -20706,7 +20618,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A1"
       },
       {
         "flight_no": "BR6031",
@@ -20728,7 +20640,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A3"
       },
       {
         "flight_no": "TR892",
@@ -20739,7 +20651,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "SQ8384",
@@ -20750,7 +20662,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "KE2026",
@@ -20761,7 +20673,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "OZ9838",
@@ -20772,7 +20684,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "CI9064",
@@ -20783,7 +20695,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "DL7776",
@@ -20794,7 +20706,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "CX461",
@@ -20805,29 +20717,29 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "BR869",
         "airline": "BR",
         "destination": "HKG",
         "schedule_time": "2026-12-13T12:25",
-        "estimated_time": "2026-12-13T12:25",
+        "estimated_time": "2026-12-13T13:10",
         "actual_time": "",
-        "status": "準時ON TIME",
+        "status": "時間更改SCHEDULE CHANGE",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C8"
       },
       {
         "flight_no": "HX1825",
         "airline": "HX",
         "destination": "HKG",
         "schedule_time": "2026-12-13T12:25",
-        "estimated_time": "2026-12-13T12:25",
+        "estimated_time": "2026-12-13T13:10",
         "actual_time": "",
-        "status": "準時ON TIME",
+        "status": "時間更改SCHEDULE CHANGE",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C8"
       },
       {
         "flight_no": "CZ3024",
@@ -20838,7 +20750,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "AE5993",
@@ -20849,7 +20761,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "CA150",
@@ -20860,7 +20772,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "BR2772",
@@ -20871,7 +20783,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "ZH9072",
@@ -20882,7 +20794,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D2"
       },
       {
         "flight_no": "B77155",
@@ -20893,7 +20805,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D2"
       },
       {
         "flight_no": "CI104",
@@ -20904,7 +20816,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "JL5176",
@@ -20915,7 +20827,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "QF8738",
@@ -20926,7 +20838,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "LJ172",
@@ -20937,7 +20849,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B8"
       },
       {
         "flight_no": "KE5760",
@@ -20948,7 +20860,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B8"
       },
       {
         "flight_no": "CX450",
@@ -20959,7 +20871,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "HO1310",
@@ -20970,7 +20882,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " C1"
       },
       {
         "flight_no": "MU3980",
@@ -20981,7 +20893,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " C1"
       },
       {
         "flight_no": "BR2732",
@@ -20992,7 +20904,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " C1"
       },
       {
         "flight_no": "GK14",
@@ -21003,7 +20915,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A2"
       },
       {
         "flight_no": "HU7988",
@@ -21014,7 +20926,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C9"
       },
       {
         "flight_no": "IT714",
@@ -21025,7 +20937,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A7"
       },
       {
         "flight_no": "JX1751",
@@ -21036,7 +20948,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D4"
       },
       {
         "flight_no": "SQ7434",
@@ -21058,7 +20970,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "CA186",
@@ -21069,7 +20981,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D6"
       },
       {
         "flight_no": "BR2762",
@@ -21080,7 +20992,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D6"
       },
       {
         "flight_no": "CX495",
@@ -21091,7 +21003,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B5"
       },
       {
         "flight_no": "BX572",
@@ -21102,7 +21014,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "OZ9744",
@@ -21113,7 +21025,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "JX745",
@@ -21124,7 +21036,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D12"
       },
       {
         "flight_no": "CI5336",
@@ -21146,7 +21058,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "TK9538",
@@ -21157,7 +21069,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "NZ4912",
@@ -21168,7 +21080,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "TG6342",
@@ -21179,7 +21091,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "NH5828",
@@ -21190,7 +21102,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "FD230",
@@ -21201,7 +21113,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "CI783",
@@ -21212,7 +21124,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A4"
       },
       {
         "flight_no": "VN3583",
@@ -21223,7 +21135,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A4"
       },
       {
         "flight_no": "7C6102",
@@ -21234,7 +21146,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A1"
       },
       {
         "flight_no": "CX9",
@@ -21256,7 +21168,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "CI9504",
@@ -21267,7 +21179,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "CZ3088",
@@ -21278,7 +21190,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B9"
       },
       {
         "flight_no": "CI8527",
@@ -21289,7 +21201,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B9"
       },
       {
         "flight_no": "MM26",
@@ -21300,7 +21212,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A5"
       },
       {
         "flight_no": "CI835",
@@ -21311,7 +21223,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A9"
       },
       {
         "flight_no": "PG4902",
@@ -21322,7 +21234,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A9"
       },
       {
         "flight_no": "TG633",
@@ -21333,7 +21245,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "TK8375",
@@ -21344,7 +21256,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "BR2221",
@@ -21355,7 +21267,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "UO111",
@@ -21366,29 +21278,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
-      },
-      {
-        "flight_no": "5Y7244",
-        "airline": "5Y",
-        "destination": "NRT",
-        "schedule_time": "2026-12-13T13:55",
-        "estimated_time": "2026-12-13T13:55",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": ""
-      },
-      {
-        "flight_no": "KZ7244",
-        "airline": "KZ",
-        "destination": "NRT",
-        "schedule_time": "2026-12-13T13:55",
-        "estimated_time": "2026-12-13T13:55",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": ""
+        "gate": " B3"
       },
       {
         "flight_no": "JX713",
@@ -21399,7 +21289,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D11"
       },
       {
         "flight_no": "CI793",
@@ -21410,7 +21300,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "AF4163",
@@ -21421,7 +21311,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "SQ877",
@@ -21432,7 +21322,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "BR2201",
@@ -21443,7 +21333,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "CI172",
@@ -21454,7 +21344,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D5"
       },
       {
         "flight_no": "JL5106",
@@ -21465,7 +21355,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D5"
       },
       {
         "flight_no": "CI108",
@@ -21476,7 +21366,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D13"
       },
       {
         "flight_no": "QF8740",
@@ -21487,7 +21377,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D13"
       },
       {
         "flight_no": "JL5048",
@@ -21498,7 +21388,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D13"
       },
       {
         "flight_no": "TR874",
@@ -21509,7 +21399,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "SQ8522",
@@ -21520,7 +21410,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "CI178",
@@ -21531,7 +21421,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "KL4985",
@@ -21542,7 +21432,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "JL5124",
@@ -21553,7 +21443,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "CI194",
@@ -21564,7 +21454,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "JL5172",
@@ -21575,7 +21465,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "CI789",
@@ -21586,7 +21476,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " D1"
       },
       {
         "flight_no": "VN3591",
@@ -21597,7 +21487,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " D1"
       },
       {
         "flight_no": "CI915",
@@ -21608,7 +21498,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D14R"
       },
       {
         "flight_no": "BR176",
@@ -21619,7 +21509,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D18"
       },
       {
         "flight_no": "IT254",
@@ -21630,7 +21520,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "IT212",
@@ -21641,7 +21531,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "TW688",
@@ -21652,7 +21542,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A3"
       },
       {
         "flight_no": "VZ568",
@@ -21663,7 +21553,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A2"
       },
       {
         "flight_no": "JX840",
@@ -21674,7 +21564,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "EY5167",
@@ -21685,7 +21575,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "CI703",
@@ -21696,7 +21586,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "PR3193",
@@ -21707,7 +21597,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "BR385",
@@ -21718,7 +21608,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D10"
       },
       {
         "flight_no": "TK9474",
@@ -21729,7 +21619,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D10"
       },
       {
         "flight_no": "UO113",
@@ -21740,7 +21630,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "JX902",
@@ -21751,7 +21641,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "NH8442",
@@ -21773,7 +21663,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B8"
       },
       {
         "flight_no": "EY5181",
@@ -21784,7 +21674,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B8"
       },
       {
         "flight_no": "BR164",
@@ -21795,7 +21685,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D17"
       },
       {
         "flight_no": "NZ4940",
@@ -21806,7 +21696,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D17"
       },
       {
         "flight_no": "BR716",
@@ -21817,7 +21707,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C9"
       },
       {
         "flight_no": "CA5516",
@@ -21828,7 +21718,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C9"
       },
       {
         "flight_no": "MU5008",
@@ -21839,7 +21729,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D6"
       },
       {
         "flight_no": "CI8001",
@@ -21850,7 +21740,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D6"
       },
       {
         "flight_no": "JX804",
@@ -21861,7 +21751,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B5"
       },
       {
         "flight_no": "IT706",
@@ -21872,7 +21762,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A7"
       },
       {
         "flight_no": "MH367",
@@ -21883,7 +21773,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "CI9425",
@@ -21894,7 +21784,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "JL6788",
@@ -21916,7 +21806,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "TK9547",
@@ -21927,7 +21817,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "OZ6872",
@@ -21938,7 +21828,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "NZ4922",
@@ -21949,7 +21839,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "B77026",
@@ -21960,7 +21850,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "TG6392",
@@ -21971,7 +21861,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "CI5346",
@@ -21993,7 +21883,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "NZ4932",
@@ -22004,7 +21894,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "NH5806",
@@ -22015,7 +21905,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "TK9408",
@@ -22026,7 +21916,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "TG6352",
@@ -22037,7 +21927,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "MM926",
@@ -22048,7 +21938,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A5"
       },
       {
         "flight_no": "VZ567",
@@ -22059,7 +21949,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A1"
       },
       {
         "flight_no": "JX703",
@@ -22070,7 +21960,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D11"
       },
       {
         "flight_no": "CI527",
@@ -22081,7 +21971,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " A9"
       },
       {
         "flight_no": "CZ7977",
@@ -22092,7 +21982,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " A9"
       },
       {
         "flight_no": "BR277",
@@ -22103,7 +21993,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D12"
       },
       {
         "flight_no": "CZ3098",
@@ -22114,7 +22004,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B9"
       },
       {
         "flight_no": "CI8521",
@@ -22125,7 +22015,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B9"
       },
       {
         "flight_no": "CI517",
@@ -22136,7 +22026,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D15R"
       },
       {
         "flight_no": "IT202",
@@ -22147,7 +22037,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "CI162",
@@ -22158,7 +22048,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A4"
       },
       {
         "flight_no": "KE5694",
@@ -22169,7 +22059,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A4"
       },
       {
         "flight_no": "DL7719",
@@ -22180,7 +22070,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A4"
       },
       {
         "flight_no": "CI186",
@@ -22191,7 +22081,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "KE5698",
@@ -22202,7 +22092,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "KL4974",
@@ -22213,7 +22103,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "MH5602",
@@ -22224,7 +22114,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "AK176",
@@ -22235,7 +22125,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B3"
       },
       {
         "flight_no": "JX783",
@@ -22246,7 +22136,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "CX443",
@@ -22257,7 +22147,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "CI5831",
@@ -22279,7 +22169,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D5"
       },
       {
         "flight_no": "CI8340",
@@ -22290,7 +22180,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D5"
       },
       {
         "flight_no": "JX235",
@@ -22301,7 +22191,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "CV9016",
@@ -22334,7 +22224,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "SQ8647",
@@ -22345,7 +22235,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "CI106",
@@ -22356,7 +22246,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " A7"
       },
       {
         "flight_no": "JL5040",
@@ -22367,7 +22257,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " A7"
       },
       {
         "flight_no": "CI116",
@@ -22378,7 +22268,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "KL4988",
@@ -22389,7 +22279,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "MH5595",
@@ -22400,7 +22290,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "BI3503",
@@ -22411,7 +22301,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "JL5128",
@@ -22422,7 +22312,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "BR102",
@@ -22433,7 +22323,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D16"
       },
       {
         "flight_no": "TK9452",
@@ -22444,7 +22334,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D16"
       },
       {
         "flight_no": "NZ4902",
@@ -22455,7 +22345,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D16"
       },
       {
         "flight_no": "TG6282",
@@ -22466,7 +22356,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D16"
       },
       {
         "flight_no": "BR758",
@@ -22477,7 +22367,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C8"
       },
       {
         "flight_no": "CA5528",
@@ -22488,7 +22378,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C8"
       },
       {
         "flight_no": "B7187",
@@ -22499,7 +22389,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C3"
       },
       {
         "flight_no": "ZH3402",
@@ -22510,7 +22400,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C3"
       },
       {
         "flight_no": "BR722",
@@ -22521,7 +22411,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "HO3188",
@@ -22532,7 +22422,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "CA5522",
@@ -22543,7 +22433,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "B77018",
@@ -22554,7 +22444,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "BR805",
@@ -22565,7 +22455,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "NX3005",
@@ -22576,7 +22466,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "CI503",
@@ -22587,7 +22477,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D4"
       },
       {
         "flight_no": "CZ7975",
@@ -22598,7 +22488,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D4"
       },
       {
         "flight_no": "MU8903",
@@ -22609,7 +22499,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D4"
       },
       {
         "flight_no": "BR871",
@@ -22620,7 +22510,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C2"
       },
       {
         "flight_no": "HX1831",
@@ -22631,7 +22521,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C2"
       },
       {
         "flight_no": "CI36",
@@ -22642,7 +22532,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D2"
       },
       {
         "flight_no": "5Y8992",
@@ -22664,7 +22554,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D13"
       },
       {
         "flight_no": "MH5596",
@@ -22675,7 +22565,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D13"
       },
       {
         "flight_no": "KL4980",
@@ -22686,7 +22576,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D13"
       },
       {
         "flight_no": "JL5136",
@@ -22697,7 +22587,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D13"
       },
       {
         "flight_no": "BI3501",
@@ -22708,7 +22598,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D13"
       },
       {
         "flight_no": "SC4086",
@@ -22719,7 +22609,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D10"
       },
       {
         "flight_no": "B77108",
@@ -22730,7 +22620,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D10"
       },
       {
         "flight_no": "BR186",
@@ -22741,7 +22631,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D14R"
       },
       {
         "flight_no": "TK9455",
@@ -22752,7 +22642,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D14R"
       },
       {
         "flight_no": "TG6334",
@@ -22763,7 +22653,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D14R"
       },
       {
         "flight_no": "NZ4904",
@@ -22774,7 +22664,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D14R"
       },
       {
         "flight_no": "NH5810",
@@ -22785,7 +22675,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D14R"
       },
       {
         "flight_no": "IT606",
@@ -22796,7 +22686,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B8"
       },
       {
         "flight_no": "SL397",
@@ -22807,7 +22697,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A2"
       },
       {
         "flight_no": "CI919",
@@ -22818,7 +22708,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C1"
       },
       {
         "flight_no": "CX421",
@@ -22829,7 +22719,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B5"
       },
       {
         "flight_no": "OZ714",
@@ -22840,7 +22730,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "KE5664",
@@ -22851,7 +22741,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "MU2010",
@@ -22862,7 +22752,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B9"
       },
       {
         "flight_no": "AE5003",
@@ -22873,7 +22763,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B9"
       },
       {
         "flight_no": "CI150",
@@ -22884,7 +22774,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "JL5114",
@@ -22895,7 +22785,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "KL4998",
@@ -22906,7 +22796,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "MH5618",
@@ -22917,7 +22807,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "MM628",
@@ -22928,7 +22818,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B1"
       },
       {
         "flight_no": "MU5002",
@@ -22939,7 +22829,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D5"
       },
       {
         "flight_no": "AE5001",
@@ -22950,7 +22840,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D5"
       },
       {
         "flight_no": "JX205",
@@ -22961,7 +22851,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "9G511",
@@ -22972,7 +22862,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A1"
       },
       {
         "flight_no": "KE2086",
@@ -22983,7 +22873,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "CI9698",
@@ -22994,7 +22884,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "CI12",
@@ -23005,7 +22895,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D1"
       },
       {
         "flight_no": "VN3008",
@@ -23016,7 +22906,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D1"
       },
       {
         "flight_no": "SQ879",
@@ -23027,7 +22917,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "BR2203",
@@ -23038,7 +22928,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "ZH9074",
@@ -23049,7 +22939,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "B77151",
@@ -23060,7 +22950,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C5R"
       },
       {
         "flight_no": "BX576",
@@ -23071,7 +22961,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "OZ9432",
@@ -23082,7 +22972,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "UO115",
@@ -23093,7 +22983,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A3"
       },
       {
         "flight_no": "FX5196",
@@ -23115,7 +23005,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D9"
       },
       {
         "flight_no": "BR2782",
@@ -23126,7 +23016,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D9"
       },
       {
         "flight_no": "B77010",
@@ -23137,7 +23027,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D9"
       },
       {
         "flight_no": "CI923",
@@ -23148,7 +23038,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "BR857",
@@ -23159,7 +23049,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D12"
       },
       {
         "flight_no": "HX1833",
@@ -23170,7 +23060,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D12"
       },
       {
         "flight_no": "TR872",
@@ -23181,7 +23071,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "SQ8528",
@@ -23192,7 +23082,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "CI6887",
@@ -23214,7 +23104,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "MM930",
@@ -23225,7 +23115,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A4"
       },
       {
         "flight_no": "IT232",
@@ -23236,7 +23126,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B3"
       },
       {
         "flight_no": "CX473",
@@ -23247,7 +23137,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B5"
       },
       {
         "flight_no": "MU5006",
@@ -23258,7 +23148,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D4"
       },
       {
         "flight_no": "HO3506",
@@ -23269,7 +23159,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D4"
       },
       {
         "flight_no": "CI8003",
@@ -23280,7 +23170,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D4"
       },
       {
         "flight_no": "FD231",
@@ -23291,7 +23181,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "CA190",
@@ -23302,7 +23192,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D10"
       },
       {
         "flight_no": "BR2766",
@@ -23313,7 +23203,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D10"
       },
       {
         "flight_no": "CI5116",
@@ -23335,7 +23225,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B8"
       },
       {
         "flight_no": "BR2217",
@@ -23346,7 +23236,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B8"
       },
       {
         "flight_no": "MM28",
@@ -23357,7 +23247,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A7"
       },
       {
         "flight_no": "CA418",
@@ -23368,7 +23258,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "BR2769",
@@ -23379,7 +23269,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "FD243",
@@ -23390,7 +23280,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "VJ943",
@@ -23401,7 +23291,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "VZ571",
@@ -23412,7 +23302,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "AK1511",
@@ -23423,7 +23313,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A3"
       },
       {
         "flight_no": "CZ3096",
@@ -23434,7 +23324,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "CI8501",
@@ -23445,7 +23335,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "RF514",
@@ -23456,7 +23346,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A1"
       },
       {
         "flight_no": "CI763",
@@ -23467,7 +23357,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " D1"
       },
       {
         "flight_no": "BR32",
@@ -23478,7 +23368,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C3"
       },
       {
         "flight_no": "TG6266",
@@ -23489,7 +23379,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C3"
       },
       {
         "flight_no": "AV4511",
@@ -23500,7 +23390,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C3"
       },
       {
         "flight_no": "CM8017",
@@ -23511,7 +23401,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C3"
       },
       {
         "flight_no": "BR36",
@@ -23522,7 +23412,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C8"
       },
       {
         "flight_no": "TG6276",
@@ -23533,7 +23423,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C8"
       },
       {
         "flight_no": "AV4521",
@@ -23544,7 +23434,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C8"
       },
       {
         "flight_no": "AC6548",
@@ -23555,7 +23445,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C8"
       },
       {
         "flight_no": "HX261",
@@ -23566,7 +23456,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "BR2895",
@@ -23577,7 +23467,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "KE2030",
@@ -23588,7 +23478,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "CI9066",
@@ -23599,7 +23489,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "DL7778",
@@ -23610,7 +23500,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "OZ9840",
@@ -23621,7 +23511,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A8"
       },
       {
         "flight_no": "CA410",
@@ -23632,7 +23522,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D2"
       },
       {
         "flight_no": "B77001",
@@ -23643,7 +23533,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D2"
       },
       {
         "flight_no": "BR381",
@@ -23654,7 +23544,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C2"
       },
       {
         "flight_no": "TK9469",
@@ -23665,7 +23555,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C2"
       },
       {
         "flight_no": "VJ5353",
@@ -23676,7 +23566,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": "B1R"
       },
       {
         "flight_no": "CX565",
@@ -23687,7 +23577,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "CX451",
@@ -23698,7 +23588,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "BR12",
@@ -23709,7 +23599,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "AV4503",
@@ -23720,7 +23610,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "CM8008",
@@ -23731,7 +23621,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "TG6244",
@@ -23742,7 +23632,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "NU308",
@@ -23753,7 +23643,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "BR50",
@@ -23764,7 +23654,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C9"
       },
       {
         "flight_no": "AV4515",
@@ -23775,7 +23665,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C9"
       },
       {
         "flight_no": "TG6326",
@@ -23786,7 +23676,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C9"
       },
       {
         "flight_no": "BR18",
@@ -23797,7 +23687,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "AV4509",
@@ -23808,7 +23698,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "CM8011",
@@ -23819,7 +23709,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "TG6252",
@@ -23830,7 +23720,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "VZ569",
@@ -23841,7 +23731,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A2"
       },
       {
         "flight_no": "CI755",
@@ -23852,7 +23742,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A9"
       },
       {
         "flight_no": "BR56",
@@ -23863,7 +23753,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "AV4519",
@@ -23874,7 +23764,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "TG6272",
@@ -23885,7 +23775,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "CM8018",
@@ -23896,7 +23786,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "IT602",
@@ -23907,7 +23797,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B1"
       },
       {
         "flight_no": "NX615",
@@ -23918,7 +23808,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "BR2905",
@@ -23929,7 +23819,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "CX531",
@@ -23940,7 +23830,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B8"
       },
       {
         "flight_no": "3S611",
@@ -23973,7 +23863,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C1"
       },
       {
         "flight_no": "BR3398",
@@ -23984,7 +23874,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C1"
       },
       {
         "flight_no": "BR261",
@@ -23995,7 +23885,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " B7"
       },
       {
         "flight_no": "JX32",
@@ -24006,7 +23896,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D11"
       },
       {
         "flight_no": "AA8370",
@@ -24017,7 +23907,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D11"
       },
       {
         "flight_no": "AS7210",
@@ -24028,7 +23918,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D11"
       },
       {
         "flight_no": "BR205",
@@ -24039,7 +23929,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "TG6307",
@@ -24050,7 +23940,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "AI7063",
@@ -24061,7 +23951,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "TK9458",
@@ -24072,7 +23962,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "JX26",
@@ -24083,7 +23973,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D12"
       },
       {
         "flight_no": "AA8368",
@@ -24094,7 +23984,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D12"
       },
       {
         "flight_no": "MM860",
@@ -24105,18 +23995,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
-      },
-      {
-        "flight_no": "N8906",
-        "airline": "N8",
-        "destination": "ANC",
-        "schedule_time": "2026-12-13T21:00",
-        "estimated_time": "2026-12-13T21:00",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": ""
+        "gate": " A8"
       },
       {
         "flight_no": "CX479",
@@ -24127,7 +24006,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B5"
       },
       {
         "flight_no": "UO117",
@@ -24138,7 +24017,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B9"
       },
       {
         "flight_no": "BR52",
@@ -24149,7 +24028,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C8"
       },
       {
         "flight_no": "AV4513",
@@ -24160,7 +24039,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C8"
       },
       {
         "flight_no": "TG6264",
@@ -24171,7 +24050,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C8"
       },
       {
         "flight_no": "SL395",
@@ -24182,18 +24061,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
-      },
-      {
-        "flight_no": "BR6089",
-        "airline": "BR",
-        "destination": "HKG",
-        "schedule_time": "2026-12-13T21:20",
-        "estimated_time": "2026-12-13T21:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": ""
+        "gate": " A2"
       },
       {
         "flight_no": "NX621",
@@ -24204,7 +24072,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "BR2907",
@@ -24215,7 +24083,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B2"
       },
       {
         "flight_no": "CI24",
@@ -24226,7 +24094,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D4"
       },
       {
         "flight_no": "HX283",
@@ -24237,7 +24105,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "BR2891",
@@ -24248,7 +24116,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "C10"
       },
       {
         "flight_no": "HB705",
@@ -24259,7 +24127,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A1"
       },
       {
         "flight_no": "PR895",
@@ -24270,7 +24138,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B1"
       },
       {
         "flight_no": "CI9801",
@@ -24281,7 +24149,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B1"
       },
       {
         "flight_no": "TK25",
@@ -24292,7 +24160,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D5"
       },
       {
         "flight_no": "BR3503",
@@ -24303,7 +24171,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D5"
       },
       {
         "flight_no": "CX469",
@@ -24314,7 +24182,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B4"
       },
       {
         "flight_no": "CI837",
@@ -24325,7 +24193,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "PG4906",
@@ -24336,7 +24204,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " D3"
       },
       {
         "flight_no": "EK367",
@@ -24347,7 +24215,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D6"
       },
       {
         "flight_no": "BR95",
@@ -24358,7 +24226,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C1"
       },
       {
         "flight_no": "CI73",
@@ -24369,7 +24237,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "UX3000",
@@ -24380,7 +24248,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "KL210",
@@ -24391,7 +24259,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A6"
       },
       {
         "flight_no": "UA852",
@@ -24402,7 +24270,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D7"
       },
       {
         "flight_no": "TR893",
@@ -24413,7 +24281,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "SQ8385",
@@ -24424,7 +24292,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " B6"
       },
       {
         "flight_no": "CI61",
@@ -24435,7 +24303,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A4"
       },
       {
         "flight_no": "BR71",
@@ -24446,7 +24314,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C9"
       },
       {
         "flight_no": "BR87",
@@ -24457,7 +24325,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C5"
       },
       {
         "flight_no": "5Y8523",
@@ -24479,7 +24347,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "CM8013",
@@ -24490,7 +24358,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "AV4507",
@@ -24501,7 +24369,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "TG6254",
@@ -24512,7 +24380,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C6"
       },
       {
         "flight_no": "CI22",
@@ -24523,7 +24391,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D5"
       },
       {
         "flight_no": "VN3006",
@@ -24534,7 +24402,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D5"
       },
       {
         "flight_no": "CI32",
@@ -24545,7 +24413,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D4"
       },
       {
         "flight_no": "VN3004",
@@ -24556,7 +24424,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D4"
       },
       {
         "flight_no": "CI63",
@@ -24567,7 +24435,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A5"
       },
       {
         "flight_no": "BR65",
@@ -24578,7 +24446,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "LO5364",
@@ -24589,7 +24457,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C7"
       },
       {
         "flight_no": "HB729",
@@ -24600,7 +24468,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   "
+        "gate": " A1"
       },
       {
         "flight_no": "BR26",
@@ -24611,7 +24479,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "TG6262",
@@ -24622,7 +24490,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C4"
       },
       {
         "flight_no": "JX2",
@@ -24633,7 +24501,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D11"
       },
       {
         "flight_no": "AS7214",
@@ -24644,7 +24512,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D11"
       },
       {
         "flight_no": "AA8362",
@@ -24655,7 +24523,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": "D11"
       },
       {
         "flight_no": "CI4",
@@ -24666,7 +24534,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D2"
       },
       {
         "flight_no": "DL7725",
@@ -24677,7 +24545,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D2"
       },
       {
         "flight_no": "CI8",
@@ -24688,7 +24556,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D1"
       },
       {
         "flight_no": "VN3002",
@@ -24699,7 +24567,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D1"
       },
       {
         "flight_no": "DL7721",
@@ -24710,7 +24578,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D1"
       },
       {
         "flight_no": "CI51",
@@ -24721,7 +24589,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "QF8730",
@@ -24732,7 +24600,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "KL4991",
@@ -24743,7 +24611,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D8"
       },
       {
         "flight_no": "BR6529",
@@ -24765,7 +24633,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D9"
       },
       {
         "flight_no": "QF8726",
@@ -24776,7 +24644,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " D9"
       },
       {
         "flight_no": "BR10",
@@ -24787,7 +24655,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C3"
       },
       {
         "flight_no": "TG6274",
@@ -24798,7 +24666,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C3"
       },
       {
         "flight_no": "AC6546",
@@ -24809,7 +24677,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C3"
       },
       {
         "flight_no": "BR16",
@@ -24820,7 +24688,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C2"
       },
       {
         "flight_no": "CM8010",
@@ -24831,7 +24699,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C2"
       },
       {
         "flight_no": "TG6246",
@@ -24842,7 +24710,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C2"
       },
       {
         "flight_no": "AV4501",
@@ -24853,7 +24721,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   "
+        "gate": " C2"
       }
     ],
     "TSA": [
