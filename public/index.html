@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>台灣四大機場航線、時刻與票價看板</title>
+  <title>台灣五大機場國際航線與票價看板｜桃園・松山・台中・台南・高雄</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen font-sans antialiased">
@@ -11,9 +11,14 @@
     <!-- 頁首 -->
     <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pb-6 border-b border-slate-800">
       <div>
-        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">台灣四大機場航線與航班看板</h1>
+        <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-wider text-sky-400 mb-1">
+          <span>TAIWAN INTERNATIONAL FLIGHT HUB</span>
+          <span>•</span>
+          <span>桃園・松山・台中・台南・高雄</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">台灣五大機場國際航線與航班看板</h1>
         <div class="flex flex-wrap items-center gap-2.5 text-xs text-slate-400 mt-1.5">
-          <span>交通部 TDX 資料（已自動排除共用班號）</span>
+          <span>交通部 TDX 國際及兩岸航線（已排除國內線與共用班號）</span>
           <span>•</span>
           <span id="updated-at">更新時間：載入中...</span>
           <button id="refresh-btn" class="px-2.5 py-1 rounded-md bg-slate-800 hover:bg-slate-700 text-slate-200 transition cursor-pointer">
@@ -25,19 +30,23 @@
       <!-- 視圖切換：航線總覽 vs 當日即時 -->
       <div class="inline-flex p-1 rounded-xl bg-slate-900 border border-slate-800 self-start md:self-auto">
         <button data-view="routes" class="view-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer">
-          🗺️ 航線總覽（有飛哪裡）
+          🗺️ 國際航線總覽
         </button>
         <button data-view="live" class="view-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer">
-          🛫 當日即時離站
+          🛫 當日國際離站
         </button>
       </div>
     </header>
 
-    <!-- 四大機場切換分頁 -->
-    <nav id="airport-tabs" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 my-6">
+    <!-- 五大機場切換分頁 -->
+    <nav id="airport-tabs" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 my-6">
       <button data-code="KHH" class="airport-tab px-4 py-3 rounded-xl font-semibold text-left border transition cursor-pointer">
         <div class="text-xs opacity-75">KHH</div>
         <div class="text-base">高雄小港機場</div>
+      </button>
+      <button data-code="TNN" class="airport-tab px-4 py-3 rounded-xl font-semibold text-left border transition cursor-pointer">
+        <div class="text-xs opacity-75">TNN</div>
+        <div class="text-base">台南機場</div>
       </button>
       <button data-code="RMQ" class="airport-tab px-4 py-3 rounded-xl font-semibold text-left border transition cursor-pointer">
         <div class="text-xs opacity-75">RMQ</div>
@@ -53,16 +62,15 @@
       </button>
     </nav>
 
-    <!-- 地區篩選與搜尋列 -->
+    <!-- 地區篩選與搜尋列（僅保留國際與兩岸地區） -->
     <section class="flex flex-col md:flex-row gap-3 mb-5">
       <div id="region-filters" class="flex flex-wrap gap-1.5">
-        <button data-region="ALL" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">全部地區</button>
+        <button data-region="ALL" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">全部海外航點</button>
         <button data-region="JP" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">日本</button>
         <button data-region="KR" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">韓國</button>
         <button data-region="CN" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">港澳大陸</button>
         <button data-region="SEA" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">東南亞</button>
         <button data-region="LONG" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">歐美紐澳</button>
-        <button data-region="TW" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">國內離島</button>
       </div>
       <div class="md:ml-auto w-full md:w-64">
         <input
@@ -81,13 +89,13 @@
     <main id="main-content"></main>
   </div>
 
-  <!-- 3 個月來回票價查詢彈窗 -->
+  <!-- 1 年內來回票價查詢彈窗（下拉式選日期） -->
   <div id="price-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4">
     <div class="w-full max-w-md rounded-2xl bg-slate-900 border border-slate-700 p-5 sm:p-6 shadow-2xl">
       <div class="flex items-start justify-between gap-3 pb-4 border-b border-slate-800">
         <div>
-          <span class="text-xs font-semibold text-sky-400 uppercase tracking-wider">3 個月內來回票價查詢</span>
-          <h2 id="modal-route-title" class="text-lg sm:text-xl font-bold text-white mt-0.5">高雄 (KHH) ⇄ 東京成田 (NRT)</h2>
+          <span class="text-xs font-semibold text-sky-400 uppercase tracking-wider">1 年內來回票價查詢</span>
+          <h2 id="modal-route-title" class="text-lg sm:text-xl font-bold text-white mt-0.5">高雄小港 (KHH) ⇄ 東京成田 (NRT)</h2>
         </div>
         <button id="close-modal-btn" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 cursor-pointer">✕</button>
       </div>
@@ -95,34 +103,49 @@
       <div class="mt-4 space-y-4">
         <!-- 快速日期選擇 -->
         <div>
-          <label class="block text-xs text-slate-400 mb-2">快速帶入日期（限未來 90 天內）：</label>
-          <div class="grid grid-cols-3 gap-2 text-xs">
-            <button type="button" data-offset="7" data-days="4" class="quick-date-btn py-2 px-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 cursor-pointer">
-              下週出發 (4天)
+          <label class="block text-xs text-slate-400 mb-2">快速帶入日期區間（未來 1 年內）：</label>
+          <div class="grid grid-cols-4 gap-1.5 text-xs">
+            <button type="button" data-offset="30" data-days="5" class="quick-date-btn py-2 px-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 cursor-pointer">
+              1 個月後
             </button>
-            <button type="button" data-offset="30" data-days="5" class="quick-date-btn py-2 px-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 cursor-pointer">
-              1 個月後 (5天)
+            <button type="button" data-offset="90" data-days="5" class="quick-date-btn py-2 px-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 cursor-pointer">
+              3 個月後
             </button>
-            <button type="button" data-offset="60" data-days="5" class="quick-date-btn py-2 px-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 cursor-pointer">
-              2 個月後 (5天)
+            <button type="button" data-offset="180" data-days="5" class="quick-date-btn py-2 px-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 cursor-pointer">
+              半年後
+            </button>
+            <button type="button" data-offset="270" data-days="5" class="quick-date-btn py-2 px-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 cursor-pointer">
+              9 個月後
             </button>
           </div>
         </div>
 
-        <!-- 自訂去回程日期 -->
-        <div class="grid grid-cols-2 gap-3">
+        <!-- 下拉式自訂去回程日期 -->
+        <div class="space-y-3">
           <div>
-            <label for="dep-date-input" class="block text-xs text-slate-400 mb-1">去程日期</label>
-            <input id="dep-date-input" type="date" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-sky-500" />
+            <label class="block text-xs text-slate-400 mb-1.5">去程日期（下拉選擇）：</label>
+            <div class="grid grid-cols-3 gap-2">
+              <select id="dep-year" class="px-2.5 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-sky-500 cursor-pointer"></select>
+              <select id="dep-month" class="px-2.5 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-sky-500 cursor-pointer"></select>
+              <select id="dep-day" class="px-2.5 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-sky-500 cursor-pointer"></select>
+            </div>
           </div>
+
           <div>
-            <label for="ret-date-input" class="block text-xs text-slate-400 mb-1">回程日期</label>
-            <input id="ret-date-input" type="date" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-sky-500" />
+            <div class="flex items-center justify-between mb-1.5">
+              <label class="text-xs text-slate-400">回程日期（下拉選擇）：</label>
+              <span id="trip-days-badge" class="text-[11px] font-medium text-sky-400">共 5 天 4 夜</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2">
+              <select id="ret-year" class="px-2.5 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-sky-500 cursor-pointer"></select>
+              <select id="ret-month" class="px-2.5 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-sky-500 cursor-pointer"></select>
+              <select id="ret-day" class="px-2.5 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-sky-500 cursor-pointer"></select>
+            </div>
           </div>
         </div>
 
         <p class="text-xs text-slate-400 leading-relaxed">
-          點擊下方按鈕將自動帶入航線與日期（台幣 TWD 計價），開啟頁面後點選「日期格狀圖 / 價格走勢」即可一次瀏覽未來 3 個月每日最低來回票價。
+          將自動帶入所選日期（台幣 TWD 計價），開啟頁面後點選「日期格狀圖 / 價格走勢」即可瀏覽未來 1 年每日來回票價變化。
         </p>
 
         <!-- 比價跳轉按鈕 -->
@@ -143,10 +166,18 @@
   <script>
     const AIRPORT_NAMES = {
       KHH: "高雄小港",
+      TNN: "台南",
       RMQ: "台中清泉崗",
       TPE: "桃園國際",
       TSA: "台北松山"
     };
+
+    // 前端同步排除台灣國內航點
+    const DOMESTIC_CODES = new Set([
+      "TPE", "TSA", "KHH", "RMQ", "TNN", "CYI",
+      "MZG", "KNH", "LZN", "MFK", "TTT", "HUN",
+      "GNI", "KYD", "CMJ", "WOT", "PIF", "HCN"
+    ]);
 
     const DEST_MAP = {
       // 日本
@@ -208,16 +239,7 @@
       IST: { name: "伊斯坦堡", region: "LONG" }, DXB: { name: "杜拜", region: "LONG" },
       SYD: { name: "雪梨", region: "LONG" }, MEL: { name: "墨爾本", region: "LONG" },
       BNE: { name: "布里斯本", region: "LONG" }, AKL: { name: "奧克蘭", region: "LONG" },
-      GUM: { name: "關島", region: "LONG" }, ROR: { name: "帛琉", region: "LONG" },
-      // 國內離島
-      TPE: { name: "桃園", region: "TW" }, TSA: { name: "台北松山", region: "TW" },
-      KHH: { name: "高雄小港", region: "TW" }, RMQ: { name: "台中", region: "TW" },
-      TNN: { name: "台南", region: "TW" }, CYI: { name: "嘉義", region: "TW" },
-      MZG: { name: "澎湖馬公", region: "TW" }, KNH: { name: "金門", region: "TW" },
-      LZN: { name: "馬祖南竿", region: "TW" }, MFK: { name: "馬祖北竿", region: "TW" },
-      TTT: { name: "台東", region: "TW" }, HUN: { name: "花蓮", region: "TW" },
-      GNI: { name: "綠島", region: "TW" }, KYD: { name: "蘭嶼", region: "TW" },
-      CMJ: { name: "七美", region: "TW" }, WOT: { name: "望安", region: "TW" }
+      GUM: { name: "關島", region: "LONG" }, ROR: { name: "帛琉", region: "LONG" }
     };
 
     const AIRLINE_MAP = {
@@ -235,7 +257,7 @@
     };
 
     let flightData = null;
-    let currentView = "routes"; // "routes" (有飛哪裡) 或 "live" (當日即時)
+    let currentView = "routes";
     let currentAirport = "KHH";
     let currentRegion = "ALL";
     let searchKeyword = "";
@@ -289,6 +311,8 @@
       const kw = searchKeyword.trim().toLowerCase();
 
       const destCodes = Object.keys(routesObj).filter(dest => {
+        if (DOMESTIC_CODES.has(dest)) return false;
+
         const info = DEST_MAP[dest] || { name: "", region: "OTHER" };
         if (currentRegion !== "ALL" && info.region !== currentRegion) return false;
 
@@ -302,10 +326,10 @@
       });
 
       destCodes.sort();
-      summaryBar.textContent = `${AIRPORT_NAMES[currentAirport]}目前可查詢 ${destCodes.length} 個直飛航點（點擊「查 3 個月票價」可查看來回價格）`;
+      summaryBar.textContent = `${AIRPORT_NAMES[currentAirport]}機場目前可查詢 ${destCodes.length} 個國際直飛航點（點擊「查 1 年內票價」可自訂日期區間）`;
 
       if (destCodes.length === 0) {
-        container.innerHTML = `<div class="bg-slate-900/80 border border-slate-800 rounded-2xl py-12 text-center text-slate-400 text-sm">找不到符合條件的航線，請嘗試切換地區或清除搜尋字詞</div>`;
+        container.innerHTML = `<div class="bg-slate-900/80 border border-slate-800 rounded-2xl py-12 px-4 text-center text-slate-400 text-sm">${AIRPORT_NAMES[currentAirport]}機場目前無符合條件的定期國際航線資料（部分機場國際線為季節性或包機飛航）</div>`;
         return;
       }
 
@@ -351,7 +375,7 @@
                     <button
                       onclick="openPriceModal('${dest}')"
                       class="px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 text-xs font-semibold transition cursor-pointer shrink-0">
-                      💰 查 3 個月票價
+                      💰 查 1 年內票價
                     </button>
                   </div>
                   <div class="divide-y divide-slate-800/50">
@@ -366,9 +390,10 @@
     }
 
     function renderLiveView(container, summaryBar) {
-      const list = (flightData.live && flightData.live[currentAirport])
+      const rawList = (flightData.live && flightData.live[currentAirport])
         || (flightData.airports && flightData.airports[currentAirport])
         || [];
+      const list = rawList.filter(f => f.destination && !DOMESTIC_CODES.has(f.destination));
       const kw = searchKeyword.trim().toLowerCase();
 
       const filtered = list.filter(f => {
@@ -384,10 +409,10 @@
         return true;
       });
 
-      summaryBar.textContent = `顯示 ${filtered.length} 筆實際執飛航班（已自動合併共用班號，該機場今日共 ${list.length} 班）`;
+      summaryBar.textContent = `顯示 ${filtered.length} 筆國際線實際執飛航班（已排除國內線與共用班號，今日共 ${list.length} 班）`;
 
       if (filtered.length === 0) {
-        container.innerHTML = `<div class="bg-slate-900/80 border border-slate-800 rounded-2xl py-12 text-center text-slate-400 text-sm">找不到符合條件的航班</div>`;
+        container.innerHTML = `<div class="bg-slate-900/80 border border-slate-800 rounded-2xl py-12 px-4 text-center text-slate-400 text-sm">${AIRPORT_NAMES[currentAirport]}機場今日無符合條件的國際離站航班</div>`;
         return;
       }
 
@@ -460,7 +485,18 @@
       }
     }
 
-    // === 3 個月來回票價查詢彈窗邏輯 ===
+    // === 1 年內來回票價查詢與下拉式日期選單邏輯 ===
+    function getCleanToday() {
+      const now = new Date();
+      return new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    }
+
+    function addDays(baseDate, days) {
+      const copy = new Date(baseDate.getFullYear(), baseDate.getMonth(), baseDate.getDate());
+      copy.setDate(copy.getDate() + days);
+      return copy;
+    }
+
     function toDateStr(dateObj) {
       const y = dateObj.getFullYear();
       const m = String(dateObj.getMonth() + 1).padStart(2, "0");
@@ -468,132 +504,11 @@
       return `${y}-${m}-${d}`;
     }
 
-    function addDays(baseDate, days) {
-      const copy = new Date(baseDate);
-      copy.setDate(copy.getDate() + days);
-      return copy;
-    }
+    function syncDropdownOptions(prefix, minDate, maxDate, preferredDate = null) {
+      const ySel = document.getElementById(`${prefix}-year`);
+      const mSel = document.getElementById(`${prefix}-month`);
+      const dSel = document.getElementById(`${prefix}-day`);
 
-    function updatePriceLinks() {
-      const depDate = document.getElementById("dep-date-input").value;
-      const retDate = document.getElementById("ret-date-input").value;
-      const orig = currentAirport;
-      const dest = modalDestCode;
-
-      // Google Flights 來回查詢連結（自動帶入台幣 TWD 與日期）
-      const gfQuery = encodeURIComponent(`Flights to ${dest} from ${orig} on ${depDate} through ${retDate}`);
-      document.getElementById("google-flights-link").href = `https://www.google.com/travel/flights?q=${gfQuery}&curr=TWD&hl=zh-TW`;
-
-      // Skyscanner 台灣站來回查詢連結（YYMMDD 格式）
-      const depShort = depDate.replace(/-/g, "").slice(2);
-      const retShort = retDate.replace(/-/g, "").slice(2);
-      document.getElementById("skyscanner-link").href = `https://www.skyscanner.com.tw/transport/flights/${orig.toLowerCase()}/${dest.toLowerCase()}/${depShort}/${retShort}/`;
-    }
-
-    function setQuickDate(offsetDays, tripLength) {
-      const today = new Date();
-      const maxDate = addDays(today, 90);
-      let dep = addDays(today, offsetDays);
-      if (dep > maxDate) dep = maxDate;
-      let ret = addDays(dep, tripLength);
-      if (ret > addDays(today, 97)) ret = addDays(today, 97);
-
-      document.getElementById("dep-date-input").value = toDateStr(dep);
-      document.getElementById("ret-date-input").value = toDateStr(ret);
-      updatePriceLinks();
-    }
-
-    window.openPriceModal = function(destCode) {
-      modalDestCode = destCode;
-      const origName = AIRPORT_NAMES[currentAirport] || currentAirport;
-      const destName = (DEST_MAP[destCode] && DEST_MAP[destCode].name) || destCode;
-      document.getElementById("modal-route-title").textContent = `${origName} (${currentAirport}) ⇄ ${destName} (${destCode})`;
-
-      const today = new Date();
-      const maxOut = addDays(today, 90);
-      const maxRet = addDays(today, 104);
-
-      const depInput = document.getElementById("dep-date-input");
-      const retInput = document.getElementById("ret-date-input");
-      depInput.min = toDateStr(today);
-      depInput.max = toDateStr(maxOut);
-      retInput.min = toDateStr(today);
-      retInput.max = toDateStr(maxRet);
-
-      setQuickDate(14, 5);
-
-      const modal = document.getElementById("price-modal");
-      modal.classList.remove("hidden");
-      modal.classList.add("flex");
-    };
-
-    function closePriceModal() {
-      const modal = document.getElementById("price-modal");
-      modal.classList.add("hidden");
-      modal.classList.remove("flex");
-    }
-
-    async function loadFlights() {
-      try {
-        const res = await fetch(`./flights.json?t=${Date.now()}`);
-        if (!res.ok) throw new Error("Fetch failed");
-        flightData = await res.json();
-        document.getElementById("updated-at").textContent = `更新時間：${flightData.updated_at || "未知"}`;
-        render();
-      } catch (err) {
-        document.getElementById("main-content").innerHTML =
-          `<div class="bg-slate-900/80 border border-slate-800 rounded-2xl py-12 text-center text-slate-400 text-sm">資料更新中，請稍後再重新整理</div>`;
-      }
-    }
-
-    document.querySelectorAll(".view-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        currentView = btn.dataset.view;
-        render();
-      });
-    });
-
-    document.querySelectorAll(".airport-tab").forEach(btn => {
-      btn.addEventListener("click", () => {
-        currentAirport = btn.dataset.code;
-        render();
-      });
-    });
-
-    document.querySelectorAll(".region-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        currentRegion = btn.dataset.region;
-        render();
-      });
-    });
-
-    document.getElementById("search-input").addEventListener("input", e => {
-      searchKeyword = e.target.value;
-      render();
-    });
-
-    document.getElementById("refresh-btn").addEventListener("click", loadFlights);
-    document.getElementById("close-modal-btn").addEventListener("click", closePriceModal);
-    document.getElementById("price-modal").addEventListener("click", e => {
-      if (e.target.id === "price-modal") closePriceModal();
-    });
-
-    document.querySelectorAll(".quick-date-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        setQuickDate(Number(btn.dataset.offset), Number(btn.dataset.days));
-      });
-    });
-
-    document.getElementById("dep-date-input").addEventListener("change", e => {
-      const retInput = document.getElementById("ret-date-input");
-      if (retInput.value < e.target.value) {
-        retInput.value = e.target.value;
-      }
-      updatePriceLinks();
-    });
-    document.getElementById("ret-date-input").addEventListener("change", updatePriceLinks);
-
-    loadFlights();
-  </script>
-</body>
-</html>
+      let curY = preferredDate ? preferredDate.getFullYear() : Number(ySel.value || minDate.getFullYear());
+      let curM = preferredDate ? (preferredDate.getMonth() + 1) : Number(mSel.value || (minDate.getMonth() + 1));
+      let curD = preferredDate ? preferredDate.getDate
