@@ -6,7 +6,14 @@ import requests
 
 CLIENT_ID = os.environ["TDX_CLIENT_ID"].strip()
 CLIENT_SECRET = os.environ["TDX_CLIENT_SECRET"].strip()
-AIRPORTS = ["KHH", "RMQ", "TPE", "TSA"]
+AIRPORTS = ["KHH", "TNN", "RMQ", "TPE", "TSA"]
+
+# 台灣國內線機場代碼（用於過濾並剔除所有國內航班，僅保留國際及兩岸航線）
+DOMESTIC_AIRPORTS = {
+    "TPE", "TSA", "KHH", "RMQ", "TNN", "CYI",
+    "MZG", "KNH", "LZN", "MFK", "TTT", "HUN",
+    "GNI", "KYD", "CMJ", "WOT", "PIF", "HCN",
+}
 
 # 台灣籍航空（自台灣出發時通常為實際執飛方）
 TW_CARRIERS = {"CI", "BR", "JX", "IT", "AE", "B7"}
@@ -27,24 +34,20 @@ def get_operating_score(f):
     op_airline = (f.get("op_airline") or "").strip()
 
     score = 0
-    # 1. TDX 若明確提供 OperatingAirlineID，直接作為最高依據
     if op_airline:
         if op_airline == airline:
             score += 200
         else:
             score -= 200
 
-    # 2. 台灣出發班機，本土航空優先於外籍共掛
     if airline in TW_CARRIERS:
         score += 60
 
-    # 3. 目的地常見直飛航空加分（排除美加歐等純轉機共掛）
     for carriers in REGION_CARRIERS.values():
         if airline in carriers:
             score += 35
             break
 
-    # 4. 數字部分為 1~3 碼通常是主飛班號（如 BR108）；4 碼多為共掛班號（如 AC6547）
     digits = "".join(ch for ch in flight_no if ch.isdigit())
     if 1 <= len(digits) <= 3:
         score += 25
@@ -61,7 +64,6 @@ def deduplicate_flights(flights):
             rep = g[0]
             same_dest = f["destination"] == rep["destination"]
             same_time = f["schedule_time"] == rep["schedule_time"]
-            # 若兩筆都有登機門且不同，代表是兩架不同飛機；否則視為同一架飛機的共掛班號
             gate_a = (f.get("gate") or "").strip()
             gate_b = (rep.get("gate") or "").strip()
             gate_compatible = (not gate_a) or (not gate_b) or (gate_a == gate_b)
@@ -75,7 +77,6 @@ def deduplicate_flights(flights):
 
     deduped = []
     for g in groups:
-        # 依執飛分數由高到低排序，第一筆即為實際執飛航班
         g.sort(key=get_operating_score, reverse=True)
         primary = dict(g[0])
         codeshares = sorted({
@@ -149,8 +150,8 @@ all_data = {
     "routes": {code: {} for code in AIRPORTS},
 }
 
-# 2. 抓取當日即時離站動態並排除共用班號
-print("2. 正在抓取當日即時離站動態 (FIDS)...", flush=True)
+# 2. 抓取當日即時離站動態（僅保留國際及兩岸航線，並排除共用班號）
+print("2. 正在抓取五大機場當日【國際線】即時離站動態 (FIDS)...", flush=True)
 fids_url = "https://tdx.transportdata.tw/api/basic/v2/Air/FIDS/Airport/Departure?$format=JSON"
 fids_res = fetch_with_retry(fids_url, headers, "FIDS")
 
@@ -158,73 +159,69 @@ if fids_res.ok:
     raw_by_airport = {code: [] for code in AIRPORTS}
     for f in fids_res.json():
         dep = f.get("DepartureAirportID", "")
-        if dep in raw_by_airport:
+        dest = f.get("ArrivalAirportID", "")
+        if dep in raw_by_airport and dest and dest not in DOMESTIC_AIRPORTS:
             raw_by_airport[dep].append(parse_fids(f))
 
     for code in AIRPORTS:
         before_cnt = len(raw_by_airport[code])
         cleaned = deduplicate_flights(raw_by_airport[code])
         all_data["live"][code] = cleaned
-        print(f"   - {code} 即時動態：原始 {before_cnt} 筆 -> 排除共掛後 {len(cleaned)} 筆", flush=True)
+        print(f"   - {code} 國際即時動態：原始 {before_cnt} 筆 -> 排除共掛後 {len(cleaned)} 筆", flush=True)
 else:
     print(f"   FIDS 抓取失敗 ({fids_res.status_code})，跳過即時動態", flush=True)
 
 time.sleep(3)
 
-# 3. 抓取定期航班表，整理『有飛哪些目的地與每週班次』
-print("3. 正在抓取定期航班表 (國際 + 國內航線總覽)...", flush=True)
-schedule_urls = [
-    ("國際定期班表", "https://tdx.transportdata.tw/api/basic/v2/Air/Schedule/International?$format=JSON"),
-    ("國內定期班表", "https://tdx.transportdata.tw/api/basic/v2/Air/Schedule/Domestic?$format=JSON"),
-]
-
+# 3. 僅抓取【國際定期航班表】，整理五大機場可飛往的海外航點
+print("3. 正在抓取【國際定期航班表】(排除國內線)...", flush=True)
+intl_schedule_url = "https://tdx.transportdata.tw/api/basic/v2/Air/Schedule/International?$format=JSON"
 raw_schedules = {code: [] for code in AIRPORTS}
-for label, s_url in schedule_urls:
-    s_res = fetch_with_retry(s_url, headers, label)
-    if s_res.ok:
-        for item in s_res.json():
-            dep = item.get("DepartureAirportID", "")
-            if dep not in raw_schedules:
-                continue
-            # 過濾已過期的舊班表
-            end_date = item.get("ScheduleEndDate", "")
-            if end_date and end_date < today_str:
-                continue
 
-            days = []
-            day_keys = [
-                ("Monday", "一"), ("Tuesday", "二"), ("Wednesday", "三"),
-                ("Thursday", "四"), ("Friday", "五"), ("Saturday", "六"), ("Sunday", "日"),
-            ]
-            for eng, zh in day_keys:
-                if item.get(eng):
-                    days.append(zh)
+s_res = fetch_with_retry(intl_schedule_url, headers, "國際定期班表")
+if s_res.ok:
+    for item in s_res.json():
+        dep = item.get("DepartureAirportID", "")
+        dest = item.get("ArrivalAirportID", "")
+        if dep not in raw_schedules or not dest or dest in DOMESTIC_AIRPORTS:
+            continue
 
-            raw_schedules[dep].append({
-                "flight_no": f"{item.get('AirlineID', '')}{item.get('FlightNumber', '')}",
-                "airline": item.get("AirlineID", ""),
-                "op_airline": item.get("OperatingAirlineID", ""),
-                "destination": item.get("ArrivalAirportID", ""),
-                "schedule_time": item.get("DepartureTime", ""),
-                "arrival_time": item.get("ArrivalTime", ""),
-                "days": days,
-                "gate": "",
-            })
-        print(f"   - {label} 讀取完成", flush=True)
-    else:
-        print(f"   - {label} 回傳 {s_res.status_code}", flush=True)
-    time.sleep(3)
+        end_date = item.get("ScheduleEndDate", "")
+        if end_date and end_date < today_str:
+            continue
 
-# 整理每個機場的航線總表（依目的地分組並排除共用班號）
+        days = []
+        day_keys = [
+            ("Monday", "一"), ("Tuesday", "二"), ("Wednesday", "三"),
+            ("Thursday", "四"), ("Friday", "五"), ("Saturday", "六"), ("Sunday", "日"),
+        ]
+        for eng, zh in day_keys:
+            if item.get(eng):
+                days.append(zh)
+
+        raw_schedules[dep].append({
+            "flight_no": f"{item.get('AirlineID', '')}{item.get('FlightNumber', '')}",
+            "airline": item.get("AirlineID", ""),
+            "op_airline": item.get("OperatingAirlineID", ""),
+            "destination": dest,
+            "schedule_time": item.get("DepartureTime", ""),
+            "arrival_time": item.get("ArrivalTime", ""),
+            "days": days,
+            "gate": "",
+        })
+    print("   - 國際定期班表讀取完成", flush=True)
+else:
+    print(f"   - 國際定期班表回傳 {s_res.status_code}", flush=True)
+
 for code in AIRPORTS:
-    # 若定期班表暫時無資料，自動用當日 FIDS 補齊航線結構
+    # 若某機場（如台南）定期班表暫無資料，則從當日國際 FIDS 動態補齊航線結構
     source_list = raw_schedules[code] if raw_schedules[code] else all_data["live"][code]
     deduped_sched = deduplicate_flights(source_list)
 
     dest_map = {}
     for item in deduped_sched:
         dest = item["destination"]
-        if not dest:
+        if not dest or dest in DOMESTIC_AIRPORTS:
             continue
         dest_map.setdefault(dest, []).append({
             "flight_no": item["flight_no"],
@@ -236,10 +233,10 @@ for code in AIRPORTS:
         })
 
     all_data["routes"][code] = dest_map
-    print(f"   - {code} 可飛航點：共 {len(dest_map)} 個目的地", flush=True)
+    print(f"   - {code} 國際直飛航點：共 {len(dest_map)} 個目的地", flush=True)
 
 os.makedirs("public", exist_ok=True)
 with open("public/flights.json", "w", encoding="utf-8") as f:
     json.dump(all_data, f, ensure_ascii=False, indent=2)
 
-print("4. 完成！已成功更新 public/flights.json", flush=True)
+print("4. 完成！已成功更新 public/flights.json（僅含國際航線）", flush=True)
