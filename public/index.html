@@ -3,28 +3,39 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>台灣四大機場即時離站看板</title>
+  <title>台灣四大機場航線、時刻與票價看板</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen font-sans antialiased">
   <div class="max-w-5xl mx-auto px-4 py-6 sm:py-8">
     <!-- 頁首 -->
-    <header class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-6 border-b border-slate-800">
+    <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pb-6 border-b border-slate-800">
       <div>
-        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">台灣四大機場離站時刻表</h1>
-        <p class="text-sm text-slate-400 mt-1">資料來源：交通部 TDX 平台（每小時自動更新）</p>
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">台灣四大機場航線與航班看板</h1>
+        <div class="flex flex-wrap items-center gap-2.5 text-xs text-slate-400 mt-1.5">
+          <span>交通部 TDX 資料（已自動排除共用班號）</span>
+          <span>•</span>
+          <span id="updated-at">更新時間：載入中...</span>
+          <button id="refresh-btn" class="px-2.5 py-1 rounded-md bg-slate-800 hover:bg-slate-700 text-slate-200 transition cursor-pointer">
+            重新整理
+          </button>
+        </div>
       </div>
-      <div class="flex items-center gap-3 text-xs text-slate-400">
-        <span id="updated-at">更新時間：載入中...</span>
-        <button id="refresh-btn" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 transition cursor-pointer">
-          重新整理
+
+      <!-- 視圖切換：航線總覽 vs 當日即時 -->
+      <div class="inline-flex p-1 rounded-xl bg-slate-900 border border-slate-800 self-start md:self-auto">
+        <button data-view="routes" class="view-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer">
+          🗺️ 航線總覽（有飛哪裡）
+        </button>
+        <button data-view="live" class="view-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer">
+          🛫 當日即時離站
         </button>
       </div>
     </header>
 
-    <!-- 機場切換分頁 -->
+    <!-- 四大機場切換分頁 -->
     <nav id="airport-tabs" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 my-6">
-      <button data-code="KHH" class="airport-tab active px-4 py-3 rounded-xl font-semibold text-left border transition cursor-pointer">
+      <button data-code="KHH" class="airport-tab px-4 py-3 rounded-xl font-semibold text-left border transition cursor-pointer">
         <div class="text-xs opacity-75">KHH</div>
         <div class="text-base">高雄小港機場</div>
       </button>
@@ -42,10 +53,10 @@
       </button>
     </nav>
 
-    <!-- 篩選與搜尋列 -->
+    <!-- 地區篩選與搜尋列 -->
     <section class="flex flex-col md:flex-row gap-3 mb-5">
       <div id="region-filters" class="flex flex-wrap gap-1.5">
-        <button data-region="ALL" class="region-btn active px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">全部地區</button>
+        <button data-region="ALL" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">全部地區</button>
         <button data-region="JP" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">日本</button>
         <button data-region="KR" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">韓國</button>
         <button data-region="CN" class="region-btn px-3 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer">港澳大陸</button>
@@ -57,7 +68,7 @@
         <input
           id="search-input"
           type="text"
-          placeholder="搜尋城市、代碼或班次（如 東京、IT）"
+          placeholder="搜尋城市、代碼或班次（如 東京、BR）"
           class="w-full px-3.5 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-500"
         />
       </div>
@@ -66,32 +77,77 @@
     <!-- 統計摘要 -->
     <div id="summary-bar" class="text-xs text-slate-400 mb-3"></div>
 
-    <!-- 航班列表 -->
-    <main class="bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden shadow-xl">
-      <div class="overflow-x-auto">
-        <table class="w-full text-left border-collapse">
-          <thead>
-            <tr class="border-b border-slate-800 bg-slate-900 text-xs uppercase text-slate-400">
-              <th class="py-3.5 px-4">表定時間</th>
-              <th class="py-3.5 px-4">預計 / 實際</th>
-              <th class="py-3.5 px-4">目的地</th>
-              <th class="py-3.5 px-4">班次 / 航空</th>
-              <th class="py-3.5 px-4">航廈 / 登機門</th>
-              <th class="py-3.5 px-4">狀態</th>
-            </tr>
-          </thead>
-          <tbody id="flight-tbody" class="divide-y divide-slate-800/70 text-sm">
-            <tr>
-              <td colspan="6" class="py-12 text-center text-slate-400">資料更新中，請稍後再重新整理...</td>
-            </tr>
-          </tbody>
-        </table>
+    <!-- 主內容區 -->
+    <main id="main-content"></main>
+  </div>
+
+  <!-- 3 個月來回票價查詢彈窗 -->
+  <div id="price-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4">
+    <div class="w-full max-w-md rounded-2xl bg-slate-900 border border-slate-700 p-5 sm:p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-3 pb-4 border-b border-slate-800">
+        <div>
+          <span class="text-xs font-semibold text-sky-400 uppercase tracking-wider">3 個月內來回票價查詢</span>
+          <h2 id="modal-route-title" class="text-lg sm:text-xl font-bold text-white mt-0.5">高雄 (KHH) ⇄ 東京成田 (NRT)</h2>
+        </div>
+        <button id="close-modal-btn" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 cursor-pointer">✕</button>
       </div>
-    </main>
+
+      <div class="mt-4 space-y-4">
+        <!-- 快速日期選擇 -->
+        <div>
+          <label class="block text-xs text-slate-400 mb-2">快速帶入日期（限未來 90 天內）：</label>
+          <div class="grid grid-cols-3 gap-2 text-xs">
+            <button type="button" data-offset="7" data-days="4" class="quick-date-btn py-2 px-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 cursor-pointer">
+              下週出發 (4天)
+            </button>
+            <button type="button" data-offset="30" data-days="5" class="quick-date-btn py-2 px-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 cursor-pointer">
+              1 個月後 (5天)
+            </button>
+            <button type="button" data-offset="60" data-days="5" class="quick-date-btn py-2 px-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 cursor-pointer">
+              2 個月後 (5天)
+            </button>
+          </div>
+        </div>
+
+        <!-- 自訂去回程日期 -->
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="dep-date-input" class="block text-xs text-slate-400 mb-1">去程日期</label>
+            <input id="dep-date-input" type="date" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-sky-500" />
+          </div>
+          <div>
+            <label for="ret-date-input" class="block text-xs text-slate-400 mb-1">回程日期</label>
+            <input id="ret-date-input" type="date" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-sky-500" />
+          </div>
+        </div>
+
+        <p class="text-xs text-slate-400 leading-relaxed">
+          點擊下方按鈕將自動帶入航線與日期（台幣 TWD 計價），開啟頁面後點選「日期格狀圖 / 價格走勢」即可一次瀏覽未來 3 個月每日最低來回票價。
+        </p>
+
+        <!-- 比價跳轉按鈕 -->
+        <div class="space-y-2.5 pt-1">
+          <a id="google-flights-link" href="#" target="_blank" rel="noopener noreferrer"
+             class="flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm transition">
+            <span>🔍 開啟 Google Flights 查來回票價與月曆</span>
+          </a>
+          <a id="skyscanner-link" href="#" target="_blank" rel="noopener noreferrer"
+             class="flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-semibold text-sm transition">
+            <span>✈️ 開啟 Skyscanner 比價（含廉航組合）</span>
+          </a>
+        </div>
+      </div>
+    </div>
   </div>
 
   <script>
-    // 常見目的地中英與地區對照
+    const AIRPORT_NAMES = {
+      KHH: "高雄小港",
+      RMQ: "台中清泉崗",
+      TPE: "桃園國際",
+      TSA: "台北松山"
+    };
+
     const DEST_MAP = {
       // 日本
       NRT: { name: "東京成田", region: "JP" }, HND: { name: "東京羽田", region: "JP" },
@@ -179,9 +235,11 @@
     };
 
     let flightData = null;
+    let currentView = "routes"; // "routes" (有飛哪裡) 或 "live" (當日即時)
     let currentAirport = "KHH";
     let currentRegion = "ALL";
     let searchKeyword = "";
+    let modalDestCode = "NRT";
 
     function formatTime(raw) {
       if (!raw) return "--:--";
@@ -203,7 +261,14 @@
       return `<span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">${text}</span>`;
     }
 
-    function updateTabStyles() {
+    function updateNavStyles() {
+      document.querySelectorAll(".view-btn").forEach(btn => {
+        const active = btn.dataset.view === currentView;
+        btn.className = active
+          ? "view-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer bg-sky-500 text-slate-950 shadow-sm"
+          : "view-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer text-slate-400 hover:text-slate-200";
+      });
+
       document.querySelectorAll(".airport-tab").forEach(btn => {
         const active = btn.dataset.code === currentAirport;
         btn.className = active
@@ -219,14 +284,91 @@
       });
     }
 
-    function render() {
-      updateTabStyles();
-      const tbody = document.getElementById("flight-tbody");
-      const summaryBar = document.getElementById("summary-bar");
+    function renderRoutesView(container, summaryBar) {
+      const routesObj = (flightData.routes && flightData.routes[currentAirport]) || {};
+      const kw = searchKeyword.trim().toLowerCase();
 
-      if (!flightData || !flightData.airports) return;
+      const destCodes = Object.keys(routesObj).filter(dest => {
+        const info = DEST_MAP[dest] || { name: "", region: "OTHER" };
+        if (currentRegion !== "ALL" && info.region !== currentRegion) return false;
 
-      const list = flightData.airports[currentAirport] || [];
+        if (kw) {
+          const flights = routesObj[dest] || [];
+          const flightText = flights.map(f => `${f.flight_no} ${AIRLINE_MAP[f.airline] || ""}`).join(" ");
+          const haystack = `${dest} ${info.name} ${flightText}`.toLowerCase();
+          if (!haystack.includes(kw)) return false;
+        }
+        return true;
+      });
+
+      destCodes.sort();
+      summaryBar.textContent = `${AIRPORT_NAMES[currentAirport]}目前可查詢 ${destCodes.length} 個直飛航點（點擊「查 3 個月票價」可查看來回價格）`;
+
+      if (destCodes.length === 0) {
+        container.innerHTML = `<div class="bg-slate-900/80 border border-slate-800 rounded-2xl py-12 text-center text-slate-400 text-sm">找不到符合條件的航線，請嘗試切換地區或清除搜尋字詞</div>`;
+        return;
+      }
+
+      container.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          ${destCodes.map(dest => {
+            const info = DEST_MAP[dest];
+            const cityName = info ? info.name : dest;
+            const flights = routesObj[dest] || [];
+
+            const flightRowsHtml = flights.map(f => {
+              const airlineName = AIRLINE_MAP[f.airline] || f.airline;
+              const daysHtml = (f.days && f.days.length > 0)
+                ? `<span class="text-[11px] px-1.5 py-0.5 rounded bg-slate-800 text-slate-300">每週${f.days.join("")}</span>`
+                : `<span class="text-[11px] px-1.5 py-0.5 rounded bg-slate-800 text-slate-400">依班表</span>`;
+              const csHtml = (f.codeshares && f.codeshares.length > 0)
+                ? `<span class="text-[11px] text-slate-500 ml-1">(共掛: ${f.codeshares.join(", ")})</span>`
+                : "";
+
+              return `
+                <div class="flex items-center justify-between gap-2 py-2 border-t border-slate-800/80 text-xs">
+                  <div>
+                    <span class="font-mono font-semibold text-sky-400">${f.flight_no}</span>
+                    <span class="text-slate-300 ml-1">${airlineName}</span>
+                    ${csHtml}
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <span class="font-mono text-slate-200">${formatTime(f.departure_time)}${f.arrival_time ? " → " + formatTime(f.arrival_time) : ""}</span>
+                    ${daysHtml}
+                  </div>
+                </div>
+              `;
+            }).join("");
+
+            return `
+              <div class="bg-slate-900/90 border border-slate-800 hover:border-slate-700 rounded-2xl p-4 sm:p-5 flex flex-col justify-between transition">
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-3">
+                    <div>
+                      <span class="text-lg font-bold text-white">${cityName}</span>
+                      <span class="ml-1.5 text-xs font-mono px-2 py-0.5 rounded bg-slate-800 text-sky-300">${dest}</span>
+                    </div>
+                    <button
+                      onclick="openPriceModal('${dest}')"
+                      class="px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 text-xs font-semibold transition cursor-pointer shrink-0">
+                      💰 查 3 個月票價
+                    </button>
+                  </div>
+                  <div class="divide-y divide-slate-800/50">
+                    ${flightRowsHtml}
+                  </div>
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `;
+    }
+
+    function renderLiveView(container, summaryBar) {
+      const list = (flightData.live && flightData.live[currentAirport])
+        || (flightData.airports && flightData.airports[currentAirport])
+        || [];
       const kw = searchKeyword.trim().toLowerCase();
 
       const filtered = list.filter(f => {
@@ -235,40 +377,160 @@
 
         if (kw) {
           const airlineName = AIRLINE_MAP[f.airline] || "";
-          const haystack = `${f.destination} ${info.name} ${f.flight_no} ${airlineName}`.toLowerCase();
+          const csText = (f.codeshares || []).join(" ");
+          const haystack = `${f.destination} ${info.name} ${f.flight_no} ${airlineName} ${csText}`.toLowerCase();
           if (!haystack.includes(kw)) return false;
         }
         return true;
       });
 
-      summaryBar.textContent = `顯示 ${filtered.length} 筆航班（該機場今日共 ${list.length} 筆）`;
+      summaryBar.textContent = `顯示 ${filtered.length} 筆實際執飛航班（已自動合併共用班號，該機場今日共 ${list.length} 班）`;
 
       if (filtered.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="6" class="py-12 text-center text-slate-400">找不到符合條件的航班</td></tr>`;
+        container.innerHTML = `<div class="bg-slate-900/80 border border-slate-800 rounded-2xl py-12 text-center text-slate-400 text-sm">找不到符合條件的航班</div>`;
         return;
       }
 
-      tbody.innerHTML = filtered.map(f => {
-        const destInfo = DEST_MAP[f.destination];
-        const destTitle = destInfo ? `${destInfo.name} <span class="text-xs text-slate-400 font-mono">(${f.destination})</span>` : `<span class="font-mono">${f.destination || "-"}</span>`;
-        const airlineName = AIRLINE_MAP[f.airline] || f.airline;
-        const altTime = formatTime(f.actual_time || f.estimated_time);
-        const gateText = [f.terminal ? `T${f.terminal}` : "", f.gate ? `Gate ${f.gate}` : ""].filter(Boolean).join(" · ") || "-";
+      container.innerHTML = `
+        <div class="bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden shadow-xl">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-slate-800 bg-slate-900 text-xs uppercase text-slate-400">
+                  <th class="py-3.5 px-4">表定時間</th>
+                  <th class="py-3.5 px-4">預計 / 實際</th>
+                  <th class="py-3.5 px-4">目的地</th>
+                  <th class="py-3.5 px-4">實際執飛班次</th>
+                  <th class="py-3.5 px-4">航廈 / 登機門</th>
+                  <th class="py-3.5 px-4">狀態</th>
+                  <th class="py-3.5 px-4 text-right">票價</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-800/70 text-sm">
+                ${filtered.map(f => {
+                  const destInfo = DEST_MAP[f.destination];
+                  const destTitle = destInfo
+                    ? `${destInfo.name} <span class="text-xs text-slate-400 font-mono">(${f.destination})</span>`
+                    : `<span class="font-mono">${f.destination || "-"}</span>`;
+                  const airlineName = AIRLINE_MAP[f.airline] || f.airline;
+                  const altTime = formatTime(f.actual_time || f.estimated_time);
+                  const gateText = [f.terminal ? `T${f.terminal}` : "", f.gate ? `Gate ${f.gate}` : ""].filter(Boolean).join(" · ") || "-";
+                  const csBadge = (f.codeshares && f.codeshares.length > 0)
+                    ? `<div class="text-[11px] text-slate-500 mt-0.5">共掛: ${f.codeshares.join(", ")}</div>`
+                    : "";
 
-        return `
-          <tr class="hover:bg-slate-800/40 transition">
-            <td class="py-3.5 px-4 font-mono text-base font-semibold text-white">${formatTime(f.schedule_time)}</td>
-            <td class="py-3.5 px-4 font-mono text-slate-300">${altTime}</td>
-            <td class="py-3.5 px-4 font-medium text-slate-100">${destTitle}</td>
-            <td class="py-3.5 px-4">
-              <div class="font-mono font-semibold text-sky-400">${f.flight_no}</div>
-              <div class="text-xs text-slate-400">${airlineName}</div>
-            </td>
-            <td class="py-3.5 px-4 text-xs text-slate-300 font-mono">${gateText}</td>
-            <td class="py-3.5 px-4">${getStatusBadge(f.status)}</td>
-          </tr>
-        `;
-      }).join("");
+                  return `
+                    <tr class="hover:bg-slate-800/40 transition">
+                      <td class="py-3.5 px-4 font-mono text-base font-semibold text-white">${formatTime(f.schedule_time)}</td>
+                      <td class="py-3.5 px-4 font-mono text-slate-300">${altTime}</td>
+                      <td class="py-3.5 px-4 font-medium text-slate-100">${destTitle}</td>
+                      <td class="py-3.5 px-4">
+                        <div class="font-mono font-semibold text-sky-400">${f.flight_no} <span class="font-sans font-normal text-xs text-slate-300">${airlineName}</span></div>
+                        ${csBadge}
+                      </td>
+                      <td class="py-3.5 px-4 text-xs text-slate-300 font-mono">${gateText}</td>
+                      <td class="py-3.5 px-4">${getStatusBadge(f.status)}</td>
+                      <td class="py-3.5 px-4 text-right">
+                        <button
+                          onclick="openPriceModal('${f.destination}')"
+                          class="px-2.5 py-1 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 text-xs font-medium transition cursor-pointer">
+                          查票價
+                        </button>
+                      </td>
+                    </tr>
+                  `;
+                }).join("")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    }
+
+    function render() {
+      updateNavStyles();
+      const container = document.getElementById("main-content");
+      const summaryBar = document.getElementById("summary-bar");
+      if (!flightData) return;
+
+      if (currentView === "routes") {
+        renderRoutesView(container, summaryBar);
+      } else {
+        renderLiveView(container, summaryBar);
+      }
+    }
+
+    // === 3 個月來回票價查詢彈窗邏輯 ===
+    function toDateStr(dateObj) {
+      const y = dateObj.getFullYear();
+      const m = String(dateObj.getMonth() + 1).padStart(2, "0");
+      const d = String(dateObj.getDate()).padStart(2, "0");
+      return `${y}-${m}-${d}`;
+    }
+
+    function addDays(baseDate, days) {
+      const copy = new Date(baseDate);
+      copy.setDate(copy.getDate() + days);
+      return copy;
+    }
+
+    function updatePriceLinks() {
+      const depDate = document.getElementById("dep-date-input").value;
+      const retDate = document.getElementById("ret-date-input").value;
+      const orig = currentAirport;
+      const dest = modalDestCode;
+
+      // Google Flights 來回查詢連結（自動帶入台幣 TWD 與日期）
+      const gfQuery = encodeURIComponent(`Flights to ${dest} from ${orig} on ${depDate} through ${retDate}`);
+      document.getElementById("google-flights-link").href = `https://www.google.com/travel/flights?q=${gfQuery}&curr=TWD&hl=zh-TW`;
+
+      // Skyscanner 台灣站來回查詢連結（YYMMDD 格式）
+      const depShort = depDate.replace(/-/g, "").slice(2);
+      const retShort = retDate.replace(/-/g, "").slice(2);
+      document.getElementById("skyscanner-link").href = `https://www.skyscanner.com.tw/transport/flights/${orig.toLowerCase()}/${dest.toLowerCase()}/${depShort}/${retShort}/`;
+    }
+
+    function setQuickDate(offsetDays, tripLength) {
+      const today = new Date();
+      const maxDate = addDays(today, 90);
+      let dep = addDays(today, offsetDays);
+      if (dep > maxDate) dep = maxDate;
+      let ret = addDays(dep, tripLength);
+      if (ret > addDays(today, 97)) ret = addDays(today, 97);
+
+      document.getElementById("dep-date-input").value = toDateStr(dep);
+      document.getElementById("ret-date-input").value = toDateStr(ret);
+      updatePriceLinks();
+    }
+
+    window.openPriceModal = function(destCode) {
+      modalDestCode = destCode;
+      const origName = AIRPORT_NAMES[currentAirport] || currentAirport;
+      const destName = (DEST_MAP[destCode] && DEST_MAP[destCode].name) || destCode;
+      document.getElementById("modal-route-title").textContent = `${origName} (${currentAirport}) ⇄ ${destName} (${destCode})`;
+
+      const today = new Date();
+      const maxOut = addDays(today, 90);
+      const maxRet = addDays(today, 104);
+
+      const depInput = document.getElementById("dep-date-input");
+      const retInput = document.getElementById("ret-date-input");
+      depInput.min = toDateStr(today);
+      depInput.max = toDateStr(maxOut);
+      retInput.min = toDateStr(today);
+      retInput.max = toDateStr(maxRet);
+
+      setQuickDate(14, 5);
+
+      const modal = document.getElementById("price-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    };
+
+    function closePriceModal() {
+      const modal = document.getElementById("price-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
     }
 
     async function loadFlights() {
@@ -279,10 +541,17 @@
         document.getElementById("updated-at").textContent = `更新時間：${flightData.updated_at || "未知"}`;
         render();
       } catch (err) {
-        document.getElementById("flight-tbody").innerHTML =
-          `<tr><td colspan="6" class="py-12 text-center text-slate-400">資料更新中，請稍後再重新整理</td></tr>`;
+        document.getElementById("main-content").innerHTML =
+          `<div class="bg-slate-900/80 border border-slate-800 rounded-2xl py-12 text-center text-slate-400 text-sm">資料更新中，請稍後再重新整理</div>`;
       }
     }
+
+    document.querySelectorAll(".view-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentView = btn.dataset.view;
+        render();
+      });
+    });
 
     document.querySelectorAll(".airport-tab").forEach(btn => {
       btn.addEventListener("click", () => {
@@ -304,6 +573,25 @@
     });
 
     document.getElementById("refresh-btn").addEventListener("click", loadFlights);
+    document.getElementById("close-modal-btn").addEventListener("click", closePriceModal);
+    document.getElementById("price-modal").addEventListener("click", e => {
+      if (e.target.id === "price-modal") closePriceModal();
+    });
+
+    document.querySelectorAll(".quick-date-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        setQuickDate(Number(btn.dataset.offset), Number(btn.dataset.days));
+      });
+    });
+
+    document.getElementById("dep-date-input").addEventListener("change", e => {
+      const retInput = document.getElementById("ret-date-input");
+      if (retInput.value < e.target.value) {
+        retInput.value = e.target.value;
+      }
+      updatePriceLinks();
+    });
+    document.getElementById("ret-date-input").addEventListener("change", updatePriceLinks);
 
     loadFlights();
   </script>
