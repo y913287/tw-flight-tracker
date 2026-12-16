@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 04:33:55",
+  "updated_at": "2026-12-17 05:33:32",
   "live": {
     "KHH": [
       {
@@ -82,20 +82,6 @@
         "codeshares": []
       },
       {
-        "flight_no": "AE967",
-        "airline": "AE",
-        "destination": "XMN",
-        "schedule_time": "2026-12-17T07:15",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": "28",
-        "codeshares": [
-          "MF9026"
-        ]
-      },
-      {
         "flight_no": "CI138",
         "airline": "CI",
         "destination": "FUK",
@@ -107,6 +93,20 @@
         "gate": "26",
         "codeshares": [
           "JL5146"
+        ]
+      },
+      {
+        "flight_no": "AE967",
+        "airline": "AE",
+        "destination": "XMN",
+        "schedule_time": "2026-12-17T07:15",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "準時",
+        "terminal": "",
+        "gate": "28",
+        "codeshares": [
+          "MF9026"
         ]
       },
       {
@@ -694,18 +694,6 @@
         "codeshares": []
       },
       {
-        "flight_no": "AK171",
-        "airline": "AK",
-        "destination": "KUL",
-        "schedule_time": "2026-12-17T17:30",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": "28",
-        "codeshares": []
-      },
-      {
         "flight_no": "IT728",
         "airline": "IT",
         "destination": "OKA",
@@ -715,6 +703,18 @@
         "status": "準時",
         "terminal": "",
         "gate": "22",
+        "codeshares": []
+      },
+      {
+        "flight_no": "AK171",
+        "airline": "AK",
+        "destination": "KUL",
+        "schedule_time": "2026-12-17T17:30",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "準時",
+        "terminal": "",
+        "gate": "28",
         "codeshares": []
       },
       {
@@ -826,9 +826,9 @@
         "schedule_time": "2026-12-17T07:05",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
-        "gate": "",
+        "gate": "1",
         "codeshares": []
       },
       {
@@ -850,9 +850,9 @@
         "schedule_time": "2026-12-17T08:00",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
-        "gate": "",
+        "gate": "4",
         "codeshares": []
       },
       {
@@ -878,7 +878,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": "",
+        "gate": "5",
         "codeshares": []
       },
       {
@@ -890,7 +890,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": "",
+        "gate": "2",
         "codeshares": []
       },
       {
@@ -902,7 +902,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": "",
+        "gate": "3",
         "codeshares": []
       },
       {
@@ -940,7 +940,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": "",
+        "gate": "1",
         "codeshares": []
       },
       {
@@ -1004,7 +1004,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": "",
+        "gate": "4",
         "codeshares": []
       },
       {
@@ -1016,7 +1016,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": "",
+        "gate": "2",
         "codeshares": []
       },
       {
@@ -1028,7 +1028,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": "",
+        "gate": "3",
         "codeshares": []
       },
       {
@@ -1040,7 +1040,7 @@
         "actual_time": "",
         "status": "準時",
         "terminal": "",
-        "gate": "",
+        "gate": "1",
         "codeshares": []
       },
       {
@@ -6094,9 +6094,9 @@
         "airline": "BR",
         "destination": "CAN",
         "schedule_time": "2026-12-17T00:05",
-        "estimated_time": "2026-12-17T05:25",
-        "actual_time": "",
-        "status": "時間更改SCHEDULE CHANGE",
+        "estimated_time": "2026-12-17T05:08",
+        "actual_time": "2026-12-17T05:08",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": "",
         "codeshares": []
@@ -6439,9 +6439,9 @@
         "airline": "CI",
         "destination": "PEN",
         "schedule_time": "2026-12-17T04:30",
-        "estimated_time": "2026-12-17T04:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-17T04:51",
+        "actual_time": "2026-12-17T04:51",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": "",
         "codeshares": []
@@ -6451,9 +6451,9 @@
         "airline": "CI",
         "destination": "CTS",
         "schedule_time": "2026-12-17T05:00",
-        "estimated_time": "2026-12-17T05:00",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-17T05:06",
+        "actual_time": "2026-12-17T05:06",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " D2",
         "codeshares": []
@@ -16246,7 +16246,7 @@
         "schedule_time": "2026-12-17T07:15",
         "estimated_time": "2026-12-17T07:15",
         "actual_time": "2026-12-17T07:15",
-        "status": "準時",
+        "status": "報到",
         "terminal": "1",
         "gate": "06",
         "codeshares": [
@@ -16639,16 +16639,6 @@
           "codeshares": []
         }
       ],
-      "XMN": [
-        {
-          "flight_no": "AE967",
-          "airline": "AE",
-          "departure_time": "2026-12-17T07:15",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        }
-      ],
       "FUK": [
         {
           "flight_no": "CI138",
@@ -16662,6 +16652,16 @@
           "flight_no": "BR120",
           "airline": "BR",
           "departure_time": "2026-12-17T15:30",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        }
+      ],
+      "XMN": [
+        {
+          "flight_no": "AE967",
+          "airline": "AE",
+          "departure_time": "2026-12-17T07:15",
           "arrival_time": "",
           "days": [],
           "codeshares": []
