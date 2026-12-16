@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 05:33:32",
+  "updated_at": "2026-12-17 06:29:14",
   "live": {
     "KHH": [
       {
@@ -9,24 +9,12 @@
         "schedule_time": "2026-12-17T06:50",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "登機",
         "terminal": "",
         "gate": "32",
         "codeshares": [
           "JL5130"
         ]
-      },
-      {
-        "flight_no": "IT284",
-        "airline": "IT",
-        "destination": "KIX",
-        "schedule_time": "2026-12-17T06:55",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": "23",
-        "codeshares": []
       },
       {
         "flight_no": "CI7760",
@@ -38,6 +26,18 @@
         "status": "準時",
         "terminal": "",
         "gate": "21",
+        "codeshares": []
+      },
+      {
+        "flight_no": "IT284",
+        "airline": "IT",
+        "destination": "KIX",
+        "schedule_time": "2026-12-17T06:55",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "準時",
+        "terminal": "",
+        "gate": "23",
         "codeshares": []
       },
       {
@@ -199,6 +199,18 @@
         ]
       },
       {
+        "flight_no": "IT260",
+        "airline": "IT",
+        "destination": "CTS",
+        "schedule_time": "2026-12-17T08:45",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "準時",
+        "terminal": "",
+        "gate": "22",
+        "codeshares": []
+      },
+      {
         "flight_no": "BR829",
         "airline": "BR",
         "destination": "MFM",
@@ -211,18 +223,6 @@
         "codeshares": [
           "NX3029"
         ]
-      },
-      {
-        "flight_no": "IT260",
-        "airline": "IT",
-        "destination": "CTS",
-        "schedule_time": "2026-12-17T08:45",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": "22",
-        "codeshares": []
       },
       {
         "flight_no": "NX657",
@@ -604,6 +604,18 @@
         "codeshares": []
       },
       {
+        "flight_no": "CI583",
+        "airline": "CI",
+        "destination": "PVG",
+        "schedule_time": "2026-12-17T16:40",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "準時",
+        "terminal": "",
+        "gate": "30",
+        "codeshares": []
+      },
+      {
         "flight_no": "BR849",
         "airline": "BR",
         "destination": "HKG",
@@ -616,18 +628,6 @@
         "codeshares": [
           "HX1849"
         ]
-      },
-      {
-        "flight_no": "CI583",
-        "airline": "CI",
-        "destination": "PVG",
-        "schedule_time": "2026-12-17T16:40",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": "30",
-        "codeshares": []
       },
       {
         "flight_no": "BR706",
@@ -694,18 +694,6 @@
         "codeshares": []
       },
       {
-        "flight_no": "IT728",
-        "airline": "IT",
-        "destination": "OKA",
-        "schedule_time": "2026-12-17T17:30",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": "22",
-        "codeshares": []
-      },
-      {
         "flight_no": "AK171",
         "airline": "AK",
         "destination": "KUL",
@@ -715,6 +703,18 @@
         "status": "準時",
         "terminal": "",
         "gate": "28",
+        "codeshares": []
+      },
+      {
+        "flight_no": "IT728",
+        "airline": "IT",
+        "destination": "OKA",
+        "schedule_time": "2026-12-17T17:30",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "準時",
+        "terminal": "",
+        "gate": "22",
         "codeshares": []
       },
       {
@@ -826,7 +826,7 @@
         "schedule_time": "2026-12-17T07:05",
         "estimated_time": "",
         "actual_time": "",
-        "status": "報到",
+        "status": "檢查",
         "terminal": "",
         "gate": "1",
         "codeshares": []
@@ -838,9 +838,9 @@
         "schedule_time": "2026-12-17T07:55",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
-        "gate": "",
+        "gate": "8",
         "codeshares": []
       },
       {
@@ -862,9 +862,9 @@
         "schedule_time": "2026-12-17T08:25",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
-        "gate": "",
+        "gate": "6",
         "codeshares": [
           "BR3499"
         ]
@@ -876,7 +876,7 @@
         "schedule_time": "2026-12-17T08:50",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
         "gate": "5",
         "codeshares": []
@@ -888,7 +888,7 @@
         "schedule_time": "2026-12-17T09:00",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
         "gate": "2",
         "codeshares": []
@@ -6463,9 +6463,9 @@
         "airline": "Y8",
         "destination": "CAN",
         "schedule_time": "2026-12-17T05:30",
-        "estimated_time": "2026-12-17T05:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-17T04:28",
+        "actual_time": "2026-12-17T04:28",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": "",
         "codeshares": []
@@ -6487,9 +6487,9 @@
         "airline": "VZ",
         "destination": "KIX",
         "schedule_time": "2026-12-17T05:55",
-        "estimated_time": "2026-12-17T05:55",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-17T05:53",
+        "actual_time": "2026-12-17T05:53",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " A2",
         "codeshares": []
@@ -6499,9 +6499,9 @@
         "airline": "BR",
         "destination": "CTS",
         "schedule_time": "2026-12-17T06:15",
-        "estimated_time": "2026-12-17T06:15",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-17T06:17",
+        "actual_time": "2026-12-17T06:17",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": "C10",
         "codeshares": [
@@ -6515,9 +6515,9 @@
         "airline": "IT",
         "destination": "CTS",
         "schedule_time": "2026-12-17T06:20",
-        "estimated_time": "2026-12-17T06:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-17T06:22",
+        "actual_time": "2026-12-17T06:22",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " B2",
         "codeshares": []
@@ -7148,7 +7148,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": " B6",
+        "gate": " B9",
         "codeshares": []
       },
       {
@@ -7541,7 +7541,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": " B9",
+        "gate": " B6",
         "codeshares": []
       },
       {
@@ -8040,7 +8040,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": " B6",
+        "gate": " B9",
         "codeshares": []
       },
       {
@@ -8064,7 +8064,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": " B9",
+        "gate": " B6",
         "codeshares": [
           "BR2901"
         ]
@@ -8436,7 +8436,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": " B6",
+        "gate": " B9",
         "codeshares": [
           "EY5169"
         ]
@@ -8462,7 +8462,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": " B9",
+        "gate": " B6",
         "codeshares": [
           "SQ8384"
         ]
@@ -9084,7 +9084,7 @@
         "airline": "KZ",
         "destination": "NRT",
         "schedule_time": "2026-12-17T14:40",
-        "estimated_time": "2026-12-17T14:40",
+        "estimated_time": "2026-12-17T15:35",
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
@@ -16260,7 +16260,7 @@
         "schedule_time": "2026-12-17T08:00",
         "estimated_time": "2026-12-17T08:00",
         "actual_time": "2026-12-17T08:00",
-        "status": "準時",
+        "status": "報到",
         "terminal": "1",
         "gate": "09",
         "codeshares": [
@@ -16274,7 +16274,7 @@
         "schedule_time": "2026-12-17T09:00",
         "estimated_time": "2026-12-17T09:00",
         "actual_time": "2026-12-17T09:00",
-        "status": "準時",
+        "status": "報到",
         "terminal": "1",
         "gate": "05",
         "codeshares": [
@@ -16561,6 +16561,16 @@
           "codeshares": []
         }
       ],
+      "TAK": [
+        {
+          "flight_no": "CI7760",
+          "airline": "CI",
+          "departure_time": "2026-12-17T06:55",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        }
+      ],
       "KIX": [
         {
           "flight_no": "IT284",
@@ -16598,16 +16608,6 @@
           "flight_no": "CI176",
           "airline": "CI",
           "departure_time": "2026-12-17T15:25",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        }
-      ],
-      "TAK": [
-        {
-          "flight_no": "CI7760",
-          "airline": "CI",
-          "departure_time": "2026-12-17T06:55",
           "arrival_time": "",
           "days": [],
           "codeshares": []
@@ -16805,6 +16805,16 @@
           "codeshares": []
         }
       ],
+      "CTS": [
+        {
+          "flight_no": "IT260",
+          "airline": "IT",
+          "departure_time": "2026-12-17T08:45",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        }
+      ],
       "MFM": [
         {
           "flight_no": "BR829",
@@ -16834,16 +16844,6 @@
           "flight_no": "NX659",
           "airline": "NX",
           "departure_time": "2026-12-17T19:05",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        }
-      ],
-      "CTS": [
-        {
-          "flight_no": "IT260",
-          "airline": "IT",
-          "departure_time": "2026-12-17T08:45",
           "arrival_time": "",
           "days": [],
           "codeshares": []
