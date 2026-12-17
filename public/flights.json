@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 22:42:13",
+  "updated_at": "2026-12-17 23:35:39",
   "live": {
     "KHH": [],
     "TNN": [
@@ -9710,9 +9710,9 @@
         "airline": "CV",
         "destination": "ASB",
         "schedule_time": "2026-12-17T20:10",
-        "estimated_time": "2026-12-17T23:00",
-        "actual_time": "",
-        "status": "時間更改SCHEDULE CHANGE",
+        "estimated_time": "2026-12-17T23:14",
+        "actual_time": "2026-12-17T23:14",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": "",
         "codeshares": []
@@ -9984,9 +9984,9 @@
         "airline": "CI",
         "destination": "BKK",
         "schedule_time": "2026-12-17T22:30",
-        "estimated_time": "2026-12-17T22:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-17T23:02",
+        "actual_time": "2026-12-17T23:02",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " D3",
         "codeshares": [
@@ -10014,9 +10014,9 @@
         "airline": "CI",
         "destination": "AMS",
         "schedule_time": "2026-12-17T22:40",
-        "estimated_time": "2026-12-17T22:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-17T22:45",
+        "actual_time": "2026-12-17T22:45",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " A8",
         "codeshares": [
@@ -10029,9 +10029,9 @@
         "airline": "BR",
         "destination": "SEA",
         "schedule_time": "2026-12-17T23:00",
-        "estimated_time": "2026-12-17T23:00",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-17T23:27",
+        "actual_time": "2026-12-17T23:27",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C9",
         "codeshares": [
@@ -10043,9 +10043,9 @@
         "airline": "EK",
         "destination": "DXB",
         "schedule_time": "2026-12-17T23:00",
-        "estimated_time": "2026-12-17T23:00",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-17T22:55",
+        "actual_time": "2026-12-17T22:55",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " D6",
         "codeshares": []
@@ -10115,9 +10115,9 @@
         "airline": "UA",
         "destination": "SFO",
         "schedule_time": "2026-12-17T23:20",
-        "estimated_time": "2026-12-17T23:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-17T23:16",
+        "actual_time": "2026-12-17T23:16",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " D7",
         "codeshares": []
@@ -10462,18 +10462,6 @@
         "codeshares": []
       },
       {
-        "flight_no": "CI5895",
-        "airline": "CI",
-        "destination": "CAN",
-        "schedule_time": "2026-12-18T01:35",
-        "estimated_time": "2026-12-18T01:35",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "",
-        "codeshares": []
-      },
-      {
         "flight_no": "CI5312",
         "airline": "CI",
         "destination": "ANC",
@@ -10481,6 +10469,18 @@
         "estimated_time": "2026-12-18T12:35",
         "actual_time": "",
         "status": "時間更改SCHEDULE CHANGE",
+        "terminal": "1",
+        "gate": "",
+        "codeshares": []
+      },
+      {
+        "flight_no": "CI5895",
+        "airline": "CI",
+        "destination": "CAN",
+        "schedule_time": "2026-12-18T01:35",
+        "estimated_time": "2026-12-18T01:35",
+        "actual_time": "",
+        "status": "準時ON TIME",
         "terminal": "1",
         "gate": "",
         "codeshares": []
@@ -10532,7 +10532,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B7",
         "codeshares": []
       },
       {
@@ -10544,7 +10544,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " D2",
         "codeshares": []
       },
       {
@@ -10556,7 +10556,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A8",
         "codeshares": []
       },
       {
@@ -10568,7 +10568,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A4",
         "codeshares": []
       },
       {
@@ -10580,7 +10580,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " D1",
         "codeshares": [
           "KE5732"
         ]
@@ -10594,7 +10594,19 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B4",
+        "codeshares": []
+      },
+      {
+        "flight_no": "7C6164",
+        "airline": "7C",
+        "destination": "PUS",
+        "schedule_time": "2026-12-18T02:50",
+        "estimated_time": "2026-12-18T02:50",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": " A3",
         "codeshares": []
       },
       {
@@ -10606,10 +10618,8 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
-        "codeshares": [
-          "7C6164"
-        ]
+        "gate": " A5",
+        "codeshares": []
       },
       {
         "flight_no": "MM724",
@@ -10620,7 +10630,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A6",
         "codeshares": []
       },
       {
@@ -10632,7 +10642,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B1",
         "codeshares": []
       },
       {
@@ -10644,7 +10654,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B3",
         "codeshares": []
       },
       {
@@ -10668,19 +10678,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
-        "codeshares": []
-      },
-      {
-        "flight_no": "CA1092",
-        "airline": "CA",
-        "destination": "PVG",
-        "schedule_time": "2026-12-18T03:30",
-        "estimated_time": "2026-12-18T03:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "",
+        "gate": " A7",
         "codeshares": []
       },
       {
@@ -10716,7 +10714,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D4",
         "codeshares": []
       },
       {
@@ -10740,7 +10738,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B7",
         "codeshares": []
       },
       {
@@ -10752,7 +10750,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B6",
         "codeshares": []
       },
       {
@@ -10788,7 +10786,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": []
       },
       {
@@ -10800,7 +10798,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D3",
         "codeshares": []
       },
       {
@@ -10812,7 +10810,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C6",
         "codeshares": [
           "NH5838",
           "NZ4924",
@@ -10828,7 +10826,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A2",
         "codeshares": []
       },
       {
@@ -10840,7 +10838,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B2",
         "codeshares": []
       },
       {
@@ -10852,7 +10850,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "C10",
         "codeshares": []
       },
       {
@@ -10864,7 +10862,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "C5R",
         "codeshares": [
           "NH5834",
           "NZ4928",
@@ -10880,7 +10878,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D10",
         "codeshares": [
           "NH5820",
           "NZ4920",
@@ -10897,7 +10895,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B3",
         "codeshares": []
       },
       {
@@ -10909,7 +10907,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": []
       },
       {
@@ -10921,7 +10919,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B5",
         "codeshares": []
       },
       {
@@ -10933,7 +10931,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A1",
         "codeshares": []
       },
       {
@@ -10945,7 +10943,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": []
       },
       {
@@ -10971,7 +10969,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D9",
         "codeshares": [
           "JL5126"
         ]
@@ -10985,7 +10983,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B4",
         "codeshares": [
           "SQ8646"
         ]
@@ -10999,19 +10997,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
-        "codeshares": []
-      },
-      {
-        "flight_no": "CV9004",
-        "airline": "CV",
-        "destination": "ASB",
-        "schedule_time": "2026-12-18T06:50",
-        "estimated_time": "2026-12-18T06:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "",
+        "gate": "D16",
         "codeshares": []
       },
       {
@@ -11023,7 +11009,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "C5R",
         "codeshares": [
           "NH5836",
           "NZ4907",
@@ -11040,7 +11026,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D12",
         "codeshares": []
       },
       {
@@ -11052,7 +11038,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D14R",
         "codeshares": [
           "JL5122"
         ]
@@ -11066,7 +11052,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C9",
         "codeshares": [
           "TK9457"
         ]
@@ -11080,7 +11066,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " B8",
         "codeshares": [
           "HX1819"
         ]
@@ -11094,7 +11080,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B1",
         "codeshares": []
       },
       {
@@ -11106,7 +11092,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "C5R",
         "codeshares": [
           "AC6535",
           "B77028",
@@ -11138,7 +11124,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A4",
         "codeshares": [
           "PG4900"
         ]
@@ -11152,7 +11138,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D7",
         "codeshares": []
       },
       {
@@ -11176,22 +11162,10 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B2",
         "codeshares": [
           "PG4908"
         ]
-      },
-      {
-        "flight_no": "CI5825",
-        "airline": "CI",
-        "destination": "HKG",
-        "schedule_time": "2026-12-18T07:20",
-        "estimated_time": "2026-12-18T08:10",
-        "actual_time": "",
-        "status": "時間更改SCHEDULE CHANGE",
-        "terminal": "1",
-        "gate": "",
-        "codeshares": []
       },
       {
         "flight_no": "CI5138",
@@ -11199,6 +11173,18 @@
         "destination": "LAX",
         "schedule_time": "2026-12-18T07:20",
         "estimated_time": "2026-12-18T16:20",
+        "actual_time": "",
+        "status": "時間更改SCHEDULE CHANGE",
+        "terminal": "1",
+        "gate": "",
+        "codeshares": []
+      },
+      {
+        "flight_no": "CI5825",
+        "airline": "CI",
+        "destination": "HKG",
+        "schedule_time": "2026-12-18T07:20",
+        "estimated_time": "2026-12-18T08:10",
         "actual_time": "",
         "status": "時間更改SCHEDULE CHANGE",
         "terminal": "1",
@@ -11214,7 +11200,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A3",
         "codeshares": [
           "KE5696",
           "KL4994"
@@ -11229,7 +11215,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A7",
         "codeshares": [
           "VN3581"
         ]
@@ -11243,7 +11229,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D13",
         "codeshares": [
           "AI7057",
           "SQ5805"
@@ -11258,7 +11244,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "C5R",
         "codeshares": [
           "TG6323",
           "TK9467"
@@ -11273,7 +11259,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": [
           "EY5175"
         ]
@@ -11299,7 +11285,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A8",
         "codeshares": [
           "PR3191"
         ]
@@ -11313,7 +11299,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D5R",
         "codeshares": [
           "CI9123"
         ]
@@ -11339,7 +11325,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D10",
         "codeshares": [
           "JL5112",
           "KL4984"
@@ -11354,10 +11340,20 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
-        "codeshares": [
-          "JX711"
-        ]
+        "gate": " C3",
+        "codeshares": []
+      },
+      {
+        "flight_no": "JX711",
+        "airline": "JX",
+        "destination": "SGN",
+        "schedule_time": "2026-12-18T07:40",
+        "estimated_time": "2026-12-18T07:40",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "D11",
+        "codeshares": []
       },
       {
         "flight_no": "JX820",
@@ -11368,7 +11364,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": [
           "EY5172"
         ]
@@ -11382,7 +11378,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D3",
         "codeshares": []
       },
       {
@@ -11394,7 +11390,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "C10",
         "codeshares": [
           "CI9571"
         ]
@@ -11408,7 +11404,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " D2",
         "codeshares": [
           "AF4161",
           "DL7717",
@@ -11424,7 +11420,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A5",
         "codeshares": []
       },
       {
@@ -11436,7 +11432,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B3",
         "codeshares": []
       },
       {
@@ -11448,7 +11444,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": [
           "BR2219"
         ]
@@ -11462,7 +11458,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "C5R",
         "codeshares": [
           "AC6536",
           "NH5850",
@@ -11480,9 +11476,19 @@
         "status": "準時ON TIME",
         "terminal": "2",
         "gate": "C5R",
-        "codeshares": [
-          "CX407"
-        ]
+        "codeshares": []
+      },
+      {
+        "flight_no": "CX407",
+        "airline": "CX",
+        "destination": "HKG",
+        "schedule_time": "2026-12-18T08:00",
+        "estimated_time": "2026-12-18T08:00",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": " B5",
+        "codeshares": []
       },
       {
         "flight_no": "BR106",
@@ -11493,7 +11499,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "C5R",
         "codeshares": [
           "NH5802",
           "NZ4906",
@@ -11521,7 +11527,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C6",
         "codeshares": [
           "AI7053",
           "TG6303"
@@ -11536,7 +11542,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D6",
         "codeshares": [
           "JL5102"
         ]
@@ -11550,7 +11556,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C4",
         "codeshares": [
           "HU8122"
         ]
@@ -11564,7 +11570,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "C5R",
         "codeshares": [
           "HX1821"
         ]
@@ -11578,7 +11584,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D8",
         "codeshares": [
           "JL5134",
           "KL4997",
@@ -11594,7 +11600,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A2",
         "codeshares": [
           "VN3585"
         ]
@@ -11608,7 +11614,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A6",
         "codeshares": [
           "QF8742"
         ]
@@ -11622,7 +11628,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " B8",
         "codeshares": []
       },
       {
@@ -11634,7 +11640,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B1",
         "codeshares": []
       },
       {
@@ -11646,7 +11652,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D14R",
         "codeshares": [
           "AI7051",
           "TG6315"
@@ -11661,7 +11667,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " D4",
         "codeshares": []
       },
       {
@@ -11673,7 +11679,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A9",
         "codeshares": [
           "MH5601"
         ]
@@ -11687,7 +11693,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D17",
         "codeshares": [
           "NH5812",
           "NZ4914",
@@ -11703,7 +11709,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D16",
         "codeshares": []
       },
       {
@@ -11715,7 +11721,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D12",
         "codeshares": []
       },
       {
@@ -11727,7 +11733,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D5",
         "codeshares": [
           "JL5100",
           "KL4978"
@@ -11742,7 +11748,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " B7",
         "codeshares": [
           "MF9024"
         ]
@@ -11756,7 +11762,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A1",
         "codeshares": []
       },
       {
@@ -11768,7 +11774,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C9",
         "codeshares": []
       },
       {
@@ -11780,7 +11786,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A8",
         "codeshares": []
       },
       {
@@ -11792,7 +11798,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D9",
         "codeshares": [
           "CZ7973",
           "MU8901"
@@ -11807,7 +11813,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " B6",
         "codeshares": [
           "AC6543",
           "LO5344",
@@ -11825,7 +11831,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " B9",
         "codeshares": []
       },
       {
@@ -11837,7 +11843,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A3",
         "codeshares": []
       },
       {
@@ -11849,7 +11855,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B4",
         "codeshares": []
       },
       {
@@ -11861,7 +11867,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D13",
         "codeshares": []
       },
       {
@@ -11873,7 +11879,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": []
       },
       {
@@ -11885,7 +11891,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " D2",
         "codeshares": [
           "QF8744"
         ]
@@ -11899,7 +11905,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B2",
         "codeshares": [
           "QF8746"
         ]
@@ -11913,7 +11919,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C8",
         "codeshares": []
       },
       {
@@ -11925,7 +11931,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C7",
         "codeshares": []
       },
       {
@@ -11937,7 +11943,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C1",
         "codeshares": []
       },
       {
@@ -11949,7 +11955,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A5",
         "codeshares": [
           "EY5165"
         ]
@@ -11963,7 +11969,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A7",
         "codeshares": [
           "EY5173"
         ]
@@ -11977,7 +11983,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D11",
         "codeshares": []
       },
       {
@@ -12001,7 +12007,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D7",
         "codeshares": [
           "JL5046"
         ]
@@ -12015,7 +12021,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A2",
         "codeshares": [
           "DL7723",
           "MH5599"
@@ -12030,7 +12036,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D18",
         "codeshares": [
           "NH5816",
           "NZ4908",
@@ -12051,18 +12057,6 @@
         "codeshares": []
       },
       {
-        "flight_no": "BR696",
-        "airline": "BR",
-        "destination": "ANC",
-        "schedule_time": "2026-12-18T09:30",
-        "estimated_time": "2026-12-18T09:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "",
-        "codeshares": []
-      },
-      {
         "flight_no": "BR215",
         "airline": "BR",
         "destination": "SIN",
@@ -12071,7 +12065,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C3",
         "codeshares": [
           "AI7059",
           "SQ5803"
@@ -12086,7 +12080,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B3",
         "codeshares": []
       },
       {
@@ -12098,7 +12092,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D3",
         "codeshares": [
           "JL5104"
         ]
@@ -12112,7 +12106,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D6",
         "codeshares": [
           "TK9411"
         ]
@@ -12126,7 +12120,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A4",
         "codeshares": []
       },
       {
@@ -12138,7 +12132,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B7",
         "codeshares": []
       },
       {
@@ -12150,7 +12144,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D15R",
         "codeshares": [
           "B77016",
           "CA5512",
@@ -12166,7 +12160,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D8",
         "codeshares": [
           "HX1823"
         ]
@@ -12180,7 +12174,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "C10",
         "codeshares": [
           "NZ4946",
           "TG6296",
@@ -12196,7 +12190,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D16",
         "codeshares": []
       },
       {
@@ -12208,7 +12202,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C9",
         "codeshares": [
           "NX3001"
         ]
@@ -12222,7 +12216,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A6",
         "codeshares": [
           "PG4910"
         ]
@@ -12236,7 +12230,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A1",
         "codeshares": [
           "CI9807"
         ]
@@ -12250,7 +12244,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " D1",
         "codeshares": []
       },
       {
@@ -12262,7 +12256,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D14R",
         "codeshares": [
           "NH5818",
           "NZ4910",
@@ -12279,7 +12273,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D9",
         "codeshares": []
       },
       {
@@ -12291,7 +12285,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D12",
         "codeshares": []
       },
       {
@@ -12303,7 +12297,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B8",
         "codeshares": []
       },
       {
@@ -12315,7 +12309,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D4",
         "codeshares": []
       },
       {
@@ -12339,7 +12333,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A9",
         "codeshares": []
       },
       {
@@ -12351,7 +12345,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B1",
         "codeshares": []
       },
       {
@@ -12363,13 +12357,24 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D10",
         "codeshares": [
           "AA8424",
           "CI9902",
-          "MH9796",
-          "MM626"
+          "MH9796"
         ]
+      },
+      {
+        "flight_no": "MM626",
+        "airline": "MM",
+        "destination": "NRT",
+        "schedule_time": "2026-12-18T10:40",
+        "estimated_time": "2026-12-18T10:40",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": " B5",
+        "codeshares": []
       },
       {
         "flight_no": "CX489",
@@ -12380,7 +12385,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B6",
         "codeshares": []
       },
       {
@@ -12392,7 +12397,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B2",
         "codeshares": []
       },
       {
@@ -12404,7 +12409,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D18",
         "codeshares": []
       },
       {
@@ -12416,7 +12421,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C1",
         "codeshares": []
       },
       {
@@ -12428,7 +12433,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C7",
         "codeshares": [
           "AI7050"
         ]
@@ -12454,7 +12459,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A8",
         "codeshares": []
       },
       {
@@ -12466,7 +12471,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D7",
         "codeshares": []
       },
       {
@@ -12478,7 +12483,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D3",
         "codeshares": [
           "AE5101"
         ]
@@ -12492,7 +12497,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A3",
         "codeshares": []
       },
       {
@@ -12504,7 +12509,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B4",
         "codeshares": []
       },
       {
@@ -12516,7 +12521,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C5",
         "codeshares": [
           "AV4505",
           "CM8006",
@@ -12544,7 +12549,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D2",
         "codeshares": [
           "AE5109"
         ]
@@ -12558,7 +12563,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C6",
         "codeshares": [
           "TG6256"
         ]
@@ -12572,7 +12577,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B7",
         "codeshares": []
       },
       {
@@ -12584,7 +12589,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A2",
         "codeshares": []
       },
       {
@@ -12596,7 +12601,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D11",
         "codeshares": []
       },
       {
@@ -12608,7 +12613,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A5",
         "codeshares": [
           "EY5183"
         ]
@@ -12622,7 +12627,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A1",
         "codeshares": []
       },
       {
@@ -12634,7 +12639,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "C10",
         "codeshares": [
           "BR2897"
         ]
@@ -12648,7 +12653,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A4",
         "codeshares": [
           "EY5185"
         ]
@@ -12662,7 +12667,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B1",
         "codeshares": []
       },
       {
@@ -12674,7 +12679,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B8",
         "codeshares": []
       },
       {
@@ -12686,7 +12691,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A7",
         "codeshares": [
           "EY5169"
         ]
@@ -12700,7 +12705,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A9",
         "codeshares": []
       },
       {
@@ -12712,7 +12717,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B5",
         "codeshares": [
           "SQ8384"
         ]
@@ -12726,7 +12731,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B3",
         "codeshares": []
       },
       {
@@ -12750,11 +12755,23 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A6",
         "codeshares": [
           "DL7776",
           "KE2026"
         ]
+      },
+      {
+        "flight_no": "CX461",
+        "airline": "CX",
+        "destination": "HKG",
+        "schedule_time": "2026-12-18T12:25",
+        "estimated_time": "2026-12-18T12:25",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": " B6",
+        "codeshares": []
       },
       {
         "flight_no": "BR869",
@@ -12765,9 +12782,8 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C8",
         "codeshares": [
-          "CX461",
           "HX1825"
         ]
       },
@@ -12780,22 +12796,10 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C3",
         "codeshares": [
           "CZ3024"
         ]
-      },
-      {
-        "flight_no": "BR6021",
-        "airline": "BR",
-        "destination": "HAN",
-        "schedule_time": "2026-12-18T12:25",
-        "estimated_time": "2026-12-18T12:25",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "",
-        "codeshares": []
       },
       {
         "flight_no": "CA150",
@@ -12806,7 +12810,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D3",
         "codeshares": [
           "BR2772"
         ]
@@ -12820,7 +12824,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D6",
         "codeshares": [
           "JL5176",
           "QF8738"
@@ -12835,7 +12839,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C7",
         "codeshares": [
           "B77020",
           "CA5524",
@@ -12851,7 +12855,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A8",
         "codeshares": [
           "FX6127",
           "KE5760"
@@ -12866,7 +12870,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D2",
         "codeshares": []
       },
       {
@@ -12878,10 +12882,8 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
-        "codeshares": [
-          "GK14"
-        ]
+        "gate": " B4",
+        "codeshares": []
       },
       {
         "flight_no": "BR2732",
@@ -12892,11 +12894,23 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B2",
         "codeshares": [
           "HO1310",
           "MU3980"
         ]
+      },
+      {
+        "flight_no": "GK14",
+        "airline": "GK",
+        "destination": "NRT",
+        "schedule_time": "2026-12-18T12:50",
+        "estimated_time": "2026-12-18T12:50",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": " B9",
+        "codeshares": []
       },
       {
         "flight_no": "HU7988",
@@ -12907,7 +12921,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D10",
         "codeshares": []
       },
       {
@@ -12931,7 +12945,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D4",
         "codeshares": [
           "BR2762"
         ]
@@ -12945,7 +12959,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B7",
         "codeshares": []
       },
       {
@@ -12957,7 +12971,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "C10",
         "codeshares": []
       },
       {
@@ -12969,7 +12983,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D7",
         "codeshares": []
       },
       {
@@ -12981,7 +12995,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C5",
         "codeshares": [
           "NH5828",
           "NZ4912",
@@ -12998,7 +13012,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A1",
         "codeshares": []
       },
       {
@@ -13010,7 +13024,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A5",
         "codeshares": [
           "VN3583"
         ]
@@ -13024,7 +13038,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A2",
         "codeshares": []
       },
       {
@@ -13036,7 +13050,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C9",
         "codeshares": [
           "TG6324"
         ]
@@ -13050,7 +13064,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C1",
         "codeshares": [
           "CZ3088"
         ]
@@ -13064,7 +13078,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B1",
         "codeshares": []
       },
       {
@@ -13076,7 +13090,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A3",
         "codeshares": []
       },
       {
@@ -13088,19 +13102,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
-        "codeshares": []
-      },
-      {
-        "flight_no": "BR6035",
-        "airline": "BR",
-        "destination": "PEN",
-        "schedule_time": "2026-12-18T13:45",
-        "estimated_time": "2026-12-18T13:45",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "",
+        "gate": " B8",
         "codeshares": []
       },
       {
@@ -13112,7 +13114,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A9",
         "codeshares": [
           "PG4902"
         ]
@@ -13126,7 +13128,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B5",
         "codeshares": [
           "BR2221",
           "TK8375"
@@ -13141,7 +13143,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B3",
         "codeshares": []
       },
       {
@@ -13153,7 +13155,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B6",
         "codeshares": []
       },
       {
@@ -13165,7 +13167,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D14R",
         "codeshares": []
       },
       {
@@ -13189,7 +13191,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D5",
         "codeshares": [
           "CZ7971"
         ]
@@ -13203,7 +13205,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D3",
         "codeshares": [
           "MU2042"
         ]
@@ -13217,7 +13219,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A7",
         "codeshares": [
           "AF4163"
         ]
@@ -13231,7 +13233,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D6",
         "codeshares": [
           "BR2201"
         ]
@@ -13245,7 +13247,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D11",
         "codeshares": [
           "JL5174",
           "KL4971"
@@ -13260,7 +13262,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D8",
         "codeshares": [
           "JL5106"
         ]
@@ -13274,7 +13276,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C6",
         "codeshares": [
           "CA5526"
         ]
@@ -13288,12 +13290,24 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D13",
         "codeshares": [
           "JL5048",
-          "QF8740",
-          "SQ8522",
-          "TR874"
+          "QF8740"
+        ]
+      },
+      {
+        "flight_no": "TR874",
+        "airline": "TR",
+        "destination": "NRT",
+        "schedule_time": "2026-12-18T14:25",
+        "estimated_time": "2026-12-18T14:25",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": " B4",
+        "codeshares": [
+          "SQ8522"
         ]
       },
       {
@@ -13305,7 +13319,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A6",
         "codeshares": []
       },
       {
@@ -13317,7 +13331,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D1",
         "codeshares": [
           "JL5172"
         ]
@@ -13331,7 +13345,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " D2",
         "codeshares": [
           "VN3591"
         ]
@@ -13345,7 +13359,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D10",
         "codeshares": []
       },
       {
@@ -13357,7 +13371,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D16",
         "codeshares": [
           "NZ4940"
         ]
@@ -13371,7 +13385,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C8",
         "codeshares": []
       },
       {
@@ -13383,7 +13397,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A3",
         "codeshares": []
       },
       {
@@ -13395,7 +13409,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B2",
         "codeshares": [
           "BR2903"
         ]
@@ -13409,7 +13423,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D18",
         "codeshares": []
       },
       {
@@ -13433,7 +13447,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": []
       },
       {
@@ -13445,7 +13459,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A8",
         "codeshares": [
           "EY5167"
         ]
@@ -13471,7 +13485,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A4",
         "codeshares": [
           "PR3193"
         ]
@@ -13485,7 +13499,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C3",
         "codeshares": [
           "TK9474"
         ]
@@ -13499,7 +13513,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B1",
         "codeshares": []
       },
       {
@@ -13523,7 +13537,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A1",
         "codeshares": [
           "CI9504"
         ]
@@ -13537,7 +13551,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D4",
         "codeshares": [
           "MU5008"
         ]
@@ -13551,7 +13565,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B9",
         "codeshares": []
       },
       {
@@ -13563,7 +13577,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D7",
         "codeshares": [
           "B77010",
           "BR2782"
@@ -13578,7 +13592,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": []
       },
       {
@@ -13590,7 +13604,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B5",
         "codeshares": [
           "CI9425"
         ]
@@ -13616,7 +13630,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C4",
         "codeshares": [
           "B77026",
           "NZ4922",
@@ -13633,7 +13647,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D12",
         "codeshares": [
           "LO5342",
           "NH5806",
@@ -13651,7 +13665,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B3",
         "codeshares": []
       },
       {
@@ -13663,7 +13677,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " A9",
         "codeshares": []
       },
       {
@@ -13687,7 +13701,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D9",
         "codeshares": [
           "CZ7977"
         ]
@@ -13701,7 +13715,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C5",
         "codeshares": []
       },
       {
@@ -13713,7 +13727,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " B7",
         "codeshares": [
           "CZ3098"
         ]
@@ -13727,22 +13741,10 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B8",
         "codeshares": [
           "EY5181"
         ]
-      },
-      {
-        "flight_no": "CI6651",
-        "airline": "CI",
-        "destination": "BKK",
-        "schedule_time": "2026-12-18T15:30",
-        "estimated_time": "2026-12-18T15:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "",
-        "codeshares": []
       },
       {
         "flight_no": "CI162",
@@ -13753,7 +13755,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A5",
         "codeshares": [
           "DL7719",
           "KE5694"
@@ -13768,7 +13770,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " D3",
         "codeshares": [
           "KE5698",
           "KL4974",
@@ -13784,7 +13786,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A2",
         "codeshares": []
       },
       {
@@ -13796,7 +13798,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D5R",
         "codeshares": []
       },
       {
@@ -13808,7 +13810,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B6",
         "codeshares": []
       },
       {
@@ -13820,7 +13822,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C7",
         "codeshares": [
           "CA5516"
         ]
@@ -13834,7 +13836,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A3",
         "codeshares": []
       },
       {
@@ -13846,7 +13848,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D13",
         "codeshares": [
           "JL5040"
         ]
@@ -13860,13 +13862,25 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " A8",
         "codeshares": [
           "BI3503",
-          "BR102",
           "JL5128",
           "KL4988",
-          "MH5595",
+          "MH5595"
+        ]
+      },
+      {
+        "flight_no": "BR102",
+        "airline": "BR",
+        "destination": "FUK",
+        "schedule_time": "2026-12-18T16:25",
+        "estimated_time": "2026-12-18T16:25",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "2",
+        "gate": "C10",
+        "codeshares": [
           "NZ4902",
           "TG6282",
           "TK9452"
@@ -13881,7 +13895,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C9",
         "codeshares": [
           "CA5528"
         ]
@@ -13895,7 +13909,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C3",
         "codeshares": [
           "ZH3402"
         ]
@@ -13909,7 +13923,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D5",
         "codeshares": []
       },
       {
@@ -13921,7 +13935,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C8",
         "codeshares": [
           "B77018",
           "CA5522",
@@ -13937,7 +13951,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C1",
         "codeshares": [
           "NX3005"
         ]
@@ -13951,7 +13965,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C4",
         "codeshares": [
           "BR2899"
         ]
@@ -13965,7 +13979,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D1",
         "codeshares": [
           "CZ7975",
           "MU8903"
@@ -13980,7 +13994,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C6",
         "codeshares": [
           "HX1831"
         ]
@@ -13994,7 +14008,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B4",
         "codeshares": [
           "SQ8647"
         ]
@@ -14008,7 +14022,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D18",
         "codeshares": [
           "BI3501",
           "JL5136",
@@ -14025,7 +14039,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D4",
         "codeshares": [
           "SC4086"
         ]
@@ -14039,7 +14053,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D16",
         "codeshares": [
           "NH5810",
           "NZ4904",
@@ -14056,19 +14070,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
-        "codeshares": []
-      },
-      {
-        "flight_no": "5Y8992",
-        "airline": "5Y",
-        "destination": "ICN",
-        "schedule_time": "2026-12-18T16:50",
-        "estimated_time": "2026-12-18T16:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "",
+        "gate": " B2",
         "codeshares": []
       },
       {
@@ -14080,7 +14082,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " A9",
         "codeshares": []
       },
       {
@@ -14092,7 +14094,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B5",
         "codeshares": []
       },
       {
@@ -14104,7 +14106,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A7",
         "codeshares": []
       },
       {
@@ -14116,7 +14118,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D9",
         "codeshares": [
           "MU2010"
         ]
@@ -14130,7 +14132,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D2",
         "codeshares": [
           "JL5114",
           "KL4998",
@@ -14146,7 +14148,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B6",
         "codeshares": []
       },
       {
@@ -14158,7 +14160,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D8",
         "codeshares": [
           "AF8414"
         ]
@@ -14172,7 +14174,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D10",
         "codeshares": [
           "MU5002"
         ]
@@ -14186,7 +14188,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A6",
         "codeshares": []
       },
       {
@@ -14198,7 +14200,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A1",
         "codeshares": []
       },
       {
@@ -14210,7 +14212,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A2",
         "codeshares": [
           "KE2086"
         ]
@@ -14224,7 +14226,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D12",
         "codeshares": [
           "CZ7985"
         ]
@@ -14238,7 +14240,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D7",
         "codeshares": [
           "BR2203"
         ]
@@ -14252,7 +14254,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " B9",
         "codeshares": [
           "ZH9074"
         ]
@@ -14266,7 +14268,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C4",
         "codeshares": []
       },
       {
@@ -14278,19 +14280,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
-        "codeshares": []
-      },
-      {
-        "flight_no": "MH6077",
-        "airline": "MH",
-        "destination": "KUL",
-        "schedule_time": "2026-12-18T17:50",
-        "estimated_time": "2026-12-18T17:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "",
+        "gate": " A3",
         "codeshares": []
       },
       {
@@ -14302,7 +14292,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " B8",
         "codeshares": [
           "CZ3016"
         ]
@@ -14316,7 +14306,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D3",
         "codeshares": []
       },
       {
@@ -14328,7 +14318,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D17",
         "codeshares": [
           "HX1833"
         ]
@@ -14342,7 +14332,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B4",
         "codeshares": [
           "SQ8528"
         ]
@@ -14356,7 +14346,19 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B2",
+        "codeshares": []
+      },
+      {
+        "flight_no": "MM930",
+        "airline": "MM",
+        "destination": "OKA",
+        "schedule_time": "2026-12-18T18:20",
+        "estimated_time": "2026-12-18T18:20",
+        "actual_time": "",
+        "status": "準時ON TIME",
+        "terminal": "1",
+        "gate": " A9",
         "codeshares": []
       },
       {
@@ -14368,10 +14370,8 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
-        "codeshares": [
-          "MM930"
-        ]
+        "gate": " B3",
+        "codeshares": []
       },
       {
         "flight_no": "JX7301",
@@ -14382,7 +14382,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D5",
         "codeshares": [
           "EY899"
         ]
@@ -14396,7 +14396,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B6",
         "codeshares": []
       },
       {
@@ -14408,7 +14408,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D8",
         "codeshares": [
           "HO3506",
           "MU5006"
@@ -14423,7 +14423,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B5",
         "codeshares": [
           "BR2217",
           "LH9729"
@@ -14438,7 +14438,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A2",
         "codeshares": []
       },
       {
@@ -14450,7 +14450,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A1",
         "codeshares": []
       },
       {
@@ -14462,7 +14462,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A5",
         "codeshares": []
       },
       {
@@ -14474,7 +14474,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B1",
         "codeshares": []
       },
       {
@@ -14486,7 +14486,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D15R",
         "codeshares": [
           "HX1835"
         ]
@@ -14500,7 +14500,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": []
       },
       {
@@ -14512,7 +14512,7 @@
         "actual_time": "",
         "status": "時間更改SCHEDULE CHANGE",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": []
       },
       {
@@ -14524,7 +14524,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A3",
         "codeshares": []
       },
       {
@@ -14536,7 +14536,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " B9",
         "codeshares": [
           "CZ3096"
         ]
@@ -14550,7 +14550,7 @@
         "actual_time": "",
         "status": "時間更改SCHEDULE CHANGE",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": []
       },
       {
@@ -14562,7 +14562,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A8",
         "codeshares": []
       },
       {
@@ -14574,7 +14574,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C1",
         "codeshares": [
           "AV4511",
           "CM8017",
@@ -14590,7 +14590,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C7",
         "codeshares": [
           "AC6548",
           "AV4521",
@@ -14606,7 +14606,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "C10",
         "codeshares": [
           "BR2895"
         ]
@@ -14620,7 +14620,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A7",
         "codeshares": [
           "DL7778",
           "KE2030"
@@ -14635,7 +14635,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D7",
         "codeshares": [
           "B77001"
         ]
@@ -14663,7 +14663,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C6",
         "codeshares": [
           "AV4517",
           "TG6284"
@@ -14678,7 +14678,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C3",
         "codeshares": [
           "TK9469"
         ]
@@ -14692,7 +14692,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B4",
         "codeshares": []
       },
       {
@@ -14704,7 +14704,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B8",
         "codeshares": []
       },
       {
@@ -14716,7 +14716,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C5",
         "codeshares": [
           "AV4503",
           "CM8008",
@@ -14732,7 +14732,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D3",
         "codeshares": []
       },
       {
@@ -14744,7 +14744,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C4",
         "codeshares": [
           "AV4515",
           "TG6326"
@@ -14759,7 +14759,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C8",
         "codeshares": [
           "AV4509",
           "CM8011",
@@ -14775,7 +14775,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B3",
         "codeshares": []
       },
       {
@@ -14787,7 +14787,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " D1",
         "codeshares": []
       },
       {
@@ -14799,7 +14799,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C9",
         "codeshares": [
           "AV4519",
           "CM8018",
@@ -14815,7 +14815,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": []
       },
       {
@@ -14827,7 +14827,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B2",
         "codeshares": [
           "BR2905"
         ]
@@ -14841,7 +14841,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B6",
         "codeshares": []
       },
       {
@@ -14853,7 +14853,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " B7",
         "codeshares": []
       },
       {
@@ -14865,7 +14865,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D12",
         "codeshares": [
           "AA8364"
         ]
@@ -14879,7 +14879,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D11",
         "codeshares": [
           "AA8370",
           "AS7210"
@@ -14894,7 +14894,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D14R",
         "codeshares": [
           "AI7063",
           "TG6307",
@@ -14902,9 +14902,9 @@
         ]
       },
       {
-        "flight_no": "FX5196",
+        "flight_no": "FX14",
         "airline": "FX",
-        "destination": "CRK",
+        "destination": "KIX",
         "schedule_time": "2026-12-18T20:45",
         "estimated_time": "2026-12-18T20:45",
         "actual_time": "",
@@ -14914,9 +14914,9 @@
         "codeshares": []
       },
       {
-        "flight_no": "FX14",
+        "flight_no": "FX5196",
         "airline": "FX",
-        "destination": "KIX",
+        "destination": "CRK",
         "schedule_time": "2026-12-18T20:45",
         "estimated_time": "2026-12-18T20:45",
         "actual_time": "",
@@ -14934,7 +14934,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B5",
         "codeshares": []
       },
       {
@@ -14958,21 +14958,19 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
-        "codeshares": [
-          "UO117"
-        ]
+        "gate": " B4",
+        "codeshares": []
       },
       {
-        "flight_no": "BR677",
-        "airline": "BR",
-        "destination": "CKG",
+        "flight_no": "UO117",
+        "airline": "UO",
+        "destination": "HKG",
         "schedule_time": "2026-12-18T21:15",
         "estimated_time": "2026-12-18T21:15",
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "",
+        "gate": " A1",
         "codeshares": []
       },
       {
@@ -14984,7 +14982,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C1",
         "codeshares": [
           "AV4513",
           "TG6264"
@@ -14999,7 +14997,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A2",
         "codeshares": []
       },
       {
@@ -15035,7 +15033,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B3",
         "codeshares": [
           "BR2907"
         ]
@@ -15061,7 +15059,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D9",
         "codeshares": []
       },
       {
@@ -15073,7 +15071,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C5",
         "codeshares": [
           "BR2891"
         ]
@@ -15087,7 +15085,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B8",
         "codeshares": [
           "CI9801"
         ]
@@ -15101,7 +15099,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D4",
         "codeshares": [
           "TK25"
         ]
@@ -15115,7 +15113,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D2",
         "codeshares": []
       },
       {
@@ -15127,7 +15125,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B2",
         "codeshares": []
       },
       {
@@ -15139,7 +15137,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A1",
         "codeshares": [
           "PG4906"
         ]
@@ -15157,9 +15155,9 @@
         "codeshares": []
       },
       {
-        "flight_no": "CV9365",
-        "airline": "CV",
-        "destination": "GYD",
+        "flight_no": "JL6718",
+        "airline": "JL",
+        "destination": "NGO",
         "schedule_time": "2026-12-18T22:30",
         "estimated_time": "2026-12-18T22:30",
         "actual_time": "",
@@ -15169,9 +15167,9 @@
         "codeshares": []
       },
       {
-        "flight_no": "JL6718",
-        "airline": "JL",
-        "destination": "NGO",
+        "flight_no": "CV9365",
+        "airline": "CV",
+        "destination": "GYD",
         "schedule_time": "2026-12-18T22:30",
         "estimated_time": "2026-12-18T22:30",
         "actual_time": "",
@@ -15189,7 +15187,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D6",
         "codeshares": []
       },
       {
@@ -15213,7 +15211,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C5",
         "codeshares": []
       },
       {
@@ -15229,18 +15227,6 @@
         "codeshares": []
       },
       {
-        "flight_no": "CI5897",
-        "airline": "CI",
-        "destination": "PVG",
-        "schedule_time": "2026-12-18T23:10",
-        "estimated_time": "2026-12-18T23:05",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "",
-        "codeshares": []
-      },
-      {
         "flight_no": "CI73",
         "airline": "CI",
         "destination": "AMS",
@@ -15249,7 +15235,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A5",
         "codeshares": [
           "KL210",
           "UX3000"
@@ -15276,7 +15262,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D9",
         "codeshares": []
       },
       {
@@ -15288,7 +15274,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A9",
         "codeshares": []
       },
       {
@@ -15300,7 +15286,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C6",
         "codeshares": []
       },
       {
@@ -15312,7 +15298,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " B4",
         "codeshares": [
           "SQ8385"
         ]
@@ -15338,7 +15324,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C1",
         "codeshares": [
           "AV4507",
           "CM8013",
@@ -15354,19 +15340,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
-        "codeshares": []
-      },
-      {
-        "flight_no": "CI5997",
-        "airline": "CI",
-        "destination": "CKG",
-        "schedule_time": "2026-12-18T23:30",
-        "estimated_time": "2026-12-18T23:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
-        "terminal": "1",
-        "gate": "",
+        "gate": " C4",
         "codeshares": []
       },
       {
@@ -15378,7 +15352,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D5",
         "codeshares": [
           "VN3004"
         ]
@@ -15392,7 +15366,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C3",
         "codeshares": [
           "LO5364"
         ]
@@ -15418,7 +15392,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C9",
         "codeshares": [
           "TG6262"
         ]
@@ -15432,7 +15406,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "D12",
         "codeshares": [
           "AA8362",
           "AS7214"
@@ -15447,7 +15421,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D1",
         "codeshares": [
           "DL7725"
         ]
@@ -15461,7 +15435,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D2",
         "codeshares": [
           "DL7721",
           "VN3002"
@@ -15476,7 +15450,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D4",
         "codeshares": [
           "KL4991",
           "QF8730"
@@ -15491,7 +15465,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D8",
         "codeshares": [
           "QF8726"
         ]
@@ -15505,7 +15479,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C7",
         "codeshares": [
           "AC6546",
           "TG6274"
@@ -15520,7 +15494,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " C8",
         "codeshares": [
           "AV4501",
           "CM8010",
@@ -15536,7 +15510,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": " A1",
         "codeshares": []
       }
     ],
@@ -16938,14 +16912,6 @@
           "arrival_time": "",
           "days": [],
           "codeshares": []
-        },
-        {
-          "flight_no": "MH6077",
-          "airline": "MH",
-          "departure_time": "2026-12-18T17:50",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
         }
       ],
       "MNL": [
@@ -17451,14 +17417,6 @@
           "flight_no": "CI5266",
           "airline": "CI",
           "departure_time": "2026-12-18T07:35",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
-          "flight_no": "BR696",
-          "airline": "BR",
-          "departure_time": "2026-12-18T09:30",
           "arrival_time": "",
           "days": [],
           "codeshares": []
@@ -18112,6 +18070,14 @@
           "codeshares": []
         },
         {
+          "flight_no": "MM626",
+          "airline": "MM",
+          "departure_time": "2026-12-18T10:40",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
           "flight_no": "SL394",
           "airline": "SL",
           "departure_time": "2026-12-18T12:10",
@@ -18136,6 +18102,14 @@
           "codeshares": []
         },
         {
+          "flight_no": "GK14",
+          "airline": "GK",
+          "departure_time": "2026-12-18T12:50",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
           "flight_no": "IT202",
           "airline": "IT",
           "departure_time": "2026-12-18T13:30",
@@ -18154,6 +18128,14 @@
         {
           "flight_no": "CI108",
           "airline": "CI",
+          "departure_time": "2026-12-18T14:25",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "TR874",
+          "airline": "TR",
           "departure_time": "2026-12-18T14:25",
           "arrival_time": "",
           "days": [],
@@ -18993,6 +18975,14 @@
           "flight_no": "LJ578",
           "airline": "LJ",
           "departure_time": "2026-12-18T02:40",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "7C6164",
+          "airline": "7C",
+          "departure_time": "2026-12-18T02:50",
           "arrival_time": "",
           "days": [],
           "codeshares": []
@@ -20076,6 +20066,14 @@
           "codeshares": []
         },
         {
+          "flight_no": "CX407",
+          "airline": "CX",
+          "departure_time": "2026-12-18T08:00",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
           "flight_no": "BR851",
           "airline": "BR",
           "departure_time": "2026-12-18T08:10",
@@ -20127,6 +20125,14 @@
           "flight_no": "HX253",
           "airline": "HX",
           "departure_time": "2026-12-18T11:45",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "CX461",
+          "airline": "CX",
+          "departure_time": "2026-12-18T12:25",
           "arrival_time": "",
           "days": [],
           "codeshares": []
@@ -20310,6 +20316,14 @@
         {
           "flight_no": "CX479",
           "airline": "CX",
+          "departure_time": "2026-12-18T21:15",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "UO117",
+          "airline": "UO",
           "departure_time": "2026-12-18T21:15",
           "arrival_time": "",
           "days": [],
@@ -20558,14 +20572,6 @@
           "codeshares": []
         },
         {
-          "flight_no": "CA1092",
-          "airline": "CA",
-          "departure_time": "2026-12-18T03:30",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
           "flight_no": "CI501",
           "airline": "CI",
           "departure_time": "2026-12-18T08:50",
@@ -20657,14 +20663,6 @@
           "flight_no": "CI8501",
           "airline": "CI",
           "departure_time": "2026-12-18T19:10",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
-          "flight_no": "CI5897",
-          "airline": "CI",
-          "departure_time": "2026-12-18T23:10",
           "arrival_time": "",
           "days": [],
           "codeshares": []
@@ -21066,14 +21064,6 @@
           "codeshares": []
         },
         {
-          "flight_no": "CI6651",
-          "airline": "CI",
-          "departure_time": "2026-12-18T15:30",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
           "flight_no": "TG635",
           "airline": "TG",
           "departure_time": "2026-12-18T18:50",
@@ -21143,22 +21133,6 @@
           "flight_no": "CA410",
           "airline": "CA",
           "departure_time": "2026-12-18T19:25",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
-          "flight_no": "BR677",
-          "airline": "BR",
-          "departure_time": "2026-12-18T21:15",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
-          "flight_no": "CI5997",
-          "airline": "CI",
-          "departure_time": "2026-12-18T23:30",
           "arrival_time": "",
           "days": [],
           "codeshares": []
@@ -21954,6 +21928,14 @@
           "codeshares": []
         },
         {
+          "flight_no": "MM930",
+          "airline": "MM",
+          "departure_time": "2026-12-18T18:20",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
           "flight_no": "IT232",
           "airline": "IT",
           "departure_time": "2026-12-18T18:20",
@@ -22210,6 +22192,14 @@
         {
           "flight_no": "CI116",
           "airline": "CI",
+          "departure_time": "2026-12-18T16:25",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "BR102",
+          "airline": "BR",
           "departure_time": "2026-12-18T16:25",
           "arrival_time": "",
           "days": [],
@@ -22535,14 +22525,6 @@
           "flight_no": "CI162",
           "airline": "CI",
           "departure_time": "2026-12-18T15:40",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
-          "flight_no": "5Y8992",
-          "airline": "5Y",
-          "departure_time": "2026-12-18T16:50",
           "arrival_time": "",
           "days": [],
           "codeshares": []
@@ -22940,6 +22922,14 @@
           "codeshares": []
         },
         {
+          "flight_no": "JX711",
+          "airline": "JX",
+          "departure_time": "2026-12-18T07:40",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
           "flight_no": "VN571",
           "airline": "VN",
           "departure_time": "2026-12-18T07:45",
@@ -23161,14 +23151,6 @@
           "flight_no": "JX715",
           "airline": "JX",
           "departure_time": "2026-12-18T11:40",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
-          "flight_no": "BR6021",
-          "airline": "BR",
-          "departure_time": "2026-12-18T12:25",
           "arrival_time": "",
           "days": [],
           "codeshares": []
@@ -23553,14 +23535,6 @@
           "flight_no": "CI731",
           "airline": "CI",
           "departure_time": "2026-12-18T09:30",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
-          "flight_no": "BR6035",
-          "airline": "BR",
-          "departure_time": "2026-12-18T13:45",
           "arrival_time": "",
           "days": [],
           "codeshares": []
@@ -25321,14 +25295,6 @@
           "flight_no": "CV9004",
           "airline": "CV",
           "departure_time": "2026-12-17T20:10",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
-          "flight_no": "CV9004",
-          "airline": "CV",
-          "departure_time": "2026-12-18T06:50",
           "arrival_time": "",
           "days": [],
           "codeshares": []
