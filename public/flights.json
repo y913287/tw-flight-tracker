@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 21:53:40",
+  "updated_at": "2026-12-23 22:45:33",
   "live": {
     "KHH": [
       {
@@ -10820,9 +10820,9 @@
         "airline": "BR",
         "destination": "CKG",
         "schedule_time": "2026-12-23T21:25",
-        "estimated_time": "2026-12-23T22:10",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-23T22:08",
+        "actual_time": "2026-12-23T22:08",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": "",
         "codeshares": []
@@ -10900,9 +10900,9 @@
         "airline": "JX",
         "destination": "PRG",
         "schedule_time": "2026-12-23T22:20",
-        "estimated_time": "2026-12-23T22:20",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-23T22:23",
+        "actual_time": "2026-12-23T22:23",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " A8",
         "codeshares": []
@@ -10912,9 +10912,9 @@
         "airline": "CX",
         "destination": "HKG",
         "schedule_time": "2026-12-23T22:25",
-        "estimated_time": "2026-12-23T22:25",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-23T22:26",
+        "actual_time": "2026-12-23T22:26",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " B2",
         "codeshares": [
@@ -10926,9 +10926,9 @@
         "airline": "CI",
         "destination": "BKK",
         "schedule_time": "2026-12-23T22:30",
-        "estimated_time": "2026-12-23T22:30",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-23T22:37",
+        "actual_time": "2026-12-23T22:37",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " A2",
         "codeshares": [
@@ -11230,7 +11230,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D2",
         "codeshares": [
           "AA8366",
           "AS7218"
@@ -11307,7 +11307,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": " D6",
         "codeshares": [
           "AF5135",
           "KL808"
@@ -12015,7 +12015,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": [
           "VN3589"
         ]
@@ -12043,7 +12043,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
-        "gate": "   ",
+        "gate": "B1R",
         "codeshares": [
           "KE5696",
           "KL4994"
@@ -12127,6 +12127,18 @@
         "estimated_time": "2026-12-24T09:40",
         "actual_time": "",
         "status": "時間更改SCHEDULE CHANGE",
+        "terminal": "1",
+        "gate": "",
+        "codeshares": []
+      },
+      {
+        "flight_no": "BR672",
+        "airline": "BR",
+        "destination": "PVG",
+        "schedule_time": "2026-12-24T07:30",
+        "estimated_time": "2026-12-24T07:20",
+        "actual_time": "",
+        "status": "準時ON TIME",
         "terminal": "1",
         "gate": "",
         "codeshares": []
@@ -12512,7 +12524,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": "   ",
+        "gate": "C5R",
         "codeshares": [
           "JL5132"
         ]
@@ -22259,6 +22271,14 @@
           "flight_no": "CK262",
           "airline": "CK",
           "departure_time": "2026-12-24T03:05",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "BR672",
+          "airline": "BR",
+          "departure_time": "2026-12-24T07:30",
           "arrival_time": "",
           "days": [],
           "codeshares": []
