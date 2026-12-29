@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 00:43:14",
+  "updated_at": "2026-12-30 01:39:29",
   "live": {
     "KHH": [
       {
@@ -17,18 +17,6 @@
         ]
       },
       {
-        "flight_no": "IT284",
-        "airline": "IT",
-        "destination": "KIX",
-        "schedule_time": "2026-12-30T06:55",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": "30",
-        "codeshares": []
-      },
-      {
         "flight_no": "CX449",
         "airline": "CX",
         "destination": "HKG",
@@ -38,6 +26,18 @@
         "status": "準時",
         "terminal": "",
         "gate": "22",
+        "codeshares": []
+      },
+      {
+        "flight_no": "IT284",
+        "airline": "IT",
+        "destination": "KIX",
+        "schedule_time": "2026-12-30T06:55",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "準時",
+        "terminal": "",
+        "gate": "30",
         "codeshares": []
       },
       {
@@ -155,6 +155,18 @@
         ]
       },
       {
+        "flight_no": "IT280",
+        "airline": "IT",
+        "destination": "NRT",
+        "schedule_time": "2026-12-30T08:00",
+        "estimated_time": "",
+        "actual_time": "",
+        "status": "準時",
+        "terminal": "",
+        "gate": "21",
+        "codeshares": []
+      },
+      {
         "flight_no": "CI102",
         "airline": "CI",
         "destination": "NRT",
@@ -167,18 +179,6 @@
         "codeshares": [
           "JL5130"
         ]
-      },
-      {
-        "flight_no": "IT280",
-        "airline": "IT",
-        "destination": "NRT",
-        "schedule_time": "2026-12-30T08:00",
-        "estimated_time": "",
-        "actual_time": "",
-        "status": "準時",
-        "terminal": "",
-        "gate": "21",
-        "codeshares": []
       },
       {
         "flight_no": "SL392",
@@ -5352,9 +5352,9 @@
         "airline": "VJ",
         "destination": "SGN",
         "schedule_time": "2026-12-29T19:00",
-        "estimated_time": "2026-12-29T23:15",
-        "actual_time": "",
-        "status": "時間更改SCHEDULE CHANGE",
+        "estimated_time": "2026-12-30T00:45",
+        "actual_time": "2026-12-30T00:45",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": "B1R",
         "codeshares": []
@@ -6149,9 +6149,9 @@
         "airline": "CI",
         "destination": "SEA",
         "schedule_time": "2026-12-29T23:35",
-        "estimated_time": "2026-12-29T23:55",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-30T00:42",
+        "actual_time": "2026-12-30T00:42",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " D9",
         "codeshares": [
@@ -6163,9 +6163,9 @@
         "airline": "CI",
         "destination": "YVR",
         "schedule_time": "2026-12-29T23:35",
-        "estimated_time": "2026-12-29T23:55",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-30T00:43",
+        "actual_time": "2026-12-30T00:43",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " D4",
         "codeshares": [
@@ -6189,9 +6189,9 @@
         "airline": "BR",
         "destination": "SEA",
         "schedule_time": "2026-12-29T23:40",
-        "estimated_time": "2026-12-30T00:10",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-30T00:46",
+        "actual_time": "2026-12-30T00:46",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C7",
         "codeshares": [
@@ -6218,9 +6218,9 @@
         "airline": "CI",
         "destination": "SFO",
         "schedule_time": "2026-12-29T23:45",
-        "estimated_time": "2026-12-30T00:20",
-        "actual_time": "",
-        "status": "時間更改SCHEDULE CHANGE",
+        "estimated_time": "2026-12-30T01:03",
+        "actual_time": "2026-12-30T01:03",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " D1",
         "codeshares": [
@@ -6258,9 +6258,9 @@
         "airline": "CI",
         "destination": "LAX",
         "schedule_time": "2026-12-29T23:50",
-        "estimated_time": "2026-12-30T00:20",
-        "actual_time": "",
-        "status": "時間更改SCHEDULE CHANGE",
+        "estimated_time": "2026-12-30T01:06",
+        "actual_time": "2026-12-30T01:06",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " D5",
         "codeshares": [
@@ -6273,9 +6273,9 @@
         "airline": "CI",
         "destination": "SYD",
         "schedule_time": "2026-12-29T23:50",
-        "estimated_time": "2026-12-30T00:10",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-30T00:49",
+        "actual_time": "2026-12-30T00:49",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " A8",
         "codeshares": [
@@ -6408,9 +6408,9 @@
         "airline": "AK",
         "destination": "KUL",
         "schedule_time": "2026-12-30T00:30",
-        "estimated_time": "2026-12-30T00:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-30T01:26",
+        "actual_time": "2026-12-30T01:26",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " B9",
         "codeshares": []
@@ -6444,9 +6444,9 @@
         "airline": "Z2",
         "destination": "MNL",
         "schedule_time": "2026-12-30T01:25",
-        "estimated_time": "2026-12-30T01:25",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2026-12-30T01:31",
+        "actual_time": "2026-12-30T01:31",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " A6",
         "codeshares": []
@@ -7348,9 +7348,9 @@
         "airline": "CI",
         "destination": "KIX",
         "schedule_time": "2026-12-30T07:30",
-        "estimated_time": "2026-12-30T07:30",
+        "estimated_time": "2026-12-30T09:30",
         "actual_time": "",
-        "status": "準時ON TIME",
+        "status": "時間更改SCHEDULE CHANGE",
         "terminal": "1",
         "gate": "",
         "codeshares": []
@@ -9682,7 +9682,7 @@
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "2",
-        "gate": " D7",
+        "gate": "D18",
         "codeshares": [
           "CZ7977"
         ]
@@ -16516,7 +16516,300 @@
         ]
       }
     ],
-    "TSA": []
+    "TSA": [
+      {
+        "flight_no": "BR192",
+        "airline": "BR",
+        "destination": "HND",
+        "schedule_time": "2026-12-30T07:15",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T07:15",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": [
+          "NH5826"
+        ]
+      },
+      {
+        "flight_no": "AE211",
+        "airline": "AE",
+        "destination": "FOC",
+        "schedule_time": "2026-12-30T07:35",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T07:35",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": [
+          "MF9029"
+        ]
+      },
+      {
+        "flight_no": "CI220",
+        "airline": "CI",
+        "destination": "HND",
+        "schedule_time": "2026-12-30T09:00",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T09:00",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": [
+          "JL5042"
+        ]
+      },
+      {
+        "flight_no": "JL96",
+        "airline": "JL",
+        "destination": "HND",
+        "schedule_time": "2026-12-30T09:10",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T09:10",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": [
+          "CI9220"
+        ]
+      },
+      {
+        "flight_no": "B7511",
+        "airline": "B7",
+        "destination": "XMN",
+        "schedule_time": "2026-12-30T10:15",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T10:15",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": []
+      },
+      {
+        "flight_no": "FM802",
+        "airline": "FM",
+        "destination": "PVG",
+        "schedule_time": "2026-12-30T12:20",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T12:20",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": []
+      },
+      {
+        "flight_no": "CI201",
+        "airline": "CI",
+        "destination": "SHA",
+        "schedule_time": "2026-12-30T12:30",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T12:30",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": [
+          "FM8201",
+          "MU8905"
+        ]
+      },
+      {
+        "flight_no": "AE217",
+        "airline": "AE",
+        "destination": "WUH",
+        "schedule_time": "2026-12-30T13:25",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T13:25",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": []
+      },
+      {
+        "flight_no": "NH852",
+        "airline": "NH",
+        "destination": "HND",
+        "schedule_time": "2026-12-30T13:30",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T13:30",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": [
+          "BR2176"
+        ]
+      },
+      {
+        "flight_no": "FM820",
+        "airline": "FM",
+        "destination": "PVG",
+        "schedule_time": "2026-12-30T13:55",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T13:55",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": []
+      },
+      {
+        "flight_no": "TW668",
+        "airline": "TW",
+        "destination": "GMP",
+        "schedule_time": "2026-12-30T14:05",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T14:05",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": []
+      },
+      {
+        "flight_no": "BR772",
+        "airline": "BR",
+        "destination": "SHA",
+        "schedule_time": "2026-12-30T14:40",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T14:40",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": [
+          "CA5514"
+        ]
+      },
+      {
+        "flight_no": "JL98",
+        "airline": "JL",
+        "destination": "HND",
+        "schedule_time": "2026-12-30T15:35",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T15:35",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": [
+          "CI9222"
+        ]
+      },
+      {
+        "flight_no": "BR156",
+        "airline": "BR",
+        "destination": "GMP",
+        "schedule_time": "2026-12-30T15:45",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T15:45",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": []
+      },
+      {
+        "flight_no": "BR190",
+        "airline": "BR",
+        "destination": "HND",
+        "schedule_time": "2026-12-30T16:30",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T16:30",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": [
+          "NH5824"
+        ]
+      },
+      {
+        "flight_no": "NH854",
+        "airline": "NH",
+        "destination": "HND",
+        "schedule_time": "2026-12-30T16:50",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T16:50",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": [
+          "BR2178"
+        ]
+      },
+      {
+        "flight_no": "CI8005",
+        "airline": "CI",
+        "destination": "SHA",
+        "schedule_time": "2026-12-30T17:15",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T17:15",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": [
+          "FM3002",
+          "MU5098"
+        ]
+      },
+      {
+        "flight_no": "CI222",
+        "airline": "CI",
+        "destination": "HND",
+        "schedule_time": "2026-12-30T18:25",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T18:25",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": [
+          "JL5044"
+        ]
+      },
+      {
+        "flight_no": "3U8392",
+        "airline": "3U",
+        "destination": "CTU",
+        "schedule_time": "2026-12-30T19:05",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T19:05",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": []
+      },
+      {
+        "flight_no": "3U8184",
+        "airline": "3U",
+        "destination": "CKG",
+        "schedule_time": "2026-12-30T19:20",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T19:20",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": []
+      },
+      {
+        "flight_no": "MF882",
+        "airline": "MF",
+        "destination": "XMN",
+        "schedule_time": "2026-12-30T19:45",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T19:45",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": []
+      },
+      {
+        "flight_no": "MF884",
+        "airline": "MF",
+        "destination": "FOC",
+        "schedule_time": "2026-12-30T20:45",
+        "estimated_time": "",
+        "actual_time": "2026-12-30T20:45",
+        "status": "準時",
+        "terminal": "",
+        "gate": "",
+        "codeshares": [
+          "AE5107"
+        ]
+      }
+    ]
   },
   "routes": {
     "KHH": {
@@ -16541,64 +16834,6 @@
           "flight_no": "TW672",
           "airline": "TW",
           "departure_time": "2026-12-30T17:00",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        }
-      ],
-      "KIX": [
-        {
-          "flight_no": "IT284",
-          "airline": "IT",
-          "departure_time": "2026-12-30T06:55",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
-          "flight_no": "CI166",
-          "airline": "CI",
-          "departure_time": "2026-12-30T07:00",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
-          "flight_no": "BR182",
-          "airline": "BR",
-          "departure_time": "2026-12-30T07:05",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
-          "flight_no": "AK170",
-          "airline": "AK",
-          "departure_time": "2026-12-30T09:00",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
-          "flight_no": "MM32",
-          "airline": "MM",
-          "departure_time": "2026-12-30T14:20",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
-          "flight_no": "BR148",
-          "airline": "BR",
-          "departure_time": "2026-12-30T15:25",
-          "arrival_time": "",
-          "days": [],
-          "codeshares": []
-        },
-        {
-          "flight_no": "CI176",
-          "airline": "CI",
-          "departure_time": "2026-12-30T15:25",
           "arrival_time": "",
           "days": [],
           "codeshares": []
@@ -16686,6 +16921,64 @@
           "codeshares": []
         }
       ],
+      "KIX": [
+        {
+          "flight_no": "IT284",
+          "airline": "IT",
+          "departure_time": "2026-12-30T06:55",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "CI166",
+          "airline": "CI",
+          "departure_time": "2026-12-30T07:00",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "BR182",
+          "airline": "BR",
+          "departure_time": "2026-12-30T07:05",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "AK170",
+          "airline": "AK",
+          "departure_time": "2026-12-30T09:00",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "MM32",
+          "airline": "MM",
+          "departure_time": "2026-12-30T14:20",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "BR148",
+          "airline": "BR",
+          "departure_time": "2026-12-30T15:25",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "CI176",
+          "airline": "CI",
+          "departure_time": "2026-12-30T15:25",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        }
+      ],
       "NRT": [
         {
           "flight_no": "BR108",
@@ -16696,16 +16989,16 @@
           "codeshares": []
         },
         {
-          "flight_no": "CI102",
-          "airline": "CI",
+          "flight_no": "IT280",
+          "airline": "IT",
           "departure_time": "2026-12-30T08:00",
           "arrival_time": "",
           "days": [],
           "codeshares": []
         },
         {
-          "flight_no": "IT280",
-          "airline": "IT",
+          "flight_no": "CI102",
+          "airline": "CI",
           "departure_time": "2026-12-30T08:00",
           "arrival_time": "",
           "days": [],
@@ -26794,6 +27087,201 @@
         }
       ]
     },
-    "TSA": {}
+    "TSA": {
+      "HND": [
+        {
+          "flight_no": "BR192",
+          "airline": "BR",
+          "departure_time": "2026-12-30T07:15",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "CI220",
+          "airline": "CI",
+          "departure_time": "2026-12-30T09:00",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "JL96",
+          "airline": "JL",
+          "departure_time": "2026-12-30T09:10",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "NH852",
+          "airline": "NH",
+          "departure_time": "2026-12-30T13:30",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "JL98",
+          "airline": "JL",
+          "departure_time": "2026-12-30T15:35",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "BR190",
+          "airline": "BR",
+          "departure_time": "2026-12-30T16:30",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "NH854",
+          "airline": "NH",
+          "departure_time": "2026-12-30T16:50",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "CI222",
+          "airline": "CI",
+          "departure_time": "2026-12-30T18:25",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        }
+      ],
+      "FOC": [
+        {
+          "flight_no": "AE211",
+          "airline": "AE",
+          "departure_time": "2026-12-30T07:35",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "MF884",
+          "airline": "MF",
+          "departure_time": "2026-12-30T20:45",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        }
+      ],
+      "XMN": [
+        {
+          "flight_no": "B7511",
+          "airline": "B7",
+          "departure_time": "2026-12-30T10:15",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "MF882",
+          "airline": "MF",
+          "departure_time": "2026-12-30T19:45",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        }
+      ],
+      "PVG": [
+        {
+          "flight_no": "FM802",
+          "airline": "FM",
+          "departure_time": "2026-12-30T12:20",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "FM820",
+          "airline": "FM",
+          "departure_time": "2026-12-30T13:55",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        }
+      ],
+      "SHA": [
+        {
+          "flight_no": "CI201",
+          "airline": "CI",
+          "departure_time": "2026-12-30T12:30",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "BR772",
+          "airline": "BR",
+          "departure_time": "2026-12-30T14:40",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "CI8005",
+          "airline": "CI",
+          "departure_time": "2026-12-30T17:15",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        }
+      ],
+      "WUH": [
+        {
+          "flight_no": "AE217",
+          "airline": "AE",
+          "departure_time": "2026-12-30T13:25",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        }
+      ],
+      "GMP": [
+        {
+          "flight_no": "TW668",
+          "airline": "TW",
+          "departure_time": "2026-12-30T14:05",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        },
+        {
+          "flight_no": "BR156",
+          "airline": "BR",
+          "departure_time": "2026-12-30T15:45",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        }
+      ],
+      "CTU": [
+        {
+          "flight_no": "3U8392",
+          "airline": "3U",
+          "departure_time": "2026-12-30T19:05",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        }
+      ],
+      "CKG": [
+        {
+          "flight_no": "3U8184",
+          "airline": "3U",
+          "departure_time": "2026-12-30T19:20",
+          "arrival_time": "",
+          "days": [],
+          "codeshares": []
+        }
+      ]
+    }
   }
 }
