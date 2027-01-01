@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 05:29:26",
+  "updated_at": "2027-01-02 06:29:52",
   "live": {
     "KHH": [
       {
@@ -854,7 +854,7 @@
         "schedule_time": "2027-01-02T07:00",
         "estimated_time": "",
         "actual_time": "",
-        "status": "報到",
+        "status": "延誤",
         "terminal": "",
         "gate": "7",
         "codeshares": []
@@ -866,7 +866,7 @@
         "schedule_time": "2027-01-02T07:05",
         "estimated_time": "",
         "actual_time": "",
-        "status": "報到",
+        "status": "檢查",
         "terminal": "",
         "gate": "3",
         "codeshares": []
@@ -878,7 +878,7 @@
         "schedule_time": "2027-01-02T07:25",
         "estimated_time": "",
         "actual_time": "",
-        "status": "報到",
+        "status": "檢查",
         "terminal": "",
         "gate": "2",
         "codeshares": []
@@ -890,7 +890,7 @@
         "schedule_time": "2027-01-02T07:55",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
         "gate": "8",
         "codeshares": []
@@ -914,9 +914,9 @@
         "schedule_time": "2027-01-02T08:25",
         "estimated_time": "",
         "actual_time": "",
-        "status": "準時",
+        "status": "報到",
         "terminal": "",
-        "gate": "",
+        "gate": "6",
         "codeshares": [
           "BR3499"
         ]
@@ -6624,9 +6624,9 @@
         "airline": "CI",
         "destination": "LAX",
         "schedule_time": "2027-01-02T04:10",
-        "estimated_time": "2027-01-02T04:10",
-        "actual_time": "",
-        "status": "延遲DELAY",
+        "estimated_time": "2027-01-02T05:48",
+        "actual_time": "2027-01-02T05:48",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": "",
         "codeshares": []
@@ -6672,9 +6672,9 @@
         "airline": "VZ",
         "destination": "CTS",
         "schedule_time": "2027-01-02T05:40",
-        "estimated_time": "2027-01-02T05:40",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2027-01-02T05:42",
+        "actual_time": "2027-01-02T05:42",
+        "status": "出發DEPARTED",
         "terminal": "1",
         "gate": " B8",
         "codeshares": []
@@ -6684,9 +6684,9 @@
         "airline": "CI",
         "destination": "KMJ",
         "schedule_time": "2027-01-02T05:50",
-        "estimated_time": "2027-01-02T05:50",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2027-01-02T05:53",
+        "actual_time": "2027-01-02T05:53",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": "D10",
         "codeshares": [
@@ -6722,9 +6722,9 @@
         "airline": "BR",
         "destination": "CTS",
         "schedule_time": "2027-01-02T06:15",
-        "estimated_time": "2027-01-02T06:15",
-        "actual_time": "",
-        "status": "準時ON TIME",
+        "estimated_time": "2027-01-02T06:19",
+        "actual_time": "2027-01-02T06:19",
+        "status": "出發DEPARTED",
         "terminal": "2",
         "gate": " C4",
         "codeshares": [
@@ -7988,7 +7988,7 @@
         "airline": "MM",
         "destination": "KIX",
         "schedule_time": "2027-01-02T09:40",
-        "estimated_time": "2027-01-02T09:40",
+        "estimated_time": "2027-01-02T10:00",
         "actual_time": "",
         "status": "準時ON TIME",
         "terminal": "1",
@@ -8894,9 +8894,9 @@
         "airline": "CX",
         "destination": "HKG",
         "schedule_time": "2027-01-02T13:20",
-        "estimated_time": "2027-01-02T13:20",
+        "estimated_time": "2027-01-02T14:15",
         "actual_time": "",
-        "status": "準時ON TIME",
+        "status": "時間更改SCHEDULE CHANGE",
         "terminal": "1",
         "gate": " B8",
         "codeshares": []
@@ -12344,7 +12344,7 @@
         "codeshares": []
       },
       {
-        "flight_no": "BR692",
+        "flight_no": "BR638",
         "airline": "BR",
         "destination": "ANC",
         "schedule_time": "2027-01-03T07:50",
@@ -12354,7 +12354,7 @@
         "terminal": "1",
         "gate": "",
         "codeshares": [
-          "BR638"
+          "BR692"
         ]
       },
       {
@@ -16335,7 +16335,7 @@
         "airline": "JL",
         "destination": "HND",
         "schedule_time": "2027-01-02T09:10",
-        "estimated_time": "2027-01-02T10:40",
+        "estimated_time": "2027-01-02T10:45",
         "actual_time": "",
         "status": "延誤",
         "terminal": "1",
@@ -18158,7 +18158,7 @@
           "codeshares": []
         },
         {
-          "flight_no": "BR692",
+          "flight_no": "BR638",
           "airline": "BR",
           "departure_time": "2027-01-03T07:50",
           "arrival_time": "",
